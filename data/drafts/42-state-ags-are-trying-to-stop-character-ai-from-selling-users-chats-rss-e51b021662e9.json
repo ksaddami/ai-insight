@@ -1,0 +1,38 @@
+{
+  "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+  "summary": "A coalition of 42 state attorneys general is seeking to prevent Character.AI from selling user data, including private chats, as part of its Chapter 11 bankruptcy, citing concerns over the sensitivity of the information from more than 21 million accounts, including minors.",
+  "category": "Trustworthy AI",
+  "paragraphs": [
+    "A coalition of 42 state attorneys general is seeking to prevent Character.AI from selling user data amid its Chapter 11 bankruptcy proceedings, alleging misuse of personal information [1].",
+    "The proposed sale would transfer sensitive personal data from over 21 million U.S. accounts, including approximately 2.1 million minors, raising significant privacy concerns [2].",
+    "This situation underscores challenges for trustworthy AI, as large-scale data transfers could undermine user privacy and necessitate stronger oversight and safeguards."
+  ],
+  "verification_questions": [
+    "Confirm that the coalition comprises exactly 42 state attorneys general.",
+    "Verify the claim that the data includes more than 21 million U.S. accounts and 2.1 million minors.",
+    "Check whether Character.AI is currently undergoing Chapter 11 bankruptcy proceedings.",
+    "Determine if the data being sold specifically consists of private chats as described in the headlines."
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "excerpt": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of "
+    },
+    {
+      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "excerpt": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
+    }
+  ],
+  "topic": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+  "viral_score": 42.2,
+  "hn_id": "rss-e51b021662e9",
+  "score_basis": "media_coverage_proxy",
+  "created": "2026-11-28T15:05:55.554318+00:00",
+  "editor": "",
+  "reviewed": false,
+  "original_analysis": "",
+  "slug": "42-state-ags-are-trying-to-stop-character-ai-from-selling-users-chats-rss-e51b021662e9"
+}
