@@ -49,3 +49,4 @@ AdSense: isi adsense_publisher dengan pub-16digit asli untuk menghasilkan ads.tx
 
 ## Batasan
 Target biaya nol dengan free tiers, bukan jaminan; kuota/model dapat berubah. API eksternal memerlukan akun/koneksi dan tidak diuji live dalam paket ini. Desain responsive melalui CSS; uji browser dan performa produksi tetap diperlukan. Tidak ada domain atau publisher ID pengguna yang dikonfigurasi. Jangan gunakan demo sebagai berita sungguhan.
+
