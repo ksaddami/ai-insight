@@ -1,39 +1,35 @@
 name: Publish AI news
-
 on:
   workflow_dispatch:
     inputs:
       slug:
-        description: 'Draft filename without .json'
+        description: 'Reviewed draft filename without .json'
         required: true
         type: string
-
 permissions:
   contents: write
-
+concurrency:
+  group: news-drafts
+  cancel-in-progress: false
 jobs:
   publish:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
       - name: Publish article
+        run: python publish.py "$ARTICLE_SLUG"
         env:
           ARTICLE_SLUG: ${{ inputs.slug }}
-        run: python publish.py "$ARTICLE_SLUG"
-
       - name: Validate website build
         run: python build.py
-
       - name: Save published article
         run: |
           git config user.name 'AI Insight bot'
           git config user.email 'actions@users.noreply.github.com'
           git add data/
-          git commit -m "Publish reviewed AI news"
+          git commit -m 'Publish reviewed AI news'
+          git pull --rebase
           git push

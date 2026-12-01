@@ -1,0 +1,38 @@
+name: Repair AI news draft
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Draft filename without .json'
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: news-drafts
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Regenerate and validate draft
+        run: python engine.py --repair "$ARTICLE_SLUG"
+        env:
+          ARTICLE_SLUG: ${{ inputs.slug }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      - name: Save repaired draft
+        run: |
+          git config user.name 'AI Insight bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add data/drafts
+          if ! git diff --cached --quiet; then
+            git commit -m 'Repair AI news draft'
+            git pull --rebase
+            git push
+          fi

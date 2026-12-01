@@ -1,41 +1,29 @@
 name: Collect AI news drafts
-
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '23 */6 * * *'
-
+    - cron: '23 */4 * * *'
+  workflow_dispatch:
 permissions:
   contents: write
-
 concurrency:
   group: news-drafts
   cancel-in-progress: false
-
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Create directories
-        run: mkdir -p data/drafts data/articles
-
+      - run: pip install -r requirements.txt
       - name: Collect AI news
         run: python engine.py
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-
-      - name: Save articles
+      - name: Save drafts
+        if: success() || failure()
         run: |
           git config user.name 'AI Insight bot'
           git config user.email 'actions@users.noreply.github.com'
