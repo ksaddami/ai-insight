@@ -1,0 +1,10 @@
+AI Insight v2.0 — paket pembaruan, bukan repository baru.
+1. Backup repository. Jangan hapus data/drafts, data/articles, assets/cover.svg, atau .gitignore.
+2. Upload engine.py, build.py, publish.py, requirements.txt ke root; assets/style.css ke assets/.
+3. config.json dalam paket merupakan contoh. Jika sudah mengisi domain, editor, email, launch atau AdSense, pertahankan nilainya. Tambahkan regions dan search_limit, set min_score=35 dan max_drafts_per_run=3.
+4. File di folder workflows dalam paket HARUS ditempatkan pada .github/workflows/ di GitHub, bukan workflows/ di root. Buka file lama news.yml dan publish.yml, ganti seluruh isi. Buat repair.yml dengan Add file > Create new file, nama .github/workflows/repair.yml, lalu salin isinya.
+5. Secret OPENROUTER_API_KEY tetap sama. Tidak perlu billing atau Gemini. Jangan upload .env.
+6. Untuk draft pendek: Actions > Repair AI news draft > Run workflow > slug tanpa .json. Jika valid, isi draft akan diganti dengan versi baru, status review dikembalikan ke false. Jika gagal, draft lama tetap ada. Review artikel dan sumber, isi editor, reviewed=true, verification_questions=[] hanya setelah diperiksa. Actions > Publish AI news > Run workflow > slug yang sama.
+7. Cloudflare tetap python3 build.py, dist. Jadwal berita setiap 4 jam (UTC). Batas 3 kandidat generasi per run, 2 panggilan per kandidat. Maksimum jadwal 36 panggilan generasi/hari, di luar eksekusi manual. Kuota free dapat berubah; tidak ada fallback berbayar.
+8. Skor merupakan proxy, bukan pageviews. Trending Now dan Google News RSS bisa kosong atau berubah format. Pencocokan judul bersifat heuristik, sumber perlu diperiksa; hanya headline dan cuplikan feed, bukan isi penuh. Jika bukti tidak memadai, jangan publikasikan.
+9. Pengujian: syntax, build preview/production, YAML parsing, simulasi API retry/repair/legacy publish lulus. Live RSS, OpenRouter dan deployment belum diuji dari sini. Feedparser tidak tersedia lokal sehingga tes API memakai mock. Browser responsive belum diuji.

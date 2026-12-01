@@ -8,5 +8,16 @@
   "adsense_publisher": "",
   "consent_ready": false,
   "max_drafts_per_run": 3,
-  "min_score": 35
+  "min_score": 35,
+  "regions": {
+    "US": 0.45,
+    "CA": 0.15,
+    "GB": 0.2,
+    "DE": 0.05,
+    "FR": 0.05,
+    "NL": 0.03,
+    "IT": 0.035,
+    "ES": 0.035
+  },
+  "search_limit": 18
 }
