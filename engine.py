@@ -1,3 +1,99 @@
+import concurrent.futures as cf
+import datetime as dt
+import json, math, os, re, time, hashlib, calendar, html, argparse
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from urllib.parse import urlsplit, urlencode
+import requests, feedparser
+from dotenv import load_dotenv
+from publish import validate_content, CATEGORIES, CATEGORY_MAP
+load_dotenv()
+ROOT=Path(__file__).parent
+CFG=json.loads((ROOT/'config.json').read_text(encoding='utf-8'))
+BASE='https://hacker-news.firebaseio.com/v0/'
+FEEDS=['https://techcrunch.com/feed/','https://www.theverge.com/rss/index.xml','https://www.engadget.com/rss.xml','https://www.techradar.com/rss','https://www.tomshardware.com/feeds/all','https://arstechnica.com/feed/','https://9to5mac.com/feed/','https://www.androidauthority.com/feed/','https://www.bleepingcomputer.com/feed/','https://mobilesyrup.com/feed/','https://www.theregister.com/headlines.atom','https://tech.eu/feed/','https://electrek.co/feed/','https://videocardz.com/feed','https://openai.com/news/rss.xml','https://huggingface.co/blog/feed.xml','https://www.pcgamer.com/rss/']
+REGIONS=CFG.get('regions',{'US':.45,'CA':.15,'GB':.20,'DE':.05,'FR':.05,'NL':.03,'IT':.035,'ES':.035})
+TOPICS={'AI News':'AI|LLM|GPT|ChatGPT|OpenAI|Gemini|Claude|Grok|DeepSeek|Mistral|artificial intelligence|machine learning','Gadgets':'iPhone|Samsung Galaxy|Pixel|Apple Watch|MacBook|iPad|smartphone|smart glasses|wearables|foldable|laptop|headphones','AI Tools':'AI agents?|Claude Code|Cursor|Copilot|AI video|AI image|Sora|Veo|FLUX|Midjourney|automation','Hardware':'NVIDIA|AMD|Intel|RTX|GeForce|Radeon|GPU|CPU|DDR5|AI PC|Snapdragon|semiconductor|chip','Future Tech':'robotics|robots?|humanoid|Optimus|robotaxi|Waymo|autonomous|quantum computing|3D printing|electric vehicles?|battery','Big Tech':'Apple|Microsoft|Google|Meta|Amazon|Tesla|tech layoffs|AI jobs|AI startups?','Gaming':'PlayStation|Xbox|Nintendo|Steam|gaming|Windows|Android|iOS|Linux|video games?','Security':'cybersecurity|data breach|malware|ransomware|AI scam|deepfake|AI safety|AI privacy|AI regulation|encryption|privacy'}
+PAT={k:re.compile(r'\b(?:'+v+r')\b',re.I) for k,v in TOPICS.items()}
+def category(t):
+    for k in ['Security','AI Tools','Gadgets','Hardware','Future Tech','Gaming','AI News','Big Tech']:
+        if PAT[k].search(t):return k
+    return None
+
+def get(url):
+    r=requests.get(url,timeout=12,headers={'User-Agent':'AIInsightResearch/2.0'});r.raise_for_status();return r
+
+def tokens(s):return set(re.findall(r'[^\W_]{3,}',s.lower()))-set('the and for with from this that are how has into about new says will after its their more what now'.split())
+def similarity(a,b):
+    x,y=tokens(a),tokens(b);return len(x&y)/max(1,len(x|y))
+def domain(u):return (urlsplit(u).hostname or '').removeprefix('www.')
+def safeurl(u):return isinstance(u,str) and urlsplit(u).scheme in ('https','http') and bool(domain(u))
+def source_key(s):return s.get('publisher','').strip().lower() or domain(s['url'])
+def distinct(sources):
+    out=[]; seen=set(); urls=set()
+    for s in sources:
+        k=source_key(s)
+        if k and k not in seen and s['url'] not in urls:
+            out.append(s);seen.add(k);urls.add(s['url'])
+    return out
+
+def hn(i):
+    try:
+        s=get(BASE+f'item/{i}.json').json();t=s.get('title','');u=s.get('url','')
+        h=max(0,(time.time()-s['time'])/3600)
+        if h>48 or not category(t) or not safeurl(u):return None
+        p=min(100,100*math.log1p(s.get('score',0))/math.log1p(500));d=min(100,100*math.log1p(s.get('descendants',0))/math.log1p(200))
+        return dict(title=t,url=u,excerpt='',hours=h,hn_id=i,engagement=.6*p+.4*d)
+    except Exception:return None
+
+def feed(url, search=False):
+    try:
+        f=feedparser.parse(get(url).content);out=[]
+        for e in f.entries[:60 if not search else 15]:
+            stamp=e.get('published_parsed') or e.get('updated_parsed')
+            if not stamp:continue
+            h=(time.time()-calendar.timegm(stamp))/3600
+            if h>72 or h< -3 or not safeurl(e.get('link','')):continue
+            title=e.get('title','');publisher=e.get('source',{}).get('title','') if search else ''
+            if publisher and title.endswith(' - '+publisher):title=title[:-len(publisher)-3]
+            excerpt='' if search else html.unescape(re.sub(r'<[^>]+>',' ',e.get('summary','')))[:350]
+            out.append(dict(title=title,url=e.link,excerpt=excerpt,hours=max(0,h),publisher=publisher or domain(e.link)))
+        return out
+    except Exception as e:print('Feed unavailable:',urlsplit(url).hostname,type(e).__name__);return []
+
+def trend(geo):
+    try:
+        root=ET.fromstring(get('https://trends.google.com/trending/rss?geo='+geo).content);out=[]
+        def value(node,name):return next((x.text or '' for x in node if x.tag.split('}')[-1]==name),'')
+        for item in root.findall('.//item'):
+            title=value(item,'title');traffic=value(item,'approx_traffic');n=int(re.sub(r'[^0-9]','',traffic) or '0')
+            related=[]
+            for node in item:
+                if node.tag.split('}')[-1]=='news_item':
+                    t=value(node,'news_item_title');u=value(node,'news_item_url');p=value(node,'news_item_source')
+                    if t and safeurl(u):related.append(dict(title=t,url=u,publisher=p or domain(u),excerpt='',hours=12))
+            if category(title) or any(category(s['title']) for s in related):out.append(dict(title=title,geo=geo,traffic=n,related=related))
+        print('Trends',geo,len(out));return out
+    except Exception as e:print('Trends unavailable',geo,type(e).__name__);return []
+
+def match(a,b):return similarity(a,b)>=.30 and len(tokens(a)&tokens(b))>=2
+
+def news_search(title):
+    q=urlencode({'q':title+' when:3d','hl':'en-US','gl':'US','ceid':'US:en'})
+    return [s for s in feed('https://news.google.com/rss/search?'+q,True) if match(title,s['title'])]
+
+def source(s):return {k:s.get(k,'') for k in ('title','url','excerpt','publisher')}
+def collect():
+    try:ids=get(BASE+'topstories.json').json()[:200]
+    except Exception:ids=[]
+    with cf.ThreadPoolExecutor(max_workers=16) as ex:
+        hs=[s for s in ex.map(hn,ids) if s];fs=sum(ex.map(feed,FEEDS),[]);ts=sum(ex.map(trend,REGIONS),[])
+    related=[s for t in ts for s in t['related'] if category(s['title'])]
+    pool=fs+related; candidates=hs+[dict(s,hn_id='rss-'+hashlib.sha256(s['url'].encode()).hexdigest()[:12],engagement=0) for s in pool if category(s['title'])]
+    print(f'HN candidates: {len(hs)} | RSS entries: {len(fs)} | regional trends: {len(ts)}')
+    def enrich(s):
+        s['category']=category(s['title']);primary=next((x for x in pool if x['url']==s['url']),s)
+        s['sources']=distinct([source(primary)]+[source(x) for x in pool if match(s['title'],x['title'])])[:4]
         regions={}
         for t in ts:
             if match(s['title'],t['title']) or (len(tokens(t['title']))>=1 and tokens(t['title'])<=tokens(s['title'])) or any(match(s['title'],x['title']) for x in t['related']):
