@@ -8,13 +8,7 @@
     "Steam Next Fest typically runs multiple times per year, offering developers a platform to release playable demos to millions of users. Its cancellation marks a rare disruption to Valve's established promotional calendar and signals operational strain at the platform level."
   ],
   "original_analysis": "The cancellation reveals a growing tension between democratized game development tools and platform gatekeeping capacity. If AI-assisted creation is indeed flooding submission pipelines with low-effort or derivative content, Valve faces a dilemma: tighten curation and risk accusations of gatekeeping, or automate review and risk quality dilution. This may foreshadow broader platform policy shifts — such as tiered review queues, AI-content labeling, or submission fees — that could reshape indie discovery on Steam. For developers, the loss of a major visibility window underscores the fragility of platform-dependent marketing.",
-  "verification_questions": [
-    "Has Valve issued an official public statement beyond the partner documentation?",
-    "What specific metrics define the \"substantial increase\" in submissions — volume, review time, rejection rate?",
-    "Is there data linking the surge directly to AI-assisted development versus seasonal or market factors?",
-    "Will the June 2027 Next Fest proceed as scheduled, or is this a longer-term pause?",
-    "Are other Steam events (e.g., seasonal sales, genre festivals) affected by the same review backlog?"
-  ],
+  "verification_questions": [],
   "category": "Gaming",
   "status": "draft",
   "sources": [
