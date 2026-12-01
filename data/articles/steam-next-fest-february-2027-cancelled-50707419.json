@@ -10,7 +10,7 @@
   "original_analysis": "The cancellation reveals a growing tension between democratized game development tools and platform gatekeeping capacity. If AI-assisted creation is indeed flooding submission pipelines with low-effort or derivative content, Valve faces a dilemma: tighten curation and risk accusations of gatekeeping, or automate review and risk quality dilution. This may foreshadow broader platform policy shifts — such as tiered review queues, AI-content labeling, or submission fees — that could reshape indie discovery on Steam. For developers, the loss of a major visibility window underscores the fragility of platform-dependent marketing.",
   "verification_questions": [],
   "category": "Gaming",
-  "status": "draft",
+  "status": "published",
   "sources": [
     {
       "title": "Steam Next Fest: February 2027 – Cancelled",
@@ -45,5 +45,7 @@
   "created": "2026-12-01T11:58:21.843308+00:00",
   "editor": "ai-insights",
   "reviewed": true,
-  "slug": "steam-next-fest-february-2027-cancelled-50707419"
+  "slug": "steam-next-fest-february-2027-cancelled-50707419",
+  "published": "2026-12-01T14:56:15.021397+00:00",
+  "modified": "2026-12-01T14:56:15.021397+00:00"
 }
