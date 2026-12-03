@@ -1,0 +1,56 @@
+{
+  "title": "Meta Announces IRL App for Local Events, Reportedly Due in 2027",
+  "summary": "Meta has announced an app called IRL aimed at local event discovery, according to its own page and press reports. One report says it is listed in the App Store with an April 27, 2027 release date, but the available excerpts are thin and key details are unconfirmed.",
+  "paragraphs": [
+    "Meta has announced an app called IRL, according to a page on a Meta-owned domain [1]. The announcement is also covered by technology outlets, including MobileSyrup and Social Media Today [2][3].",
+    "MobileSyrup reports that the app is aimed at discovering events in the area and that it is already visible in the App Store, though it is not due out until April 27, 2027 [2]. The same report says App Store screenshots show users will be able to choose an upcoming day and then view related content; the excerpt is truncated at that point [2]. MobileSyrup describes the app as making Facebook events a dedicated app [2].",
+    "Social Media Today's headline frames IRL as Meta's 12th new app of 2026 [3]. No excerpt was available for that item, so the count and framing could not be checked against the text.",
+    "A further headline from varindia describes Meta developing IRL for finding local events and meeting up with friends [4]. No excerpt was available for that item either.",
+    "The supplied material does not include pricing, supported countries, platform availability beyond the App Store listing described by MobileSyrup, or Meta comment beyond the announcement page [1][2]."
+  ],
+  "original_analysis": "If the reported 2027 release date holds, Meta would be announcing a consumer app well ahead of launch, which would give competitors and regulators time to respond and would put pressure on the company to ship on schedule. Spinning Facebook events into a standalone app could also signal that Meta sees local, real-world coordination as a distinct product category rather than a feature. Both points rest on a single report and a headline, so they should be treated as tentative.",
+  "verification_questions": [
+    "Does Meta's own IRL page confirm the app name, purpose and any release timing?",
+    "Can the App Store listing and its April 27, 2027 date be verified directly, and in which countries is it visible?",
+    "What does the full Social Media Today article say about the \"12th new app of 2026\" claim?",
+    "What does the full varindia article report, and does it add details beyond the headline?",
+    "Have the original sources behind these reports been checked, rather than only the supplied headlines and excerpts?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Meta Announces IRL App",
+      "url": "https://irl.meta.com/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Meta’s ‘IRL’ makes Facebook events a dedicated app",
+      "url": "https://mobilesyrup.com/2026/12/02/metas-irl-makes-facebook-events-a-dedicated-app/",
+      "excerpt": "Meta is working on a new app called IRL that’s aimed at discovering events in the area. You can already see the app in the App Store, but it’s not coming out until April 27, 2027. The screenshots from the App Store show that users will be able to choose an upcoming day and then […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Meta announces 12th new app of 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSExRTzdFZkRMNlJUME14T0FJZnVCNEpFUy1STHcxQWhjOE9hN0JTVUtYdjNSX2NwRnRKdENaVWJpOUVRTmlMWWJRWWRISXdxMmFacXNvdTRRX3lQcE0wMFlkenppS1FGclAyMUJobzkzZ1lkeFpUUFJURTRYN0NwRXhWQV83aGhE?oc=5",
+      "excerpt": "",
+      "publisher": "Social Media Today"
+    },
+    {
+      "title": "Meta develops IRL app for finding local events and meeting up with friends",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmhTUVcwMEl5Tnl6YlhldENEb0lpVGR1c0RzOWl5RzJaR1BmQ285amlDY2Jhcmc0cjJUYnZ1bW1TY3p4VWdZMU9KSHZaa0ZLZzFvUkpnWkJnbURWOEh6TW9sb2hxaGNXLUhDTy1BdUZnU2R2RkZGc09iNWQ0bHZYOWFWdkFaZE83WnNITDg1YjdXWUZDSVZ3UGpUZjFvY3A5a3B3UlYyNA?oc=5",
+      "excerpt": "",
+      "publisher": "varindia"
+    }
+  ],
+  "topic": "Meta Announces IRL App",
+  "viral_score": 84.7,
+  "hn_id": 50732953,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-03T15:09:28.809534+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "meta-announces-irl-app-50732953"
+}
