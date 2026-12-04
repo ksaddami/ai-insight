@@ -1,0 +1,48 @@
+{
+  "title": "DoorDash Confirms Data Breach Tied to AI-Powered Cyberattack",
+  "summary": "DoorDash has disclosed a data breach affecting customers and delivery contractors after threat actors used automated AI tools to compromise company systems. The breach exposed contact information, though the full scope and number of affected individuals remain unclear.",
+  "paragraphs": [
+    "DoorDash has confirmed a data breach resulting from what the company describes as an AI-powered cyberattack, according to notifications sent to affected users [1][2]. The food delivery platform stated that threat actors utilized automated AI tools to breach its systems and steal information belonging to both customers and Dashers, its term for delivery contractors [2].",
+    "Compromised data includes contact information for both groups, though DoorDash has not specified the exact types of data exposed or the total number of individuals affected [1][2]. The attackers have not publicly claimed responsibility or released the stolen data, according to early reports [1].",
+    "The disclosure comes via direct user notifications, with DoorDash yet to publish a detailed public incident report or regulatory filing at the time of reporting. Both TechRadar and BleepingComputer cited the breach notifications as their primary source [1][2]."
+  ],
+  "original_analysis": "The characterization of this attack as \"AI-powered\" signals a potential shift in how companies describe threat actor capabilities, though technical details about the specific AI tools or automation methods used have not been disclosed. If verified, this could indicate growing adoption of AI-driven reconnaissance, credential stuffing, or social engineering automation by criminal groups. The absence of a public claim or data leak suggests the actors may be pursuing extortion or resale rather than publicity. Regulatory scrutiny under GDPR (UK/EU) and state breach laws (US/Canada) will likely follow once the scope is quantified.",
+  "verification_questions": [
+    "What specific categories of personal data were exposed for customers versus Dashers?",
+    "How many individuals are affected in the US, Canada, UK, and EU respectively?",
+    "What technical evidence links the breach to AI-powered tools versus conventional automation?",
+    "Has DoorDash filed breach notifications with the ICO (UK), CNIL (France), or state attorneys general (US)?",
+    "Where can the original DoorDash breach notification letter or SEC/8-K filing be accessed for verification?"
+  ],
+  "category": "Security",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit",
+      "url": "https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit",
+      "excerpt": "DoorDash customers and Dashers lost some of their contact information to criminals who are keeping quiet about it, for now.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "publisher": "bleepingcomputer.com"
+    },
+    {
+      "title": "DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORWpiU0ZnTFl3NUZRVmJiYmxFUWR3MFZaN2NXQU1DZWxCUF9LM210ZDNkZVVZZ3dTZzctdG1jNm1ZeXl6cG5KVHQ4d1YzNkVTOVVPLVdsaDhkSE9aLTRyYlFZZnY4RC1SWXM3TjRxd3owZU9CVGJ0b2ZEc2JmWVpxdlotaEpFeW9SWlVjSkhCcGRWYmF4UTFkYmZOdWpFbE5jbmZfWWlwYXFScnNRdklwVlp0N2ZiT3p5bTF4QjNnckhRQ2JYRFVFakVSR0R2X2IxekpEMkY0Q0tIQktlQXd5alp4NWdtMkZ2?oc=5",
+      "excerpt": "",
+      "publisher": "TechRadar"
+    }
+  ],
+  "topic": "DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit",
+  "viral_score": 78.5,
+  "hn_id": "rss-59185135afc9",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-04T20:59:28.875242+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-an-rss-59185135afc9"
+}

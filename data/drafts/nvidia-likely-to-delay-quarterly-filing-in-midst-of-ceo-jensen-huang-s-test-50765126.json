@@ -1,0 +1,45 @@
+{
+  "title": "Nvidia Likely to Delay Quarterly Filing as CEO Jensen Huang Testifies Before Senate",
+  "summary": "Semafor reports Nvidia is likely to delay its quarterly SEC filing while CEO Jensen Huang testifies before a Senate committee in Washington, D.C. this week. Engadget confirms Huang has been speaking publicly at Nvidia's GTC event in the capital.",
+  "paragraphs": [
+    "Nvidia is likely to delay its upcoming quarterly filing with the Securities and Exchange Commission, according to a report from Semafor [1]. The potential delay coincides with CEO Jensen Huang's testimony before a Senate committee in Washington, D.C. this week [1]. Separately, Engadget reports that Huang has already been speaking publicly at Nvidia's GPU Technology Conference (GTC) event in the capital [2]. The Semafor report, also syndicated via Google News, identifies the filing delay as a direct consequence of the CEO's congressional obligations [3]. Neither source specifies the original filing deadline, the expected length of the delay, or the specific Senate committee hosting the testimony."
+  ],
+  "original_analysis": "If confirmed, a delayed 10-Q or 10-K filing would require Nvidia to submit a Notification of Late Filing (Form 12b-25) to the SEC, citing the reason for the delay. The convergence of a major industry conference, high-profile congressional testimony, and a potential regulatory filing delay suggests an unusually compressed schedule for executive leadership. The testimony likely centers on AI policy, export controls, or semiconductor supply chain security, topics where Huang's input carries significant weight.",
+  "verification_questions": [
+    "Which specific Senate committee is hosting Jensen Huang's testimony?",
+    "What is the original deadline for the quarterly filing Nvidia may delay?",
+    "Has Nvidia filed a Form 12b-25 with the SEC to formally notify of a late filing?",
+    "Can the original Semafor article be accessed to verify the sourcing for the delay claim?"
+  ],
+  "category": "Hardware",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang's testimony",
+      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+      "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+      "excerpt": "Huang has already been speaking publicly at NVIDIA's GTC event in Washington, DC this week.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "Exclusive: Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZTlsQktkYzVHSUZfV0huNE8zWFZNMFZJRTN3OEVNNjN5QjBiczhqMkFBQTBldk5XdTJnYVVxVk5nS0ZaM3JlNjQ0TmMzRXQ0VG1OaTczSW9NRF90QXlZU1FmWE9Gdk1weGkxWlRVOE1za3NGaGZRRUNzeElRemhHOFU5NzhQS1pXOUlwVnpmV214dTJ2MGZSWnk3ZDNzY0RHVjdFLUk3NlpRNm1pOXVOd19nb0VpNnhvbHZodFJNNkI3Skk?oc=5",
+      "excerpt": "",
+      "publisher": "Semafor"
+    }
+  ],
+  "topic": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang's testimony",
+  "viral_score": 81.7,
+  "hn_id": 50765126,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-04T20:59:19.515787+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huang-s-test-50765126"
+}
