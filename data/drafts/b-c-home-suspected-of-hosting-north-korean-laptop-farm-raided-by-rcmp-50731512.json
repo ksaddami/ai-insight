@@ -1,0 +1,49 @@
+{
+  "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+  "summary": "British Columbia authorities executed a raid on a residential property following allegations it was being used as a North Korean-operated laptop farm. The homeowner was briefly detained after RCMP discovered multiple devices and recruitment links to the Fiverr platform.",
+  "paragraphs": [
+    "RCMP officers conducted a raid at a British Columbia residence after receiving reports of suspicious activity. According to initial reports, multiple laptops and electronic equipment were seized from the premises. The homeowner, described as an unwitting occupant, was arrested and held for a day before being released. Investigators allege the property was being used to host workers recruited through the freelance platform Fiverr, with the operator reportedly receiving a twenty percent cut of the workers' income. The case highlights ongoing concerns about transnational cyber operations exploiting remote work arrangements. Authorities have not released detailed technical findings regarding the nature of the software or data stored on the devices, and the investigation remains active."
+  ],
+  "original_analysis": "The raid underscores the evolving tactics of state-aligned cyber operations that leverage legitimate freelance platforms to mask workforce origins. While the involvement of North Korean actors is cited in multiple reports, the specific evidence linking the seized hardware to Pyongyang-directed operations has not been publicly disclosed. The use of Fiverr as a recruitment channel, if verified, would represent a significant shift in infiltration methods. Readers should note that the homeowner's lack of awareness is a central element of the narrative, but has not been independently corroborated beyond police statements. The incident may prompt increased scrutiny of remote work vetting processes across North America and Europe, though the broader implications for cybersecurity policy remain to be determined.",
+  "verification_questions": [
+    "How does the RCMP corroborate the claim that the laptop farm was North Korea-directed versus other cybercrime operations?",
+    "What specific technical evidence, if any, was collected during the raid to support the state-alignment assertion?"
+  ],
+  "category": "Gadgets",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+      "excerpt": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property.",
+      "publisher": "tomshardware.com"
+    },
+    {
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb3hQb1AxZEl6UzVkM3h4bXNXZlR2a0VKUGtQOC13TzNEbk15V0tRNHpsdGVYQk01bklMdTB6aVBwVFF5NkV1S0JMMk9zVDFMdnJ0dXhTUlZ2MEtfZkJIc2doeHdDRlhWbUFlSENZamRtSl9IZ3hJYkNKcmNoTk13ejhybw?oc=5",
+      "excerpt": "",
+      "publisher": "CBC"
+    },
+    {
+      "title": "Canadian Mounties Raid Home Hosting North Korean Laptop Farm After Resident Recruited on Fiverr",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRG5TS1l3LVBVMUc4SWZlckhpUlBIbnF2TWN6SnRrRjNESklYUUVyQU5XcHpKR3MtaDFhMlBvSjZjQkk2b3M0VENZeDNmQ3FkdDRGZ3ExWWhVemdmdWc0ci12c0ZicVVMWG1XREw1S1UzektBR1JDenlzVEUzYUdMVnB6b08yLVM4VXdFaU03czBsQm5heG5NZ25Nc0J3U0pZa09ib3ZjVXZHeVRqNTdZTGFOc0IyRHFGYTBmeXNyZVZZQQ?oc=5",
+      "excerpt": "",
+      "publisher": "Gadget Review"
+    }
+  ],
+  "topic": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+  "viral_score": 78.4,
+  "hn_id": 50731512,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-04T08:57:56.607331+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "b-c-home-suspected-of-hosting-north-korean-laptop-farm-raided-by-rcmp-50731512"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Woolworths Discloses Data Breach Affecting 14 Million Australian Customers",
+  "summary": "Australian supermarket giant Woolworths Group has confirmed a cyberattack exposed personal data belonging to approximately 14 million customers, according to multiple reports citing the company's disclosure.",
+  "paragraphs": [
+    "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said attackers accessed a customer database containing the personal information of 14 million Australians [1]. The company disclosed the breach today, though the exact date of the intrusion was not specified in the available excerpts [1]. Reports indicate the compromised database held customer personal information, but the specific categories of data exposed — such as names, email addresses, phone numbers, or payment details — were not detailed in the provided source material [1]. The breach appears to be limited to Australian customers, with no immediate indication from the excerpts that New Zealand operations were similarly affected [1]. Woolworths has not yet released a comprehensive technical breakdown of the attack vector or the identity of the threat actors in the available reporting [1]."
+  ],
+  "original_analysis": "The scale of 14 million records represents a significant portion of Australia's adult population, suggesting broad consumer impact for identity theft and phishing risks. However, without details on data types exposed or encryption status, the actual severity remains uncertain. The lack of a specific intrusion timeline in current reporting hampers assessment of Woolworths' detection and response speed.",
+  "verification_questions": [
+    "What specific categories of personal information were compromised in the database?",
+    "When exactly did the unauthorized access occur, and when did Woolworths detect it?",
+    "Has Woolworths confirmed whether any financial data or passwords were exposed?",
+    "Are New Zealand customer records confirmed as unaffected?",
+    "Have the original Woolworths Group official statements or regulatory filings been reviewed directly?"
+  ],
+  "category": "Security",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Woolworths Data Breach (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "excerpt": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+      "publisher": "bleepingcomputer.com"
+    },
+    {
+      "title": "Woolworths says 14 million Australian customers' data exposed in cyber breach",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5",
+      "excerpt": "",
+      "publisher": "Reuters"
+    },
+    {
+      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0N3eDhDNlNSR29WQUUzcTdJU2lHekxjNjIxdnJPMjZLOUo0bWRuQ1RRb1dzUW02cFp4aHRITTFvLUtnQ0g5c2ZhSzdfQ3d1YXpxZnFBd1dzOXMxcXUzSXl4WHJQTGkwWEMyUkdjT2h1b01LMnY1VGhfWVBqUHd4V2hZODhHTTh0dlFaWi1WTkUwRVpnWjBYX2F6NHlORlhnSk1KS25Kbi00VlNMa0I2QV84NNIBuAFBVV95cUxQU1U2Qjl5cVR6bnM3UjZoMGFRS3ZrcldXa3daX2hKTmFWWTVNVjlwUGZGV016T1hxeGMyd3paM1BGR0JoNGVoZ1FEWW16Ujc1V1JvSV9JUDRvTW91U2ViNGpwamthaW5KczlBV0hfaHFBcFhTYVlYTUNMcjI3VXBxVWtBdzFKLXNKVTRPbGFDUjJMeFZPREI5Q2ZIWDhBT05rZ1NwaVhVR1BSMGtPNmVjX0xqVmJqSDVz?oc=5",
+      "excerpt": "",
+      "publisher": "BleepingComputer"
+    }
+  ],
+  "topic": "Woolworths Data Breach (Australia)",
+  "viral_score": 83.5,
+  "hn_id": 50756589,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-04T08:57:43.888618+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "woolworths-data-breach-australia-50756589"
+}
