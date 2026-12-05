@@ -1,0 +1,53 @@
+{
+  "title": "Sonos Adds iPhone Home Screen Widgets to iOS App",
+  "summary": "Sonos has released an iOS app update adding three home screen widgets for iPhone, enabling quick playback control and access to favorites without opening the full application.",
+  "paragraphs": [
+    "Sonos has introduced home screen widgets for its iPhone app, expanding on iOS Live Activities support added in August [1]. The update, released earlier this week, provides three distinct widgets designed to streamline interaction with Sonos systems [1][2].",
+    "According to The Verge, the widgets include a Recently Played option that starts previously enjoyed music with a single tap, alongside additional widgets for playback controls and favorites access [1]. 9to5Mac confirms the feature offers a more convenient way to control playback and access favorite music directly from the iOS Home Screen [2]. Both outlets indicate the widgets function without requiring users to fully launch the Sonos application.",
+    "The rollout follows the company's August integration of iOS Live Activities, suggesting a continued push to deepen Sonos integration within Apple's ecosystem [1]. Specific details regarding widget sizes, configuration options, or minimum iOS version requirements were not detailed in the available excerpts."
+  ],
+  "original_analysis": "The addition of home screen widgets represents a strategic usability improvement for Sonos, reducing friction for common actions like resuming playback. By leveraging native iOS features like Live Activities and now widgets, Sonos is aligning its app experience more closely with platform conventions, which may help retain users who value seamless system integration. However, the impact depends on widget reliability and the depth of control offered compared to the main app.",
+  "verification_questions": [
+    "What are the specific sizes and configuration options for each of the three widgets?",
+    "What is the minimum iOS version required to support these new Sonos widgets?",
+    "Do the widgets support control of grouped rooms or only the last active room?",
+    "Verification needed: Check original The Verge and 9to5Mac articles for full widget specifications and release date confirmation."
+  ],
+  "category": "Gadgets",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "excerpt": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos ",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Sonos brings Home Screen widgets to its iPhone app, here’s how they work",
+      "url": "https://9to5mac.com/2026/12/03/sonos-brings-home-screen-widgets-to-its-iphone-app-heres-how-they-work/",
+      "excerpt": "     Sonos  is finally bringing Home Screen widgets to its iPhone app, making it easier to control playback and access your favorite music. The new feature offers a more convenient way to interact with your Sonos system directly from your Home Screen. Here’s how the new Sonos widgets work and what you need to know. \n\n\n\n  more… ",
+      "publisher": "9to5mac.com"
+    },
+    {
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdTUzbXlLRWFvNEFqSVd2ZDN6NnZhdExoZXVFc2E1ZFowdkFKOGVwamFZVnZ0WDNyS0MzYWVjSjgtVnUxSF9jN25FY0ZvcVhWRFBsN29tQkFvTWVTTFRhRmpTb0FicldkMTlsUEdmWVBNeXllaVp1QndQQUNNeEZtemgyNF83OFVWN194ejdn?oc=5",
+      "excerpt": "",
+      "publisher": "The Verge"
+    },
+    {
+      "title": "Sonos Adds Home Screen Widgets to iPhone App, Expanding Its iOS Push",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80RWtfaDFISktXQ0JxVzd6QVkzVG9wYjRmTUtDazM3MHIySDZvandYV3c2SWk2WjZ6cXhsV3poY3VDWExWZk9UQzFOcEIwOG1lZm1BMWtZSnU0ZlN3ZGZ4a2dOS1ZlcDVBN3d2QjlpUmh3aVZPQXc?oc=5",
+      "excerpt": "",
+      "publisher": "BigGo Finance"
+    }
+  ],
+  "topic": "Sonos adds iPhone home screen widgets to its iOS app",
+  "viral_score": 69.2,
+  "hn_id": "rss-47cbf070a623",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-05T08:02:24.052017+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "sonos-adds-iphone-home-screen-widgets-to-its-ios-app-rss-47cbf070a623"
+}
