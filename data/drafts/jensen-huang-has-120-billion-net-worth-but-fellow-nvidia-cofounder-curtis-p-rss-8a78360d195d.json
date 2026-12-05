@@ -1,0 +1,43 @@
+{
+  "title": "Nvidia cofounder Curtis Priem exited by 2006; reports put forgone stake value in the hundreds of billions",
+  "summary": "Two outlets report that Nvidia cofounder Curtis Priem sold or gave away his shares by 2006, while Jensen Huang's net worth is cited at $120 billion. The reports differ on what Priem's stake would be worth today.",
+  "paragraphs": [
+    "Curtis Priem, a cofounder of Nvidia, had sold or given away all of his shares in the company by 2006, according to two financial news outlets [1][2]. Fortune reports that Priem sold a 13 percent stake early, and that the stake could have been worth $450 billion had he held it [1]. A separate report from 24/7 Wall St. states that the stake would be worth more than $200 billion today and that Priem has one regret about the exit [2].",
+    "The two accounts differ substantially on the hypothetical current value of the forgone holding, and neither headline or excerpt supplies the methodology behind the figures. Fortune frames the story around the contrast with Jensen Huang, Nvidia's chief executive, whose net worth it cites at $120 billion [1].",
+    "The reports are retrospective profiles of a cofounder's early departure from a company that later became one of the world's most valuable. No new corporate disclosures, transactions or statements from Priem or Nvidia are described in the supplied material. The excerpts do not specify the size of Priem's original stake, the terms of the sales, or the dates of individual transactions beyond the 2006 cutoff."
+  ],
+  "original_analysis": "The wide gap between the $450 billion and $200 billion figures suggests the outlets used different assumptions, possibly different stake sizes, share counts or valuation dates. Readers should treat both numbers as illustrative rather than precise. The story's emphasis on Huang's wealth also risks framing an early exit as a cautionary tale, when the supplied material does not describe Priem's reasons or his subsequent use of the proceeds.",
+  "verification_questions": [
+    "What stake size and valuation date did Fortune use to reach $450 billion?",
+    "What stake size and valuation date did 24/7 Wall St. use to reach more than $200 billion?",
+    "What is Priem's stated regret, and is it quoted directly?",
+    "Can the original Fortune and 24/7 Wall St. articles be checked for sourcing and methodology?"
+  ],
+  "category": "Hardware",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006",
+      "url": "https://fortune.com/article/nvidia-cofounder-curtis-priem-sold-13-percent-stake-early-could-be-worth-450-billion-missed-opportunity/",
+      "excerpt": "",
+      "publisher": "Fortune"
+    },
+    {
+      "title": "Jensen Huang's Co-Founder Curtis Priem Gave Away or Sold Every Nvidia Share by 2006. The Stake Would Be Worth More Than $200 Billion Today, and He Has One Regret",
+      "url": "https://247wallst.com/investing/2026/12/03/jensen-huangs-co-founder-curtis-priem-gave-away-or-sold-every-nvidia-share-by-2006-the-stake-would-be-worth-more-than-200-billion-today-and-he-has-one-regret/",
+      "excerpt": "",
+      "publisher": "24/7 Wall St."
+    }
+  ],
+  "topic": "Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006",
+  "viral_score": 38.7,
+  "hn_id": "rss-8a78360d195d",
+  "score_basis": "regional_trends_and_coverage",
+  "trend_regions": [
+    "US"
+  ],
+  "created": "2026-12-05T17:18:53.547879+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "jensen-huang-has-120-billion-net-worth-but-fellow-nvidia-cofounder-curtis-p-rss-8a78360d195d"
+}

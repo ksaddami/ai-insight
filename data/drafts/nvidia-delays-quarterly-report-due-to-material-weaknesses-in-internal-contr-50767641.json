@@ -1,0 +1,54 @@
+{
+  "title": "Nvidia Delays Quarterly Report Citing Material Weaknesses in Internal Controls",
+  "summary": "Nvidia has delayed its quarterly report after identifying material weaknesses in its internal controls, according to headlines from several outlets. The available source material contains no excerpts, so details remain unconfirmed.",
+  "paragraphs": [
+    "Nvidia has delayed its quarterly report, citing material weaknesses in its internal controls, according to headlines from The Wall Street Journal, CBS News and The Information [1][2][3]. The Wall Street Journal headline states the delay is due to material weaknesses in internal controls [1]. CBS News frames the delay as tied to an investigation into those weaknesses and specifically references the company's SEC quarterly report [2]. The Information's headline likewise describes a delayed quarterly filing citing \"material weaknesses\" in internal controls [3].",
+    "The supplied material consists only of headlines and links; no article excerpts were provided. As a result, this draft cannot confirm the specific weaknesses identified, the length of the delay, any revised filing date, whether the delay affects earnings disclosure, or any company statement. Those details should be verified against the original reporting and any regulatory filing before publication.",
+    "The story is relevant to technology and semiconductor-industry readers in the US, Canada, the UK and Europe given Nvidia's role as a major supplier of AI and graphics chips. However, the available evidence does not establish the scope or cause of the control issues, so no assessment of their operational or financial impact is possible here."
+  ],
+  "original_analysis": "Internal-control weaknesses concern financial reporting processes rather than product performance, but for a company of Nvidia's profile, disclosure timing and clarity will matter to investors and partners. This analysis rests only on the headlines; without the underlying articles or filings, any judgment about severity, remediation or market effect would be speculation and should not be published until sources are reviewed.",
+  "verification_questions": [
+    "Do the original articles specify which internal controls were found to be materially weak?",
+    "What new filing date, if any, has Nvidia given, and has the company issued a statement?",
+    "Does the delay affect previously reported or expected financial results?",
+    "Can the full text of the WSJ, CBS News and The Information articles be accessed to confirm details beyond the headlines?",
+    "Has Nvidia filed any notice with the SEC that corroborates the reported delay?"
+  ],
+  "category": "Hardware",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
+      "excerpt": "",
+      "publisher": "WSJ"
+    },
+    {
+      "title": "Nvidia delays SEC quarterly report as it investigates \"material weaknesses\" in its internal controls",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWp6WXI2MW9XTTRsYmgyb0JKQW1MWVljTXNBS0NXX01vLUdqQUxqVkh1VUtFaGZuR2NIZlpDOEsxb3hvMnA1MEZhYm51UC0zanZDTjJDbHJVUG9KX18wZVRpeTNtU29hOW83Z3pZemNnSjlIQ3dDbWM5NTJtTUNUOVRKNjZGZDZsUWRiaEJ6RmJVWnY0WUlRVnJQNlU2YU5Xb3R6aUR5UTlFOXFMcXAzalFjNnNDdw?oc=5",
+      "excerpt": "",
+      "publisher": "CBS News"
+    },
+    {
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnhIRko2M3RxOEQ5anlacW96VXJSMkZvNzgzY0NMUzBIMkRaRGdqY05oMHMyOEY5YmNybHNLYy1jMm9Jb0pXVExLR3dKU2RjNVNMb1ZzZVp3NzFXNUIxT0d6bC16S1ZuQTNFbDBYclZWYmpwN1g3Nzd5cXk3bmxuQUgyZnUwY1R1WEctREJyT2h5cGJ1SlEyc29CanZ5Q1h1MFZZSDQ2MEpXVDBKU1hicDNyN21vZWs?oc=5",
+      "excerpt": "",
+      "publisher": "The Information"
+    }
+  ],
+  "topic": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+  "viral_score": 85.7,
+  "hn_id": 50767641,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-05T17:18:33.287926+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-contr-50767641"
+}
