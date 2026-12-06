@@ -1,0 +1,44 @@
+{
+  "title": "Mainline Linux Kernel Boots on Unmodified Macintosh Plus With 4MB RAM",
+  "summary": "Developer ports Linux 7.3 to run on stock 1986 Macintosh Plus hardware, demonstrating the kernel's extreme portability on a 68000 processor with only 4MB of memory.",
+  "paragraphs": [
+    "A developer using the handle ActionRetro has demonstrated mainline Linux kernel version 7.3 booting on an unmodified Macintosh Plus from 1986 [1]. The project, hosted on GitHub under the repository name nugget-linux, shows the modern kernel running on the original Motorola 68000 processor clocked at 8 MHz with only 4 MB of RAM [1]. Coverage from XDA and Hackaday confirms the achievement highlights Linux's architectural flexibility across vastly different hardware generations [2][3]. The Macintosh Plus, originally shipped with System 3.0 and typically equipped with 1 MB of RAM expandable to 4 MB, represents one of the most constrained platforms to successfully host a contemporary Linux kernel. No modifications to the base hardware were reported beyond the maximum factory RAM configuration."
+  ],
+  "original_analysis": "This demonstration underscores the Linux kernel's remarkable scalability and the effectiveness of its memory management subsystem when stripped to minimal configurations. Running a 2024-era kernel on 1986 hardware with 4 MB RAM illustrates how the codebase maintains support for legacy architectures while evolving for modern systems. The feat serves as both a technical stress test for kernel memory footprint optimization and a historical bridge connecting computing eras. However, practical utility remains limited to educational and preservation contexts given the extreme performance constraints.",
+  "verification_questions": [
+    "What specific kernel configuration flags and userspace components were used to achieve boot on 4 MB RAM?",
+    "Can the original GitHub repository be accessed to verify build instructions and hardware initialization details?",
+    "Are there video demonstrations or serial console logs showing the complete boot process and interactive shell access?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Someone got mainline Linux working off a retro Macintosh Plus",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWltbVVld2xGanl1X2JlZzIwZEh3YmR3SldSRGRaTnJ1Mm5sZVZJYnlTbS10N0VXcjdRVmllakVwVkVqb0d6bEVJQ3ZmQ01ENEZQT0k5UHVnRUF6bEtNN3NVUzNld1poVXpZVXNYTFlSR25TWlUzeUlXSzZxLXp3ZlNYYXk2NFZpUVVJQVdnQi0teTVJVUtleQ?oc=5",
+      "excerpt": "",
+      "publisher": "XDA"
+    },
+    {
+      "title": "Mainline Linux On A Mac Plus",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pZzdkSnFiNm54U0hwLVFJbGdLRk1KOXpjOVFHZFVjZThUSlNWcnpXRVh1ZEp3Nm5ISHlyelZ4RUYxZkJuaF80QUFjMnhLYTlEdlBINHMyVkt6RHhXWjRhYkFaZmRWaFVlRm1aM2d3?oc=5",
+      "excerpt": "",
+      "publisher": "Hackaday"
+    }
+  ],
+  "topic": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+  "viral_score": 86.3,
+  "hn_id": 50779630,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-06T13:42:10.485571+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "linux-7-3-on-a-stock-4-mb-macintosh-plus-50779630"
+}
