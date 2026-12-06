@@ -1,0 +1,47 @@
+{
+  "title": "Google's Gemini API Reportedly Lets Developers Change System Instructions Mid-Conversation",
+  "summary": "Headlines indicate Google has introduced mid-conversation system instruction updates in its Gemini API, but the supplied material contains no excerpts, so details remain unverified.",
+  "paragraphs": [
+    "Google has apparently added the ability for developers to change system instructions partway through a conversation when using the Gemini API, according to headlines from a Google blog post and two secondary outlets [1][2][3]. System instructions are the setup text that tells a model how to behave, so a mid-session change would let developers adjust a model's guidance without starting a new conversation.",
+    "The available material is limited to titles and links. No excerpts were supplied, so this draft cannot confirm how the feature works, whether it applies to all Gemini models, whether it is generally available or in preview, or what limits apply. The Google blog headline frames the change as \"mid-conversation updates\" for developers [1]. A secondary headline describes system instructions as changeable \"mid-session\" [2], and a third outlet uses similar framing [3]. Those are headline-level claims only.",
+    "Because the primary source could not be read here, readers should treat the specifics as unconfirmed until the Google post is checked directly. No pricing, rollout dates, model names, or technical constraints are reported in this draft because none were provided."
+  ],
+  "original_analysis": "If confirmed, mid-conversation instruction changes could matter for developers building assistants that need to shift tone, policy, or task focus without losing context. That is an inference from the headline framing, not a documented capability. The absence of excerpts means the practical significance, and any safety or consistency trade-offs, cannot yet be assessed.",
+  "verification_questions": [
+    "Does the original Google blog post confirm mid-conversation system instruction changes, and what exactly does it say?",
+    "Which Gemini models and API versions support the feature, and is it generally available or preview?",
+    "Are there documented limits on how often instructions can change or how prior context is handled?",
+    "Can the two secondary outlets be traced to the original Google announcement rather than to each other?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Gemini API system instructions can change mid-session",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclNzSzRDU3VERkxNM19kTXNWRDZkb1ZEOS0tU241Z1RvT184SjE3RDlVRzZLcWFKYUFVTUFvY1hOOUs1QTVvR3VNeVpDSnNFR1I4WlFBMU1TV1FiYnJDRVVwYm5BblpSTHpXSEFuMTUxR2tFX3V0eDhJQW40M19WaG0xQ1FtbmYwdDVKTnpqeVFUdw?oc=5",
+      "excerpt": "",
+      "publisher": "Meteora Web"
+    },
+    {
+      "title": "Gemini API Mid Conversation Updates",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vM2M4ZXFHdGF6eVoybFpjNkVzZDdGWGh6Wjh0QUlPTzRNMU5weFRNWXAzVk5IeXJOcG5rSlpTN1NuZF9YYUFyejNqRDAxNWk4SmxiaWpEazhLMHRiTzZickJFclZ6U2kzUEhUNFVSbHlESWdKbnp6bA?oc=5",
+      "excerpt": "",
+      "publisher": "App Developer Magazine"
+    }
+  ],
+  "topic": "Mid-conversation system instructions in the Gemini API",
+  "viral_score": 88.8,
+  "hn_id": 50785466,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-06T22:50:06.477111+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "mid-conversation-system-instructions-in-the-gemini-api-50785466"
+}

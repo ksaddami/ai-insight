@@ -1,0 +1,52 @@
+{
+  "title": "Google releases Android 18 beta 1 and outlines a revised timeline",
+  "summary": "Google has made Android 18 beta 1 available to newer Pixel users and reportedly adjusted the release schedule, with a stable version expected in Q2 2027.",
+  "paragraphs": [
+    "Google has released Android 18 beta 1, according to TechRadar, which reports that owners of newer Google Pixel devices can sign up to try it [1]. The supplied excerpt does not identify which Pixel models qualify, what new features the beta contains, or how to enrol beyond signing up [1]. A separate TechRadar item carries the same headline but provides no excerpt [3].",
+    "Android Authority reports that Google has changed how Android 18 will be released, describing biweekly betas, a platform stability milestone in February, and a stable release in Q2 2027 [2]. The excerpt does not state the year of the February milestone, which platforms beyond Pixel are covered, or what changes prompted the revised schedule [2]. A second Android Authority item repeats the headline without an excerpt [4].",
+    "Neither publisher's supplied material describes beta behaviour, device compatibility lists, or regional availability, so no claims are made here about features, dates beyond those quoted, or supported hardware [1][2]."
+  ],
+  "original_analysis": "The supplied excerpts suggest Google is keeping Android 18 on a familiar multi-stage path, with biweekly betas feeding into a stability milestone before a 2027 stable release [2]. For readers in the US, Canada, the UK and Europe, the practical near-term point is narrow: beta access appears limited to newer Pixel hardware [1]. Because the excerpts omit model lists, feature details and regional terms, the wider significance of this release cannot be assessed from the material provided and should be treated as provisional.",
+  "verification_questions": [
+    "Can the original Android 18 beta 1 announcement be checked to confirm which Pixel models are eligible and in which regions?",
+    "What does the February platform stability milestone refer to, and in which year does it fall according to the original source?",
+    "Have the full Android Authority and TechRadar articles been retrieved to confirm the Q2 2027 stable release claim?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google just dropped Android 18 beta 1 — here's how to get started",
+      "url": "https://www.techradar.com/phones/android/google-just-dropped-android-18-beta-1-heres-how-to-get-started-with-it-and-when-the-full-update-will-be-launching",
+      "excerpt": "If you have a newer Google Pixel device then you can sign up for the Android 18 beta 1 already.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "Google just changed how Android 18 will be released, and here’s the full timeline",
+      "url": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/",
+      "excerpt": "Biweekly Betas, Platform Stability in February, and a stable release in Q2 2027.",
+      "publisher": "androidauthority.com"
+    },
+    {
+      "title": "Google just dropped Android 18 beta 1 — here's how to get started with it and when the full update will be launching",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYXd4MmhBSmt1aVRZdF81dmo5dTlFU0VvbnJoNWEyS2sxMHhwa3NwS0RWeldmQUF6Rkt3ak9EalRSaEoteF9VaVlQM2ZzOEUxWkFTUEFRbjlraTJOanFMeUI1cVg1eVFEbGJDaWl4WUhCSlh2LVRaYWRuemNwbld3NWtacWlyTEI0b2NFTTBjTjY3T3Fsb2RtNkc2Y25Yd0l0czNiZnRWVFRkVGZSNkNDT0QycV81MEZuSUN6VmljM1VTVHJaYy1UUFBFMWE3cm9WY3F3TmswZ1c0OHZaMHVzcGRlRkswdjY1WkE?oc=5",
+      "excerpt": "",
+      "publisher": "TechRadar"
+    },
+    {
+      "title": "Google just changed how Android 18 will be released, and here's the full timeline",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVczcUlDVlphS1A4Ukt3OURoLTNfR0h1RmF0RW9VVHdyd3FicHZIX2FWNndMYVFxa2U2MEFSTmpJWXM1ZzhybGRZRkdWSHdPalRwOVBGcHFTNk9pQ3BDaW1ZdElScTFtcGVJeDVoWEhWMEFXTmNLdDJtYUh6MUVLUm01YUo?oc=5",
+      "excerpt": "",
+      "publisher": "Android Authority"
+    }
+  ],
+  "topic": "Google just dropped Android 18 beta 1 — here's how to get started",
+  "viral_score": 74.5,
+  "hn_id": "rss-664c2269dec7",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-06T22:50:31.368805+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-just-dropped-android-18-beta-1-here-s-how-to-get-started-rss-664c2269dec7"
+}
