@@ -1,0 +1,45 @@
+{
+  "title": "Google Replaced Chrome P-256 Signing Key Days Before NSA AI Cryptography Warning",
+  "summary": "Multiple outlets report Google rushed to swap Chrome's P-256 cryptographic signing key approximately 11 days before the NSA issued a warning regarding AI-driven cryptography discoveries. Chrome is also slated to stop trusting ECDSA P-256 certificate authorities starting March 2027.",
+  "paragraphs": [
+    "According to XDA Developers, Google rushed to replace its P-256 signing key in Chrome 11 days before the NSA's AI cryptography warning [1]. A separate report from OfficeChai states that Google Chrome will stop trusting ECDSA P-256 Certificate Authorities from March 2027, noting this move comes days after the NSA warning on AI cryptography discoveries [2]. The NSA warning referenced in these reports pertains to potential vulnerabilities exposed by artificial intelligence advancements in cryptanalysis. The supplied excerpts do not contain the specific date of the NSA warning, the Chrome version number containing the key replacement, or the technical details of the AI discoveries cited by the NSA."
+  ],
+  "original_analysis": "The proximity of the key rotation to the NSA advisory suggests Google may have received advance notice or acted on parallel threat intelligence regarding the viability of P-256 curves. The planned deprecation of P-256 CA trust in 2027 indicates a long-term migration strategy toward post-quantum or stronger classical primitives, accelerated by the recent AI-related assessment. However, without access to the full articles or the NSA advisory text, the causal link between the warning and the immediate key swap remains unconfirmed.",
+  "verification_questions": [
+    "What is the exact date of the NSA advisory on AI cryptography discoveries?",
+    "Which specific Chrome version or release channel received the P-256 signing key replacement?",
+    "Does the NSA advisory explicitly recommend replacing P-256 keys or deprecating the curve?",
+    "Can the full text of the XDA Developers and OfficeChai articles be accessed to verify technical details?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google rushed to replace its P-256 signing key in Chrome 11 days before the NSA's AI cryptography warning",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnhoMjVaNDVpeVpDaG9IZWtpa1Y3RUFYQ2ZnSWZvcHd6ejNySTVoU1JhTHBUSnRJQ0JpZllGMmhqVEZid3RJMWJ3SkpGZm85cjJhLVEtNWpfbmM3THVTWnVTOHhBMnBFYlNXd05nZGRJcjNXdzN3amtIOXJhM2FyTzJiZlQ3enpVdGJLbXZMdGRES1E3ai1vUWY1N2IyQQ?oc=5",
+      "excerpt": "",
+      "publisher": "XDA"
+    },
+    {
+      "title": "Google Chrome Will Stop Trusting ECDSA P-256 Certificate Authorities From March 2027, Days After NSA Warning On AI Cryptography Discoveries",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR0JpRzNsRTVKM2UwM3lQR2U2N2tpd0dBQU1RS1Z6SUpNdU0wN2I5T0phUUZiS1dWM0NuVmFGcllwM2tPdGJTdGVtVV9JMkJLS2J3dmRMUjFvcnEyM21EOXFOMnYzaW1XaWxkSzFmM0RkZUpRa0M5MnNJcHAzN25SUzl5aFEzLTRnSTlPSzVjenVnQlA3dDVEVVRxcXkzaGxhalVtVWhwY0ZNUjBwdTBjU2pzcUdJX0xNM2FKb2N5ZWw0cFpVVnZ4U2NFWjFac1lKdzZzaTc1QVIzRFhRci02LU5rc3FXT2VrenU5Y0I4SFI4d0p0TUlscg?oc=5",
+      "excerpt": "",
+      "publisher": "OfficeChai"
+    }
+  ],
+  "topic": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+  "viral_score": 84.1,
+  "hn_id": 50775498,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-06T01:47:28.299737+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai-crypto-warning-50775498"
+}
