@@ -1,0 +1,47 @@
+{
+  "title": "Reports Claim Claude Code Uses Customer Tokens to Draft Bug Reports by Default",
+  "summary": "Several online reports say Anthropic's Claude Code tool spends users' tokens generating bug reports about itself, reportedly enabled by default. The available material is limited to headlines and no excerpts, so details are unverified.",
+  "paragraphs": [
+    "Online reports claim that Anthropic's Claude Code, a command-line coding assistant, uses customers' own tokens to prepare bug reports about the tool itself, and that the behavior is switched on by default [1][2][3]. The claims circulated through a social media post and were picked up by technology outlets including Root-Nation.com and Notebookcheck [1][2][3].",
+    "The available source material consists only of headlines; no article excerpts, documentation, or statements from Anthropic were provided. As a result, key details cannot be confirmed, including how the feature works, whether users are notified, how many tokens are consumed, and whether the setting can be disabled. The headlines do not specify when the behavior began or which versions of Claude Code are affected.",
+    "Because the underlying reporting could not be reviewed, this draft should be treated as unverified. Readers should not assume the claims are accurate until Anthropic or the original publications provide fuller information."
+  ],
+  "original_analysis": "If confirmed, the reports would raise practical questions for developers about cost visibility and consent in AI coding tools, since token usage is typically billed to the customer. The framing in the headlines suggests a default-on setting, which, if accurate, could draw scrutiny from enterprise buyers in the US, Canada, UK and Europe who track AI tool spending. However, this analysis rests entirely on unverified headlines and should not be presented as established fact.",
+  "verification_questions": [
+    "Do the original articles contain direct evidence, such as documentation or screenshots, supporting the claim that bug reporting is on by default?",
+    "Has Anthropic published any statement, changelog entry, or documentation addressing this behavior?",
+    "Can the original sources at Root-Nation.com and Notebookcheck be accessed and reviewed in full rather than via headlines?",
+    "What is the original social media post, and does it provide reproducible details?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Claude Code spends your tokens on bug reports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3haaFVMd1gxcTJaaFhETXhzQ3NQVFNuX2I0bEFvYmd1RzRYVWVWbkY3akw0ZGYtSzNzNlJOQ1JiMjhuTzNTRDdBOWZjVkNCamNmalhESnZRQkZLZ2N6MHI5cW4wY2NTYWhKT2FjamVhZDl2c19oS0xPTkVOTE5zMzdLS2ZoMm1qckdHcTZ3?oc=5",
+      "excerpt": "",
+      "publisher": "Root-Nation.com"
+    },
+    {
+      "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5",
+      "excerpt": "",
+      "publisher": "Notebookcheck"
+    }
+  ],
+  "topic": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "viral_score": 91.2,
+  "hn_id": 50788769,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-07T08:33:50.336597+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "claude-now-burns-your-own-tokens-preparing-bug-reports-for-anthropic-50788769"
+}

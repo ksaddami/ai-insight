@@ -1,0 +1,51 @@
+{
+  "title": "Bitcoin Hovers Near Three-Year Low Amid AI Encryption Concerns",
+  "summary": "Bitcoin is trading at its lowest level in nearly three years, with multiple outlets attributing the decline to market fears that advances in artificial intelligence could eventually threaten the cryptographic foundations securing the network.",
+  "paragraphs": [
+    "Reuters reports that Bitcoin is hovering at its lowest point in almost three years, hurt by an \"AI threat to encryption\" [1]. The same headline and core claim appear in syndicated feeds from Lexington Herald Leader [2], TradingView [3], and KLSE Screener [4]. None of the available excerpts provide the specific Bitcoin price level, the date the low was reached, or technical details regarding the specific AI advances cited as the catalyst. The reports do not specify whether the threat refers to immediate cryptanalytic breaks or long-term risks to algorithms like SHA-256 or ECDSA. No quotes from analysts, researchers, or market participants are included in the supplied material."
+  ],
+  "original_analysis": "The uniform attribution across four distinct platforms suggests a single wire story is driving the narrative. While quantum computing has long been discussed as a theoretical risk to elliptic curve cryptography, linking a near-term price drop specifically to \"AI\" rather than macro liquidity, ETF flows, or regulatory action is a notable shift in market rhetoric. If the market is pricing in a theoretical AI-driven cryptanalysis breakthrough, it implies a drastic reassessment of Bitcoin's long-term store-of-value proposition. However, without the full article text, it is impossible to verify if the Reuters piece cites a specific research paper, a credible threat model, or merely speculative trader sentiment.",
+  "verification_questions": [
+    "What specific AI development or research paper does the full Reuters article cite as the basis for the encryption threat?",
+    "What was the exact Bitcoin price level and timestamp for the \"lowest in almost 3 years\" claim?",
+    "Does the original reporting distinguish between symmetric encryption risks and the asymmetric cryptography (ECDSA/SHA-256) securing Bitcoin?",
+    "Can the original Reuters URL be accessed directly to verify the full context and sourcing?"
+  ],
+  "category": "Security",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uWEQtMFUyc0lHODBwVDlmNDhLdHUwWE1vZTdSemVEQWgxQ3Jnc1d4UjY5TjJXYXpiRGN0ckxPb2wyanpMdG5mUkhzSTBQc2lqVmhDVmI1U3otU0xURmxwRVUwN001NmhBTTFQeg?oc=5",
+      "excerpt": "",
+      "publisher": "Lexington Herald Leader"
+    },
+    {
+      "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOVJPVUlNU0JTZzFNY2F2c1gxN1RublBlbnJ3WlZKeHhCWHdCQ1hvWUZMQ0VzcllJNmdRQjhkZlRjTE5rOHZXR2g5OFpHVGU5YUg5N0VvMW1qR0tDbi1BUnN4dWlCU1dNVVFpZS1KaHFLUzJnMjZIU0k3RFkxeWxYT2pJcjRpVmhDbGpXOVNqYXhqRGc1ZHIyc09VUkc1QVZ6djA3dGlheGZvVzJ4VGpFTjJHS1J5V09zZjNuTnpXLXVnWlNPcFBqTTNQdjBEc0xlUHYzalhOXzI2aVRXU3g4?oc=5",
+      "excerpt": "",
+      "publisher": "TradingView"
+    },
+    {
+      "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3dxMUx1YnZyLTgxRVNobGJFSE5fWnJRS3VUSDlVMVl0LXdBaGladHA0SzhBcDVXczRfTEFnVFU4ZnZkbVRmZzJIbWE2QWdWNWEyc3JLajNlSzk2aWtyTWZVOW9hM2JjdS1ocHpWMXJzZE9CT1M3bnlJNDZuWTN3aWU4TGN4Q3BjR0M3Z1NiZEE4YWotU1VGUERvS2lZclA0YUc1dG9kMkdZbDUxaTNLclo0Ql9NS1o1X2xXS1hOR0ozdw?oc=5",
+      "excerpt": "",
+      "publisher": "KLSE Screener"
+    }
+  ],
+  "topic": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+  "viral_score": 83.4,
+  "hn_id": 50790346,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-07T08:34:10.996257+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-50790346"
+}
