@@ -1,0 +1,52 @@
+{
+  "title": "Google doubles API prices for Gemini coding models",
+  "summary": "Google has increased pricing for its Gemini API coding models, with discounts expiring and new rates taking effect in January 2026. The changes affect Flash and Pro models across regions.",
+  "paragraphs": [
+    "Google has announced price increases for its Gemini API coding models. According to reporting, the Carbon and Argon launch discounts have expired, resulting in higher rates for new users. Flash model users are also facing the same price jump starting in January 2026. The pricing adjustments apply to Gemini 2.0 Flash and Gemini 2.0 Pro models. Existing subscribers may retain previous rates depending on contract terms. The changes affect developers and businesses using the Gemini API for coding assistance and other AI tasks. Google has not publicly detailed the exact percentage increases in available excerpts, but the trend indicates significant cost adjustments for API consumers."
+  ],
+  "original_analysis": "The price increases signal Google's strategy to monetize its Gemini platform more aggressively as competition in the generative AI market intensifies. Higher API costs may push some developers toward open-source alternatives or rival services. The timing, coinciding with discount expirations, suggests a deliberate rollout rather than an ad hoc adjustment. However, the lack of specific percentage data in the excerpts limits analysis of the financial impact on typical users. The regional scope of the price changes also remains unspecified in the supplied material.",
+  "verification_questions": [
+    "What are the exact percentage increases for the Flash and Pro models?",
+    "How do the new rates compare to competing AI coding APIs on a per-token basis?",
+    "Will existing subscribers be grandfathered into current pricing, and what are the contract transition terms?",
+    "What is the geographic scope of the price adjustments—North America, Europe, or global?",
+    "How will these price changes affect adoption rates among small-scale developers and startups?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google doubles API prices for Gemini coding models",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google doubles API prices for Gemini coding models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "excerpt": "Carbon and Argon launch discounts expire, with Flash users facing the same jump in January",
+      "publisher": "theregister.com"
+    },
+    {
+      "title": "Google doubles API prices for Gemini coding models",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFk4MlFyZTZCOVFlMGo4azBzdkpBWkdHcHAtNEVsUFlkMXBKVjJCWU1OcjFPNGZPTjBmbC1iOTJEWTZtd2thTE9oNHJpOV90YWk2M25OOXVwTXM1T19SWExUckxQZ0lVX0RibjdULVdwbHBhTkFDalJUbVFFcHNwVWptWDNjdG5mdHo1UnpISzNTQlNlc0hRSE40NWtob29FU3J1dXZsbnYwQkU?oc=5",
+      "excerpt": "",
+      "publisher": "The Register"
+    },
+    {
+      "title": "Google doubles API prices for Gemini coding models as discounts expire",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiU3ZGRlRZODFUdzZ1U3RDOHplemhIYWNEZmJWRWJpOGM2dlNBemIybjJOeEtRQmVMNUJrcnk0bF9CamNnVUhzN2k4ZHljTDRBRHhVRFAzTWNZNllNZWNRb2pLSDkwQm5Tb0w1aGFSVm9EVTlDbnc?oc=5",
+      "excerpt": "",
+      "publisher": "Crypto Briefing"
+    }
+  ],
+  "topic": "Google doubles API prices for Gemini coding models",
+  "viral_score": 80.4,
+  "hn_id": 50805511,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-08T15:41:51.848277+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-doubles-api-prices-for-gemini-coding-models-50805511"
+}

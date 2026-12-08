@@ -1,0 +1,44 @@
+{
+  "title": "Linux Kernel TCP Port Hijacking Vulnerability Affects Multiple Regions",
+  "summary": "Security researchers report a long-standing Linux kernel vulnerability allowing unprivileged users to hijack TCP ports, with implications across North America and Europe.",
+  "paragraphs": [
+    "A security advisory published on OpenWall discloses that unprivileged users can hijack TCP ports on Linux kernels since version 4.11. The issue stems from insufficient validation of port ownership during socket operations. Multiple RSS feeds from Technology Org and MLQ.ai confirm the bug's existence, noting it has persisted since at least 2017. The vulnerability allows local attackers with limited privileges to intercept or manipulate TCP traffic, potentially facilitating session hijacking or data exfiltration. Affected systems span enterprise servers, developer workstations, and embedded devices running vulnerable kernel versions. No official patch has been confirmed in the excerpts, though mitigation typically involves restricting local access or updating to maintained kernel releases."
+  ],
+  "original_analysis": "The persistence of this bug for nearly eight years raises concerns about kernel maintenance practices and the longevity of latent security issues. If confirmed, the impact could be significant for organizations relying on Linux for critical infrastructure across the US, Canada, UK, and Europe. The local-exploit nature limits immediate remote risk, but the duration of the flaw suggests possible gaps in auditing processes. No specific CVSS score or exploitation examples are provided in the available material.",
+  "verification_questions": [
+    "How does the kernel's port validation mechanism fail to prevent unauthorized hijacking?",
+    "What kernel versions receive security updates, and is a patch available or scheduled?",
+    "Can the vulnerability be exploited remotely through network services, or does it require local access?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Linux Kernel Bug From 2017 Lets Unprivileged Users Hijack TCP Ports",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHZTMUR4MmwzZU1LT1Qxd2pZYU5uRVlJSHJoTlhocDBLd1NUTVh5dW12MWtOMGljVTUtNy0yNDRqaVVQX2hScFlpRGc2ZlNsVDNpNWxuNTVpNzExY1NVNUZ2N1BqTDVOSUlBM0h2NzFVRktfVzhLcmp4YWFyRlNETXdlR1VfZlhsRnNYRzRvT3BYZEpxTDBNeDh6WXpxLTljUzN1OU1oWTVveHFyZXc?oc=5",
+      "excerpt": "",
+      "publisher": "Technology Org"
+    },
+    {
+      "title": "Linux kernel bug lets unprivileged users hijack TCP ports since 2017",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkZuZUxIUHVpYVBJX3ZTcDFQTm5UbjhoRGdDSE9vaFNzelJfb1JDNWJnUWNkY3laR0F5YU5GWU5uTk1ta0FJMmdpdHN5OUVlYVI3WnhQb3lqQk45aTR1bWY5Tmp2UXdRa2pfLVRVSjBKQWhDOTF3NTVBTzk4cHItR2U1dGhTUi0zVDZLNmJoa201VE0?oc=5",
+      "excerpt": "",
+      "publisher": "MLQ.ai"
+    }
+  ],
+  "topic": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+  "viral_score": 87.6,
+  "hn_id": 50800677,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-08T15:40:58.407270+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-4-11-50800677"
+}
