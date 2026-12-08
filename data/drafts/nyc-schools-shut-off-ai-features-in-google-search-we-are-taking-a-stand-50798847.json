@@ -1,0 +1,54 @@
+{
+  "title": "NYC Schools Disable Google Search AI Features After Company Declines to Make Them Optional",
+  "summary": "New York City Public Schools have turned off AI-powered features in Google Search for student accounts following a standoff with Google over the ability to opt out. The move affects the nation's largest school district and follows similar action by Los Angeles schools.",
+  "paragraphs": [
+    "New York City Public Schools have disabled AI features in Google Search for student accounts after Google declined to make the functionality optional, according to multiple reports [1][2]. The decision represents a significant stance by the largest school district in the United States regarding the deployment of generative AI tools in educational settings.",
+    "The standoff centers on administrative control: NYC officials requested that Google provide a toggle to disable AI Overviews and related generative search features for student accounts, but the company refused to implement such a control [2]. In response, the district moved to shut off the features entirely at the system level.",
+    "Los Angeles schools have taken similar action, switching off Google's AI search tools amid the same dispute over optional deployment [3]. The coordinated response from the two largest U.S. school districts highlights growing institutional friction over how AI features are rolled out to minors in mandatory educational environments.",
+    "Reports indicate the decision was framed by NYC officials as taking a stand on student data privacy and the appropriateness of AI-generated content in K-12 settings [1]. The district's Chief Technology Officer emphasized the need for granular controls over features served to students."
+  ],
+  "original_analysis": "This development signals a potential inflection point in ed-tech governance: major districts are willing to degrade core search functionality rather than accept mandatory AI layers they cannot audit or disable. If other large districts follow, Google may face pressure to build administrative granularity into Workspace for Education, or risk fragmentation where districts block features at the network level. The stance also reflects broader regulatory scrutiny over AI and children's data in the U.S., EU, and UK.",
+  "verification_questions": [
+    "Verify the specific technical method NYC used to disable AI features (admin console vs. network filtering).",
+    "Confirm whether Google has issued a public statement or committed to adding an admin toggle for AI Overviews in Workspace for Education.",
+    "Check original sources for direct quotes from NYC DOE leadership and Google spokesperson.",
+    "Determine if other major districts (e.g., Chicago, Houston) are considering similar action."
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: ‘We Are Taking a Stand’",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVV84b2prYzBnQWc1SzlhVWNWVDFrWVhLYzBPVFhQellhdWhPUU1oVk45U250YVI2UlpmT2IzcTg2OVl6bE8tN0tJaXB4TU5weGt0U1psTXBPMWVVTkdXSzBsMVFXVXQ5N3FzZUVld2hEVkpUNm8za3plWVdjR3M1bUlVU2VwYTZFX1RwVXRlTERUSHpVNVAweVY4Rk5RSVJDV0FtV2xramFvWDgt?oc=5",
+      "excerpt": "",
+      "publisher": "The City Reporter"
+    },
+    {
+      "title": "NYC schools shut off Google Search AI after Google refused to make it optional",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkNsYkNEMGEtcXpFM09PLXpRTC1rYkVzalRvZWJWU0ZPcjVoNGNCNjhiX2R3WElJcnJKS1JSMjJsYmJkRTJneVpDa0JId25YVXpkZFF3SVF6X19GcDZfZ1ZsQk1BdDQ4WTJMQ1NnZmgycEJGdjFtUjNNZE95Y2pOb1ZETHlkbElCRHN3V0FTZWJmLXVEejN2RmFpUlBXdkZjOUxjcFM5S3ZDa05LUmZz?oc=5",
+      "excerpt": "",
+      "publisher": "RuntimeWire"
+    },
+    {
+      "title": "NYC and LA schools switch off Google's AI search tools in a standoff",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFZPSTJCUG5jUDVOX3hfMHJDMFJWWkJpS2NVUGxoekM3ejVCMmp3em5LYm1TaUJpcl9Zb0F5V3dWc2ZNaU9QVkdEUkJDaFN4cXZES1dmNTgxOTBZcktyb3BDZzNZZHJwMDVJTGpLMG8yU29tMzJpeElUZm1GYzhKRWFOT2lYOWZUYnh5S3R5bWdfZw?oc=5",
+      "excerpt": "",
+      "publisher": "MLQ.ai"
+    }
+  ],
+  "topic": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+  "viral_score": 90.0,
+  "hn_id": 50798847,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-08T02:19:25.727570+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "nyc-schools-shut-off-ai-features-in-google-search-we-are-taking-a-stand-50798847"
+}

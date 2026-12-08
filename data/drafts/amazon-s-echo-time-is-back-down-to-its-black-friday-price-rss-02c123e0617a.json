@@ -1,0 +1,53 @@
+{
+  "title": "Amazon Restores Black Friday Pricing on Echo Time, Echo Spot, and Echo Dot Max",
+  "summary": "Amazon has returned several Alexa devices to their Black Friday sale prices, including the new Echo Time smart alarm clock, Echo Spot, Echo Show 8, and Echo Dot Max, with discounts reaching up to 59 percent.",
+  "paragraphs": [
+    "The Verge reports that Amazon has brought back many Black Friday deals on its Echo smart speakers and displays [1]. The most notable discount highlighted is on the new Echo Time, which is once again down to its Black Friday price [1]. The sale also includes up to 59 percent off the Echo Spot smart alarm clock and the latest Echo Show 8 [1].",
+    "Android Authority confirms the Echo Dot Max has dropped back to its Black Friday low of $49.99, representing a 58 percent discount [2]. The outlet describes the device as a smart speaker and smart home hub in one [2].",
+    "Additional coverage from Kotaku notes the Echo Spot is back at a record low with 59 percent off [4]. Google News syndication also carries The Verge's report on the Echo Time price drop [3]."
+  ],
+  "original_analysis": "The coordinated return to Black Friday pricing across multiple Echo form factors — smart alarm clocks (Echo Time, Echo Spot), smart displays (Echo Show 8), and speaker-hub hybrids (Echo Dot Max) — suggests a broad inventory clearance or sustained holiday push rather than isolated promotions. The Echo Time's inclusion is notable as a newer product already seeing aggressive discounting, which may indicate softer early adoption or a strategy to rapidly build install base for the form factor. The Echo Dot Max at $49.99 undercuts many standalone Zigbee/Thread hubs while adding speaker functionality, potentially disrupting the entry-level smart home hub segment.",
+  "verification_questions": [
+    "Verify current pricing and discount percentages on Amazon.com, Amazon.ca, Amazon.co.uk, and Amazon.de for all mentioned models",
+    "Confirm Echo Time launch date and MSRP to contextualize the depth of this discount",
+    "Check whether Kotaku's \"record low\" claim for Echo Spot is accurate historically",
+    "Determine if these are limited-time \"Deal of the Day\" offers or sustained through a specific date"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "excerpt": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Echo Dot Max drops back to its Black Friday low of $49.99",
+      "url": "https://www.androidauthority.com/deal-echo-dot-max-3743561/",
+      "excerpt": "Amazon's Echo Dot Max is 58% off again, a smart speaker and smart home hub in one.",
+      "publisher": "androidauthority.com"
+    },
+    {
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORHZqaFRDaU81VTFrTWtCTnBocFVqaXdmeTVlODU3QVF6V3EwMU9tbmtoV3RYeG16QWJiTWp5Ul9faC1ZNVJZWXMxeEYxV245bG9GZ0VVMExlNlpCSnRJeEZHSFBPREdmN3Zfek1Ocl93QTE4NFZINmt6VXZaa1JMNWVQTG5JbnFnNXB4UmRB?oc=5",
+      "excerpt": "",
+      "publisher": "The Verge"
+    },
+    {
+      "title": "Amazon Echo Spot Gets a Black Friday Encore This December, Back at a Record Low With 59% Off",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDZjSHZLZDgwX3B3dEdULUdvZmczZ2RBTEZmc055b1pmNVRleFVxT1k0d0l0clhPN1loRlNLaXl4SEVmeHFWYXY1MXMyYW83bFoxbnJoYTJFRU1vSkhoWGtCR0pfRUtsLUZyWDIxWkJpcm9sNW1WcEQ1eUtiZWxfN01lellYcXVBYkprVUtBSVdOcXQ3MG9UVklnMWtXRW42bXZvckhiX21ha2F4ekp3eVAtRzRGSGFOdkQ1Tw?oc=5",
+      "excerpt": "",
+      "publisher": "Kotaku"
+    }
+  ],
+  "topic": "Amazon’s Echo Time is back down to its Black Friday price",
+  "viral_score": 75.4,
+  "hn_id": "rss-02c123e0617a",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-08T02:19:55.740739+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "amazon-s-echo-time-is-back-down-to-its-black-friday-price-rss-02c123e0617a"
+}
