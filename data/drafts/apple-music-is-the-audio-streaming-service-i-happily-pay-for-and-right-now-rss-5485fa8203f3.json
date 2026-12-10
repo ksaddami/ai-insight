@@ -1,0 +1,47 @@
+{
+  "title": "Apple Music Offers Three-Month Free Trial for New Subscribers",
+  "summary": "Apple Music is providing a three-month free trial to eligible new subscribers on individual or family plans, with the promotion valid until January 6 before auto-renewal at standard rates.",
+  "paragraphs": [
+    "Apple Music is currently offering a three-month free trial to new subscribers, according to reports from TechRadar and MobileSyrup [1][2]. The promotion applies to individual and family plans and can be redeemed on iPhone, iPad, Mac, or Apple Vision Pro devices [2].",
+    "MobileSyrup reports the offer is valid until January 6, after which plans will auto-renew at $11.99 per month for individuals or $19.99 per month for families [2]. TechRadar describes the offer as available for a \"limited time\" for \"eligible users\" [1]. Neither source specifies whether the promotion is available globally or restricted to specific regions such as the US, Canada, UK, or Europe.",
+    "The Google News link [3] appears to reference the same TechRadar article but provides no additional details in its excerpt."
+  ],
+  "original_analysis": "The promotion represents a standard customer acquisition tactic, extending the typical one-month trial to three months. The January 6 deadline suggests a holiday-season push. The auto-renewal pricing aligns with Apple Music's current US rates, though international pricing may vary. The lack of geographic specificity in the sources means readers outside the US should verify local availability and pricing before signing up.",
+  "verification_questions": [
+    "Is the three-month free trial available in the US, Canada, UK, and EU markets simultaneously?",
+    "What are the exact auto-renewal prices in Canadian dollars, British pounds, and euros?",
+    "Does \"eligible users\" exclude previous Apple Music subscribers or those who have used prior trials?",
+    "Can the original TechRadar and MobileSyrup articles be accessed directly to confirm the January 6 deadline and terms?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Apple Music is the audio streaming service I happily pay for — and right now you can get 3 months for free",
+      "url": "https://www.techradar.com/audio/apple-music/apple-music-is-the-audio-streaming-service-i-happily-pay-for-and-right-now-you-can-get-3-months-for-free",
+      "excerpt": "You'll want to listen up to this offer, as eligible users can score themselves three months of Apple Music completely free of charge for a limited time.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "New subscribers can grab Apple Music free for three months",
+      "url": "https://mobilesyrup.com/2026/12/08/apple-music-free-three-months/",
+      "excerpt": "Apple Music is offering 3 months free to new subscribers. New subscribers to individual or family plans only can receive three months free on iPhone, iPad, Mac or Apple Vision Pro. The offer is only valid until Jan. 6. Following the three months free, your plan will auto-renew at $11.99/mo for individuals or $19.99/mo for […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Apple Music is the audio streaming service I happily pay for — and right now you can get 3 months for free",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdXc2VE5YUC1pQUthaFlXVF94Rm96LUZYMS1zVlUxVHNhRkxlbVM3bEN0Nm5rZDB6d3RCZXhkZ05FQjlfbUVCR3hiTnI3NHlkNTB5ejZ2NTF6UVJDaFI3cUwwVS1NeTZYVWNBYjliZVJBeDJBT1gxS1JNcW5vSWJwalhVZ1F6cHJDTGFPeEgyaWMtRnhRMjN1dDBzWktURXhaNERrVlZlSHhBaU9PYUNHVVhNNWpUb2ZDU0J6bm1LNk5iaHpfR0lFRFVOSjl0VzhVTWRxRjQzMXMtMjVhWWdPdWhn?oc=5",
+      "excerpt": "",
+      "publisher": "TechRadar"
+    }
+  ],
+  "topic": "Apple Music is the audio streaming service I happily pay for — and right now you can get 3 months for free",
+  "viral_score": 77.8,
+  "hn_id": "rss-5485fa8203f3",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-10T08:54:33.428402+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "apple-music-is-the-audio-streaming-service-i-happily-pay-for-and-right-now-rss-5485fa8203f3"
+}
