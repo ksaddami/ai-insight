@@ -1,0 +1,52 @@
+{
+  "title": "DeepSeek Reportedly Targets $250 Billion Valuation in Shanghai IPO",
+  "summary": "Multiple outlets report that Chinese AI startup DeepSeek is preparing for a Shanghai initial public offering that could value the company at approximately $250 billion, with some sources citing a potential February 6 filing target.",
+  "paragraphs": [
+    "Chinese artificial intelligence company DeepSeek is reportedly planning an initial public offering in Shanghai that could value the firm at around $250 billion, according to multiple technology and financial news outlets [1][2][3][4]. The reports, aggregated from sources including TradingView, Digg, and shattered.io, suggest the company is moving toward a public listing with a valuation that would place it among the world's most valuable AI enterprises.",
+    "One source indicates a specific filing target date of February 6, though this detail appears in only a single report [4]. The $250 billion figure represents a significant valuation for a company that gained global attention in early 2025 for its open-weight reasoning models developed at reportedly lower costs than Western counterparts. None of the available excerpts provide confirmation from DeepSeek, Chinese regulators, or underwriting banks regarding the timeline or valuation."
+  ],
+  "original_analysis": "If accurate, a $250 billion valuation would signal extraordinary investor confidence in Chinese AI capabilities despite ongoing U.S. export controls on advanced semiconductors. The reported Shanghai listing venue suggests DeepSeek may be prioritizing domestic capital markets amid geopolitical tensions. However, the reliance on secondary aggregators without primary source verification—such as a CSRC filing, Reuters wire, or company statement—means this remains unconfirmed speculation. The February 6 date, if real, implies imminent regulatory action.",
+  "verification_questions": [
+    "Has Reuters or another major wire service published a confirmed report on this IPO?",
+    "Can the February 6 filing target be verified through the China Securities Regulatory Commission (CSRC) or Shanghai Stock Exchange?",
+    "Has DeepSeek issued any official statement regarding IPO plans?",
+    "What are the primary sources for the $250 billion valuation figure?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "DeepSeek plans Shanghai IPO at $250B valuation: Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEVpdU5Ta1UtbkZudXhTWEVrNFV2dzdlek10cVBJY0otSHBwYUxxUWdXbUtmbUo5T1BjTmJjMXVmNVZIS1JIVm5seHoweGdZV1hXU3dPNllFbHRacjJrSDNMOXJ4bFp5cmRDNnFab3FRR2FFUVBXN0F6dzNoZEFFQzgyZDNtZFJSaDFCQndIdzlmMlRiQVlyU2JHU1Ztd0dWZnR3T1lwY1FRT2tEdm5ueTAzRVFETVE?oc=5",
+      "excerpt": "",
+      "publisher": "TradingView"
+    },
+    {
+      "title": "DeepSeek reportedly eyes a $250 billion IPO valuation. That’s quite a markup.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzV1NKWDJoaHVZTFRpWnhqNHJLRlZiVUdpdGt1MFBIeW80ZXZTTnFGa29TTU1jLU56azJwSTUxeVpvcVRWanJ1OXpUdWFVUTBPeEE?oc=5",
+      "excerpt": "",
+      "publisher": "Digg"
+    },
+    {
+      "title": "DeepSeek Eyes $250B IPO Valuation, Feb. 6 Filing Target",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFgyVVJDVDR0aVlaZUdxM3E5S0VCWmJuVWlFbTZ2QUVhODBaYkd3TEtpNkN3WkhyYk9LRXNfaDFJcGg3MW96UWJJRTZNNU5CbkF0Mmhpd1dnMVhpaEZYb2lpRXg2eFcwSTh5WG50M2lRVGNreGJBSkx6MU1YZFNEWXZHMkV4ZlQ4SmV3Tm8zMmxmbVpRallHV01mVVZBTUZGeGVTcA?oc=5",
+      "excerpt": "",
+      "publisher": "shattered.io"
+    }
+  ],
+  "topic": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+  "viral_score": 91.5,
+  "hn_id": 50842707,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-11T05:59:30.088658+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "deepseek-reportedly-seeks-a-250b-valuation-in-a-shanghai-ipo-50842707"
+}

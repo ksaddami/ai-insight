@@ -1,0 +1,50 @@
+{
+  "title": "Google Announces Gemini Transcribe 1 and Transcribe Live 1",
+  "summary": "Google has introduced two new AI-powered speech models, Gemini Transcribe 1 and Transcribe Live 1, designed for real-time and batch transcription across numerous languages.",
+  "paragraphs": [
+    "Google unveiled Gemini Transcribe 1 and Transcribe Live 1, marking the company's entry into the specialized AI speech model market. According to reports, Gemini Transcribe 1 supports 93 languages and claims a word error rate (WER) of 2.2%. The model is positioned as a significant advancement in automatic speech recognition technology. Transcribe Live 1 appears to focus on real-time transcription capabilities. These announcements were disseminated through Google's official blog and various tech news outlets, indicating a broader push to integrate advanced AI into communication and productivity tools. The rollout suggests Google is leveraging its Gemini model architecture to address the growing demand for accurate, multilingual transcription services."
+  ],
+  "original_analysis": "The introduction of Gemini Transcribe 1 and Transcribe Live 1 represents Google's strategic expansion beyond general-purpose AI models into domain-specific applications. By supporting 93 languages with a claimed low WER, Google aims to compete in the enterprise and accessibility sectors. The distinction between the \"1\" batch model and the \"Live\" real-time model suggests a tiered approach to meeting different user needs, from recorded media processing to live meeting captioning. This move could accelerate the adoption of AI transcription in global businesses, though the actual performance and reliability of the models across diverse accents and noisy environments remain to be independently verified. The focus on a high language count also aligns with Google's history of prioritizing global reach in its product development.",
+  "verification_questions": [
+    "How does the 2.2% WER for Gemini Transcribe 1 compare to established commercial speech recognition engines?",
+    "What specific real-time latency and accuracy metrics are available for Transcribe Live 1?",
+    "Can the 93-language support be confirmed regarding dialect and accent variations?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEdXcUh6LTY0MzJkWUVDN1NGd2FNQWNuanR1YjFnMFJ5aVpkTlU1RGJLQ3pVeHpiYW52YkpuM0E5Mm9wVXduenAxN1A1VnpoMGRMeFJyN3Zqa3MtSWl1QmJYVmtqakduVHI0YXhVWlZRaG8weUN1WmNRWUZPcTJWandTbWJBOS1QRnpyaWJUVmhNU0U?oc=5",
+      "excerpt": "",
+      "publisher": "TestingCatalog AI News"
+    },
+    {
+      "title": "Google Gemini Transcribe 1: New AI Speech Models",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1NxZHJNVHVPc0VSd1ZpSUV2cG9UVnJZUkhsYkdTbEtHWVBlZEpBdjJTRDFMaXR1Xy10cWZ1N3NaelVOeUxVSVBmUlpGel9Pd0g0T3I1eWlMNmRIamstekQtekpEZXQySXRWXy1hLXZrM3E2MkxPQ21UZkJubVcyOXRmcFlzS3BaSW1aM1lGMUZzWU85X0lvNEVUNlgtWXhiaE84allKOEVnRThmME1OaDRhRVVySW9rTm5IWlRB?oc=5",
+      "excerpt": "",
+      "publisher": "KarloBag.eu"
+    },
+    {
+      "title": "Google Debuts Gemini Transcribe 1 With 93 Languages, 2.2% WER",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUNmQzRiVnkzT2tLOE5rWDZqRkVlbmdkalI3SW9Ld3l6dy1SNkFHZFlQWVVFVFU3TWpkOTFwNkRvSFNJenBwQlEtc2xYcHRPRk0xXzhaQjNmUlUwdTlmZFlzT19vOUZ6OE5pSV9vT2VXTF95X1BTTkYxVFlkLWFKWnB5UWJIYnFKNHF0OURn?oc=5",
+      "excerpt": "",
+      "publisher": "AI Weekly"
+    }
+  ],
+  "topic": "Gemini Transcribe 1",
+  "viral_score": 91.0,
+  "hn_id": 50841026,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-11T05:59:38.999383+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "gemini-transcribe-1-50841026"
+}
