@@ -1,0 +1,44 @@
+{
+  "title": "Waymo Insurance Claims Analysis Raises Safety Questions",
+  "summary": "Swiss Re and Google News sources examine insurance claims data related to Waymo's autonomous driving operations, focusing on safety metrics and incident frequency.",
+  "paragraphs": [
+    "Insurance industry analysis of autonomous vehicle safety data has become a focal point for understanding real-world performance. Swiss Re's research on Waymo safety claims provides insights into how insurers assess risk for driverless technology. The study measures various metrics related to autonomous mileage and incident rates, though specific figures require verification against primary sources. Google News RSS feeds reference similar analyses covering 220 million autonomous miles, indicating the scale of data being tracked. These reports collectively suggest insurers are developing methodologies to quantify the risks and benefits of widespread autonomous deployment, but the technical details of methodology and specific safety outcomes remain subject to independent review."
+  ],
+  "original_analysis": "The availability of insurance claims data represents a significant shift in how autonomous vehicle safety is evaluated. Traditional safety metrics often rely on controlled testing environments, whereas insurance data captures real-world interactions across diverse conditions. However, claims data alone cannot establish causation; correlation between mileage and incident rates requires careful statistical analysis to distinguish between system performance and external factors like weather, road quality, and human driver behavior. The distinction between insurer risk assessment and public safety claims is important for understanding the broader implications of this data source.",
+  "verification_questions": [
+    "What specific incident categories are included in the Swiss Re Waymo safety claims study?",
+    "How do the 220 million autonomous miles figures compare across different data sources and time periods?",
+    "What methodological adjustments do insurers make to account for confounding variables in claims analysis?"
+  ],
+  "category": "Future Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "What insurance claims say about Waymo safety",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "220 million autonomous miles: What insurance claims data shows about Waymo's safety",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ycHItWnl1ZHFQUzBjNEt4dzhBWTU0U2p6M2RrWUM3bkw5TTlCMFlBaHM3OXF4YkdHZXNJMlp1eGxENndmT0Vzb3NxNUViWmZOSTFBWDYyQS0tYVVyXy11eURPSEtNcl8xZ0pxMmxMQQ?oc=5",
+      "excerpt": "",
+      "publisher": "Swiss Re"
+    },
+    {
+      "title": "What the Waymo safety claims study measures",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TnA4RVdla1JrNlYzYkJnRkhQUXJtQjFlQ05OQmZOb3Y5SEhjZFVxeWJqck1QVDl2WTRqNUFVZnRNb0p4eVNJeE5GS0lIak9Gd3F1QS0zRXlFREZqZ21kR0hyNDVjZndmaTZ3Q0lKaXAwQ2NtdlN5cg?oc=5",
+      "excerpt": "",
+      "publisher": "NeoTeo"
+    }
+  ],
+  "topic": "What insurance claims say about Waymo safety",
+  "viral_score": 92.7,
+  "hn_id": 50857341,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-12T01:38:33.360792+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "what-insurance-claims-say-about-waymo-safety-50857341"
+}
