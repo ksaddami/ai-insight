@@ -1,0 +1,39 @@
+{
+  "title": "OpenAI Publishes Preprint Claiming Proof of Schanuel's Conjecture",
+  "summary": "OpenAI has released a preprint on its GitHub mathematics repository asserting a proof of Schanuel's conjecture, a major unsolved problem in transcendental number theory. The document is dated December 11, 2026. A secondary source summarizes the repository's contents regarding the claim.",
+  "paragraphs": [
+    "OpenAI has uploaded a PDF titled \"Schanuels-conjecture-December-11-2026\" to its dedicated mathematics repository on GitHub, explicitly claiming a proof of Schanuel's conjecture [1]. The conjecture, which concerns the algebraic independence of certain complex numbers and their exponentials, is a central open problem in transcendental number theory and implies results such as the Lindemann–Weierstrass theorem. The preprint is hosted directly in the `openai/math` repository under a `preprints` directory [1].",
+    "A summary article from explainx.ai references the repository contents under the headline \"OpenAI abc Conjecture Proof: What the Math Repo Says,\" though the linked GitHub path corresponds to the Schanuel's conjecture preprint dated December 11, 2026 [2]. The explainx.ai piece appears to discuss the repository's claims regarding the proof [2]. No peer-reviewed publication or formal verification by the mathematical community has been indicated in the available source material."
+  ],
+  "original_analysis": "If verified, a proof of Schanuel's conjecture would represent a landmark achievement in mathematics, resolving a decades-old problem with broad implications for number theory and logic. The involvement of an AI research lab rather than a traditional mathematics department marks a notable shift in how major theoretical results might be pursued. However, extraordinary claims require extraordinary evidence; the mathematical community's scrutiny of the preprint's logic will be the critical next step. The discrepancy in the secondary source's headline referencing the \"abc Conjecture\" while the primary source addresses Schanuel's conjecture warrants clarification.",
+  "verification_questions": [
+    "Has the mathematical community begun formal peer review of the preprint hosted at github.com/openai/math?",
+    "Does the preprint actually address Schanuel's conjecture, or does the repository contain separate work on the abc conjecture as suggested by the secondary headline?",
+    "What is the provenance and reliability of the explainx.ai summary relative to the primary GitHub source?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "OpenAI abc Conjecture Proof: What the Math Repo Says",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmtCVFdsR1loWTl5c0dJanR4bWJNZ201MXhZaXlpbHBmLWRpM2hldXdtUnlXZmgyTXFtbS1lTzlVNUNDSGRfVllVOF9vRF94SHRVR1FIZGI2X3AzZW54cFA1cG9IaHJ4eXVDQ1dQU2VSTjhQMmNnOV85NmlaQ0hPVVB0TEVkRGwxRWdOLXkwMTh2VGhp?oc=5",
+      "excerpt": "",
+      "publisher": "explainx.ai"
+    }
+  ],
+  "topic": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+  "viral_score": 62.7,
+  "hn_id": 50869920,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-13T08:44:18.518100+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "openai-claims-a-proof-of-schanuel-s-conjecture-pdf-50869920"
+}

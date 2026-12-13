@@ -1,0 +1,52 @@
+{
+  "title": "OpenAI Reportedly Misses Revenue Targets as CFO Pushes Back on Slowdown Narrative",
+  "summary": "Multiple outlets report OpenAI missed most November revenue targets, though CFO Sarah Friar is said to be countering the slowdown narrative. Details on specific figures and the nature of the pushback remain limited in available excerpts.",
+  "paragraphs": [
+    "OpenAI reportedly missed most of its revenue targets in November, according to a TechCrunch report citing unspecified sources [1]. The Wall Street Journal also covered the company's financials, noting how much the firm has riding on new model launches, though the specific excerpt provided did not detail the November shortfall [2]. A separate item from Stocktwits indicates CFO Sarah Friar is reportedly countering the revenue slowdown narrative, but the excerpt does not specify her arguments or the forum in which she made them [3]. Google News entries aggregate the TechCrunch and Stocktwits reports without adding new detail [1, 3].",
+    "Available excerpts do not include the specific revenue targets, actual November figures, year-over-year comparisons, or the substance of Friar's reported rebuttal. The WSJ piece is noted as highlighting dependence on new model launches, but the excerpt supplied is empty [2]."
+  ],
+  "original_analysis": "If confirmed, a November revenue miss would signal friction in converting enterprise and consumer interest into recurring revenue at the pace previously forecast. The CFO's pushback suggests management views the shortfall as a timing issue or measurement artifact rather than a demand problem. However, without the underlying numbers or Friar's detailed reasoning, the trajectory remains ambiguous. The WSJ's framing — heavy reliance on upcoming model launches — implies near-term revenue volatility is structural until the next product cycle lands.",
+  "verification_questions": [
+    "What were OpenAI's specific November revenue targets and actual results?",
+    "What specific arguments did CFO Sarah Friar make to counter the slowdown narrative?",
+    "Does the Wall Street Journal article provide quantitative financial details not present in the excerpts?",
+    "Have other financial outlets independently verified the November revenue figures?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+      "excerpt": "",
+      "publisher": "TechCrunch"
+    },
+    {
+      "title": "OpenAI CFO Sarah Friar Reportedly Counters Revenue Slowdown Narrative",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUDlzb0hTZTdpZWFYcFY3aFhzcnRaS3NWRGI4WXp2MjNQbWZwdDUtRkFVOG9JYkZaUXg1a1JLMUJ3RVF6RDNHaGdGM2RzRVl6UWpVNjR0QmN3UTJla21uNWgtQkh5MXN3UU5FODdyRHl3aDFnOWpiTTU0aWp4UlFzTEExQ0xjbFVlUmg2WE1PanpYU2dkNDMtVXRaVTlZSVVDdlE2ZVdmajNWM20zS3lRZDdBYkF2aW1BTXdpNEY2VERlV1A4eUUzRXR0T0Y3MFU?oc=5",
+      "excerpt": "",
+      "publisher": "Stocktwits"
+    }
+  ],
+  "topic": "OpenAI reportedly sees major revenue slowdown",
+  "viral_score": 89.0,
+  "hn_id": 50869544,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-13T08:43:44.407742+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "openai-reportedly-sees-major-revenue-slowdown-50869544"
+}

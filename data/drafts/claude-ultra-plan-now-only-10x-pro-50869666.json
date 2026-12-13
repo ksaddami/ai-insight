@@ -1,0 +1,38 @@
+{
+  "title": "Anthropic Adjusts Claude Ultra Plan to 10x Pro Usage Limit",
+  "summary": "Anthropic appears to have revised the usage allowance for its $200-per-month Claude Ultra subscription, listing it at 10 times the Pro plan limit rather than the previously indicated 20x multiplier.",
+  "paragraphs": [
+    "Anthropic's official pricing page for the Claude Ultra plan now states the tier offers 10x the usage of the Pro plan [1]. This change aligns with reporting from MLQ.ai, which noted the $200 Ultra plan lists a 10x Pro usage limit, correcting earlier expectations of a 20x multiplier [2]. The Pro plan itself provides a baseline usage capacity, though specific token or message limits are not detailed in the current source excerpts. The adjustment effectively halves the relative usage advantage of the Ultra tier over the Pro tier compared to prior indications. No official announcement or blog post from Anthropic explaining the revision has been cited in the available sources."
+  ],
+  "original_analysis": "The revision from a 20x to a 10x multiplier significantly alters the value proposition for high-volume users considering the $200 Ultra tier. If the Pro plan's absolute limits remain unchanged, Ultra subscribers receive half the previously anticipated premium capacity. This could indicate Anthropic is managing compute costs or demand more conservatively than initial pricing structures suggested. The lack of a formal communication channel for this change raises questions about transparency for existing or prospective enterprise customers budgeting for API or heavy chat usage.",
+  "verification_questions": [
+    "What were the specific usage limits (tokens/messages) for Pro and Ultra plans before and after this change?",
+    "Has Anthropic issued any official statement or changelog regarding this pricing page update?",
+    "Are there corresponding changes to API rate limits or context windows for Ultra subscribers?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Anthropic's $200 Claude Ultra plan lists 10x Pro usage, not 20x",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1AydzVJZFVVbm80WjJSLU45MFRaYzNXejktMWxjS2tVX3lkWVlrQThIU2Y1QlM1UDdqekhhYWNxNVJhcC03eHF5M2JuQTBQNTEzRnFPRE44UmxOSHRTRmRqTXpsSnFmZ2dlY3lreGNyQU1WM1NzRnpEWUE3cFNDN2ItQ3VVazlT?oc=5",
+      "excerpt": "",
+      "publisher": "MLQ.ai"
+    }
+  ],
+  "topic": "Claude Ultra Plan now only 10x Pro",
+  "viral_score": 61.0,
+  "hn_id": 50869666,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-13T08:44:30.468521+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "claude-ultra-plan-now-only-10x-pro-50869666"
+}
