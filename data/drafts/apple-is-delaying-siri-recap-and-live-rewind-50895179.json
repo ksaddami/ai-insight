@@ -1,0 +1,52 @@
+{
+  "title": "Apple Delays Siri Recap and Live Rewind Features for Apple Watch Series 12 and Ultra 4",
+  "summary": "Apple has postponed the public release of Siri Recap and Live Rewind, two Audio Intelligence features designed to turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. The company says it needs more time to refine the features and address feedback, though they remain available to developers and public beta testers.",
+  "paragraphs": [
+    "Apple is delaying the launch of Siri Recap and Live Rewind, features intended for the Apple Watch Series 12 and Ultra 4 that would enable always-listening functionality for users who opt in [1][3]. An Apple spokesperson confirmed the postponement, stating the company is \"delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community\" [1].",
+    "According to 9to5Mac, the features will remain accessible to developers and public beta testers as Apple works to \"refine them and address feedback\" [4]. TechCrunch reports that Apple says it is \"continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices\" [2]. Engadget notes that if users opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices [3]."
+  ],
+  "original_analysis": "The delay suggests Apple is prioritizing privacy safeguards and reliability for always-on audio processing, a sensitive capability for a wearable device. Keeping features in beta while refining them indicates the company may have encountered unexpected issues with false triggers, battery impact, or community concerns about ambient recording. The simultaneous rollout of other Siri AI tools implies the delay is specific to the always-listening architecture rather than broader Apple Intelligence readiness.",
+  "verification_questions": [
+    "What specific technical or privacy feedback prompted the delay?",
+    "When does Apple now expect to ship Siri Recap and Live Rewind to the public?",
+    "How does the always-listening implementation handle on-device processing versus cloud upload?",
+    "Have original source articles from The Verge, TechCrunch, Engadget, and 9to5Mac been verified for accuracy and context?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "excerpt": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+      "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+      "excerpt": "    Apple is postponing the release of its two new Audio Intelligence features for Apple Watch. \n\n\n\n In a statement to  9to5Mac , the company says that it is delaying the public launch of Live Rewind and Siri Recap. The features will remain available to developers and public beta testers as Apple works to “refine them and address feedback.” \n\n\n\n  m",
+      "publisher": "9to5mac.com"
+    }
+  ],
+  "topic": "Apple Is Delaying Siri Recap and Live Rewind",
+  "viral_score": 84.8,
+  "hn_id": 50895179,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-14T21:09:56.271082+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "apple-is-delaying-siri-recap-and-live-rewind-50895179"
+}
