@@ -1,0 +1,46 @@
+{
+  "title": "AI Models Now Generating Text Volume Equivalent to Public Internet Every 15 Days, Research Claims",
+  "summary": "Research from SID.ai suggests large language models are collectively producing text volume matching the entire public internet approximately every two weeks, raising questions about future data ecosystems and model training dynamics.",
+  "paragraphs": [
+    "According to research published by SID.ai, the aggregate output of large language models has reached a scale where AI-generated text volume equals the entire public internet corpus roughly every 15 days [1]. The finding was highlighted in coverage by European technology outlet Trending Topics EU, which framed the milestone as \"AI Now Writes a Whole Internet Every 15 Days\" [2]. Additional analysis from ExplainX.ai examined the methodology behind SID's claims regarding the comparison between synthetic output and human-generated web content [3].",
+    "The research attempts to quantify the rapidly expanding footprint of synthetic text across digital platforms. While specific methodological details regarding how \"public internet\" volume was defined or measured were not provided in the available excerpts, the 15-day doubling metric suggests an acceleration in AI content production that could significantly alter the ratio of human-to-machine-generated text online. This shift carries implications for search engines, content moderation systems, and the training data pipelines of future model generations."
+  ],
+  "original_analysis": "If verified, this production rate implies that synthetic content could soon dominate training corpora, potentially creating feedback loops where models train increasingly on their own outputs. This \"model collapse\" risk has been theorized but the 15-day metric provides a concrete temporal benchmark for when contamination might become pervasive. For regulators in the EU, UK, and North America, this timeline compresses the window for watermarking standards and provenance infrastructure deployment. The claim also reframes copyright and liability discussions: if AI output volume matches the internet biweekly, the scale of potential infringement or defamation generation expands proportionally.",
+  "verification_questions": [
+    "What methodology did SID.ai use to estimate the total token volume of the \"public internet\" baseline?",
+    "How does SID define and measure aggregate LLM output across closed and open models?",
+    "Can the 15-day figure be independently replicated using public API throughput data?",
+    "What are the original sources for the SID.ai research claims?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "AI Now Writes a Whole Internet Every 15 Days",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RcEV0U21XM0M5VGtqUFBmWlRkYmtDcGdtdlVxM01IOW44emZWRmdqNC1BZG5uQmZkU1lPNXNhSEM3SmVpakoyMVdQWVpESy16blg1UjY3aW9uZXA2cTBfRVFITFZCZw?oc=5",
+      "excerpt": "",
+      "publisher": "www.trendingtopics.eu"
+    },
+    {
+      "title": "AI Writes a Public Web Every 15 Days? What SID Claims",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkp4ei1kSm9zSUdsOTl6MHhWZlFMNVlFN29VVkc5ZVBGOU1VMi1lN2xBbnNnV2p3OTVkemhQbDNSUEFiR0F1dWkzYTJhQlk1Nmd3bC1PRVNpaU1nd0dDelNhWWtzcHZsRkRkc0wxano5VHVKOGpyd2VSV3l6cTl4MjNCNE5MOW9RSExtZWhmNGV0emxPQ1ZGY0c1aVMwT2dJQ1RsSWVYVThHemNVdTZhQUhzVVI?oc=5",
+      "excerpt": "",
+      "publisher": "explainx.ai"
+    }
+  ],
+  "topic": "AI is writing the equivalent of the public internet every 15 days",
+  "viral_score": 92.9,
+  "hn_id": 50879862,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-14T03:52:03.489020+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-days-50879862"
+}

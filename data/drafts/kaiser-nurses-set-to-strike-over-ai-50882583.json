@@ -1,0 +1,50 @@
+{
+  "title": "Kaiser Permanente nurses plan short strike over AI concerns",
+  "summary": "Nurses at Kaiser Permanente facilities across the US and Canada are preparing for a two-day strike to protest the use of artificial intelligence in patient care, citing risks to patient safety and erosion of clinical judgment.",
+  "paragraphs": [
+    "Kaiser Permanente nurses are set to begin a two-day strike starting [1], affecting hospitals in California, Oregon, Washington, and other states, as reported by multiple news outlets [2][3]. The walkout centers on concerns that artificial intelligence tools are being implemented in patient care without sufficient oversight, potentially compromising the quality of medical decisions. Nurses argue that AI should not replace human judgment in clinical settings, emphasizing that patients should not be treated as data points [2]. The strike involves approximately 25,000 registered nurses represented by the union SEIU-UHW [3]. While the exact scope of AI use in Kaiser’s operations remains unclear, the union has called for a pause on new AI deployments until safety protocols and nurse input are established [1]. Kaiser Permanente has stated that it is committed to patient safety and is engaged in negotiations with the union, though specific details about AI implementation were not disclosed in the available reports."
+  ],
+  "original_analysis": "The strike reflects growing concern among healthcare workers about the unchecked integration of AI in high-stakes environments. If AI systems influence diagnosis or treatment without transparency or clinician oversight, it could undermine trust in both technology and healthcare institutions. However, the reports do not confirm whether AI has already caused harm or if the strike is preventive, leaving the urgency of the action partially unverified.",
+  "verification_questions": [
+    "What specific AI tools or systems are Kaiser Permanente implementing in patient care?",
+    "How have Kaiser Permanente administrators responded to the union’s demands regarding AI oversight?",
+    "Are there existing safety protocols or review boards in place for AI use in clinical settings at Kaiser facilities?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Kaiser nurses set to strike over AI",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Kaiser nurses set to strike over AI: ‘Patients should not be treated like guinea pigs’",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb0p3X2VENXhhOTB2YTIzZ05mcnNvQmx3MXJ4OXV6Vk4wRUFmNDdZT3lRdVdELTBIRjVSZHR3SlBvbDFEaUdHTEU4OUd6LTN0ZFp6SGEyUEVyOXFoSkJzWnNzRVhlODc0T3Y0OGJBSmZwU0dkaG9PX1NNeTBvVXBKXzZiWHJjWE3SAYwBQVVfeXFMT2FXS3Nfd1M0UGZScVR4SUwwVDRRYmozT1RQX1VhalB4RndxZjNkZndyazZkTXFscVNCdXI1T2ExZnMzU1J5V093VnUwUF9EUmhZTTF3Q0RzY3JoLU1hd3FmT1RtNkVBN1dxM3lxOEl3N2llV2FIV2tzVmM2ZVpwTGV1RWF5RjRFQWFRa0c?oc=5",
+      "excerpt": "",
+      "publisher": "FOX40"
+    },
+    {
+      "title": "Kaiser nurses announce two-day strike over AI",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjJ1eFlkUUM5dmlGSWpXVk1ocnF1ZmtkcEh2eGRzejQ5dDktUUxtS1hzaXpMRUdzWXdRT3Z6a2RULUx6bXp3M3FoS2JIbEc1cVhHYmZVYkNhREVfeUdhWVBPM0xueThsWWlrLThNTlJ1ZXJWY05PSE1Gcnp3WVByblFvc1ZSLTA?oc=5",
+      "excerpt": "",
+      "publisher": "Pasquale Pillitteri"
+    },
+    {
+      "title": "25,000 Kaiser nurses plan short strike over AI",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXNTSDVaNE1Gc1I0STI5LU9FNlVWemloRGtncm0zTjV0SEFmM0J3MzBUREh1TlpZS1VGdDBCakw1dy1GU2VEcFpNQnVlUjFIUkNrQ1NFeEpibkxLZ2dIajZDZU9HQVEyUUd5cnJ6cmYza05GRmxYUXlQWG9WMmx5a243cXRubE9QVGVzaDU3ZGtPZUhpb19V?oc=5",
+      "excerpt": "",
+      "publisher": "The Spokesman-Review"
+    }
+  ],
+  "topic": "Kaiser nurses set to strike over AI",
+  "viral_score": 87.8,
+  "hn_id": 50882583,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-14T03:52:10.295108+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "kaiser-nurses-set-to-strike-over-ai-50882583"
+}

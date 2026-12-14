@@ -1,0 +1,51 @@
+{
+  "title": "AI Boom Drives Record Rise in Computer Prices Across Major Economies",
+  "summary": "Reports indicate computer prices have surged to record levels in the US and three other major economies, with the Financial Times attributing the increase to heightened demand for AI-capable hardware.",
+  "paragraphs": [
+    "The Financial Times reports that an artificial intelligence boom has driven a record rise in computer prices [1]. Aggregators including Luxembourg Times, FourWeekMBA, and TokenPost have surfaced the FT headline, with FourWeekMBA specifying a 10.5% year-over-year increase for US computer prices [2]. TokenPost indicates the price gains were recorded across four economies, though the specific nations beyond the US are not detailed in the available excerpts [3]. The reporting links the inflationary pressure directly to demand for hardware capable of running AI workloads. No information regarding specific product categories, timeframes beyond \"record rise,\" or manufacturer responses is available in the supplied material."
+  ],
+  "original_analysis": "If sustained, this price trend could signal a structural shift in the PC market, moving away from decades of deflationary pressure toward a premium tier defined by neural processing units (NPUs) and high-bandwidth memory. For enterprise buyers in the US, UK, Canada, and EU, this may accelerate refresh cycles for AI-ready fleets while straining IT budgets. However, the analysis is constrained by the lack of granular data on whether increases are concentrated in commercial workstations, consumer laptops, or components.",
+  "verification_questions": [
+    "Verify the original Financial Times article (f94c9738-82b4-4f29-80db-116f5a722e06) for methodology, specific economies covered, and product segmentation.",
+    "Confirm the 10.5% US figure cited by FourWeekMBA against the primary FT source or Bureau of Labor Statistics data.",
+    "Determine if the \"four economies\" referenced by TokenPost correspond to the US, UK, Canada, and EU bloc or other specific nations.",
+    "Check for manufacturer or retailer commentary on supply constraints versus demand-driven pricing."
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "AI boom drives record rise in computer prices",
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "AI boom drives record rise in computer prices",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWWRUTl9XbnBUbmJNQnBXVmUwQXQ1enQ3YlhQekQ2d2Q1ZUlLY1AwRHk5eVQ4d1l4elRqUUtLTmpscUpFU1k5M3FWY2JFcWxjbDFXTU9sNWtuTnB4RHRmdFhiZU9Pem16TXVhbzE0WkM3d3lzMnV6MTRfaGp4N1RyczR4YmdaazRsbEl6ZTJyeWxrVV9ULUdDTDJSLW9UZjV4dHRvUXdn?oc=5",
+      "excerpt": "",
+      "publisher": "Luxembourg Times"
+    },
+    {
+      "title": "US Computer Prices Rise a Record 10.5%; FT Links It to AI",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcE9pc3hULUZiSkpVY3E1T0llLU13LUQzU1EyUUdmZE5XX2hKQ1RUWHhqVFR4YmxhMDRGc1JUUU5JMXJ5NklmNnRheXQ2bVFIelRMYllzZDY5aGQxQ3V4UTRUY05neTNMc0ptRUMwNjlGOTRtNTB0WE84MlNUeHpHaEJfeDlqU29leEFj?oc=5",
+      "excerpt": "",
+      "publisher": "FourWeekMBA"
+    },
+    {
+      "title": "AI Boom Drives Record Computer Price Gains in Four Economies",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZUGNaR3RUVWxQeXpYN3FOZ3dINURQZ1JaMVpnbWxTX3M4Wkk3MThOOUhidDRXRmRzMHdockk4WDhPa1NnWVRDcEhKakFfdlk4REZCaWJKeUVuV2c?oc=5",
+      "excerpt": "",
+      "publisher": "www.tokenpost.com"
+    }
+  ],
+  "topic": "AI boom drives record rise in computer prices",
+  "viral_score": 86.3,
+  "hn_id": 50883720,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-14T03:52:19.105982+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "ai-boom-drives-record-rise-in-computer-prices-50883720"
+}
