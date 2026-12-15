@@ -1,0 +1,49 @@
+{
+  "title": "OpenAI Unifies ChatGPT Chat and Work Interfaces with Shared Codex Limits",
+  "summary": "OpenAI has merged the Chat and Work interfaces of ChatGPT, introducing a shared usage limit for Codex across both modes. The change simplifies the user experience but alters how usage is tracked and applied.",
+  "paragraphs": [
+    "OpenAI announced the integration of Chat and Work interfaces within ChatGPT, creating a unified experience for users. According to the company, this merge introduces a shared usage limit for Codex, meaning the allotment of Codex usage now applies across both the standard Chat mode and the Work mode. The stated goal is to streamline the user experience and provide clearer usage tracking. Previously, Chat and Work operated with separate limits, requiring users to manage distinct allowances. The new structure consolidates these into a single meter. Users accessing ChatGPT will now see a combined usage count reflecting both modes. The rollout appears to be active, though specific details on the exact limit thresholds or prior allowances remain unspecified in the available excerpts. The change affects all users transitioning between or using both Chat and Work features concurrently."
+  ],
+  "original_analysis": "The merger of Chat and Work interfaces represents a significant shift in OpenAI's product strategy, prioritizing unified metrics over mode-specific allocations. By sharing Codex limits, OpenAI may aim to encourage broader adoption of coding tools within the ChatGPT ecosystem, potentially increasing engagement with Codex features. However, the removal of separate limits could also lead to faster depletion of allowances for power users who previously optimized their usage across modes. The long-term impact on user behavior and subscription patterns remains to be observed. This change also raises questions about how usage data is reported and billed, particularly for enterprise or team accounts where distinct mode tracking was previously advantageous.",
+  "verification_questions": [
+    "How will the shared Codex limit be calculated for users who primarily use one mode over the other?",
+    "What were the previous separate usage limits for Chat and Work modes, and how do they compare to the new consolidated threshold?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "ChatGPT now merges Chat and Work, with one usage limit shared with Codex",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHJLUU80SnVxM09RV2dVTGdJbG9ORjFNTW5MQ0JWaHFoTkN6VURNOUZZRzNSXzFKVGplcWdmRjVOOF93NElrOVNVMVRBWDNtdFpxU0ZTcTlyS0dnM25BYkJldXZZNmlGSHlrZVlvVFJUa2ltNDJtRVpYSFpCVnhIRnlCODJaYmNtM0xULVNMOVQ5TUc2RDRJ?oc=5",
+      "excerpt": "",
+      "publisher": "MLQ.ai"
+    },
+    {
+      "title": "OpenAI Merges ChatGPT Work and Chat, Introduces Shared Codex Usage Limits",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGF6RkhrcVMzdDMtaFBvdXZRZHBJYWJOc3oydEdoM0NVbkxMMnBOSWZrRy1Pb3htYW80YkNZaVoyeXFSNUp6RC1yVXUwdHJaZ0FDbm1YaklneTNYLWdKZ21Od1I5ZmpUZkY1S2MxYkdwSmYzd3VPV1hPQXNsQlRjV1YzUG9vMkJRcDB0MktKN0xQTU1lNUg2VmNEb0JfWlA3cHZ0dnNFTVlQQQ?oc=5",
+      "excerpt": "",
+      "publisher": "The Mac Observer"
+    },
+    {
+      "title": "ChatGPT drops the Chat–Work divide. Codex now shares the meter.",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBZWUVPV0xXdXdtWGJyMEtucjMxSmp2UlZYdVo5UV9JdUJRMlhSZEk2WjhwNjVFRml3YkpuLXNhR25UQQ?oc=5",
+      "excerpt": "",
+      "publisher": "Digg"
+    }
+  ],
+  "topic": "ChatGPT: Chat, Work and Codex now share usage limits",
+  "viral_score": 92.6,
+  "hn_id": 50906936,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-15T19:40:00.187515+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "chatgpt-chat-work-and-codex-now-share-usage-limits-50906936"
+}
