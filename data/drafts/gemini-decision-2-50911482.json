@@ -1,0 +1,53 @@
+{
+  "title": "Google's Gemini Decision 2 Ties for Top Spot on Decision Index",
+  "summary": "Google's new Gemini Decision 2 model has tied for first place on the Decision Index with a score of 79, according to AI Weekly. The release follows the original Gemini Decision 1, with OrcaRouter publishing a 13-point comparison between the two versions.",
+  "paragraphs": [
+    "Google has released Gemini Decision 2, the latest iteration in its decision-focused AI model series. According to AI Weekly, the model has tied for the number one position on the Decision Index, achieving a score of 79 [3]. The announcement was made via Google's official blog for innovation and AI research [1].",
+    "Coverage from OrcaRouter provides a detailed breakdown comparing Gemini Decision 2 against its predecessor, Gemini Decision 1, highlighting \"13 points\" of differentiation regarding what the updated version offers [2]. Additionally, Digital Boom has published a guide covering the model's capabilities, pricing structure, and instructions on how users can access and trial the system [4].",
+    "Specific technical benchmarks, pricing tiers, and the exact nature of the 13-point improvements were not detailed in the available excerpts. The Decision Index methodology and the identity of the model sharing the top rank were also not specified in the source headlines."
+  ],
+  "original_analysis": "The tie for first place on the Decision Index suggests Google is competitive in the specialized reasoning or agentic model category, though the significance depends heavily on the Index's methodology and competitor set. The rapid iteration from Decision 1 to Decision 2 indicates an aggressive development cycle focused on decision-making capabilities, a key differentiator from standard chat or reasoning models. The availability of a trial guide suggests a push for developer adoption or enterprise evaluation.",
+  "verification_questions": [
+    "What is the methodology and competitor set for the Decision Index where Gemini Decision 2 scored 79?",
+    "What are the specific 13 points of difference between Gemini Decision 1 and Decision 2 detailed by OrcaRouter?",
+    "What are the exact pricing tiers and availability regions for Gemini Decision 2?",
+    "Can the claims be verified against the primary Google blog post and the full articles from AI Weekly, OrcaRouter, and Digital Boom?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Gemini Decision 2 vs Gemini Decision 1: What 13 Points Buy",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kZmFhVlhPQkI5dGZ6WnpvU0U0SzlyWFpLaF91ZldjaXcyTmE1QWFUVGpOZ0N4RlZZajJpbzNScXVaWjUtTjRxeUsxbWg5aEt4RDZMX25tcXl3ZndXcXVtR0dNVVpVVm5Za1lYY2dYNTFmQWRRN3hMSg?oc=5",
+      "excerpt": "",
+      "publisher": "OrcaRouter"
+    },
+    {
+      "title": "Google's Gemini Decision 2 Ties for #1 on Decision Index at 79",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2xxRGZtTlMtQzZjdGgwejlhY0ZhTnJUMkkxdzZpWnYzcFZ5SUV4WEVEZ1RjNVZjbFBnc3FFQUVvcHdvcC1EUldxVHdFUzBqWDNaSEhxM2ZmLTcyLTBhaDlacGpYbDJad0hwZEpaYl9FSUxqelhkeHh2V1E3dEU4NWxXRlY0X2RSZnpPRWFwUy0?oc=5",
+      "excerpt": "",
+      "publisher": "AI Weekly"
+    },
+    {
+      "title": "Gemini Decision 2: What It Does, Price and How to Try It",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rd3hSR3NrQzJHb1NFOV9UWUMyamdELWtRMkFEM0JwcGNUOW9uSnEya1FBY3VjSC03RU5raFJYUXFXOU1MdDBMOVdBd1VWZnI1d0JzRmxYWmNjdy1W?oc=5",
+      "excerpt": "",
+      "publisher": "Digital Boom"
+    }
+  ],
+  "topic": "Gemini Decision 2",
+  "viral_score": 90.8,
+  "hn_id": 50911482,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-16T09:15:05.731172+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "gemini-decision-2-50911482"
+}

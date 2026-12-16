@@ -1,0 +1,51 @@
+{
+  "title": "Security Researcher Publishes iOS Zero-Day After Alleged Apple Inaction",
+  "summary": "A security researcher has released details and proof-of-concept code for an iOS sandbox escape vulnerability after claiming Apple failed to respond to a bug report submitted months earlier. The disclosure appears on GitHub and has been reported by The Register and PCMag.",
+  "paragraphs": [
+    "A security researcher using the handle \"lostfnm\" has published a zero-day exploit for iOS on GitHub, including technical details and proof-of-concept code for a sandbox escape vulnerability [1]. According to reporting by The Register, the researcher claims to have submitted the bug report to Apple during the summer but received no substantive response, leading to the decision to go public before the flaw could be independently discovered and potentially exploited by others [2]. The researcher reportedly forfeited eligibility for Apple's bug bounty program by releasing the details publicly [2]. PCMag has also covered the disclosure, framing it as a response to Apple's alleged inaction [3, 4]. The GitHub repository \"hotd0g\" contains the released material [1]. No official statement from Apple regarding this specific disclosure has been cited in the available excerpts."
+  ],
+  "original_analysis": "If the researcher's timeline is accurate, this case highlights ongoing tension between vulnerability disclosure norms and vendor response times. Public zero-day releases pressure vendors to patch quickly but also immediately expose users to risk until fixes are deployed. The sandbox escape nature of the flaw suggests it could allow malicious apps to break out of iOS security boundaries, a high-severity class of vulnerability. However, without Apple's confirmation of receipt dates or the technical severity assessment, the full context remains one-sided.",
+  "verification_questions": [
+    "Verify the exact date the researcher initially reported the vulnerability to Apple Security.",
+    "Confirm Apple's official acknowledgment or response timeline for this specific report.",
+    "Assess the technical severity and exploitability of the published sandbox escape against current iOS versions.",
+    "Check original sources: Validate the content of the GitHub repository and The Register article for technical accuracy and completeness."
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "excerpt": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
+      "publisher": "theregister.com"
+    },
+    {
+      "title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUh4cHdQRnNDYVZzaWVMNXRFeEdBbERTNlpjVDUyVm51M1RJenozVlZRdUFGaFNqMWZqcC15djFtbXhHdldZQ3FuV2RnSDFpV19hbWg0amZVUGhkTmxLV0RrU1UtZVF1b29ONXhwMW5McHZCSWl5RncxMGdKOGF3RzQyZDBxTzd3UzFVdVBwM2FBYkNWV3QySEF3eUpjZDNsV0E?oc=5",
+      "excerpt": "",
+      "publisher": "PCMag Middle East"
+    },
+    {
+      "title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzF1bV85QWxoVmU4OEJLMGhhOU45QnZSaVJlbUhlbEVLNVdzdVBCV1RHUFpTak0tZmhpVVpNRUNVRFBMZThwcXpFY3JwVGZIYVoyclRNdzA0NDFackpfcE5TNUxxQXNRZFJJLXJSeFNsaWdXVEowbWZ3YWFpUUxwVmF2a0UzN2diLXJXSm9XUzFwRG5vYUE?oc=5",
+      "excerpt": "",
+      "publisher": "PCMag"
+    }
+  ],
+  "topic": "Researcher releases iOS zero-day after no response from Apple",
+  "viral_score": 88.6,
+  "hn_id": 50906571,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-16T09:15:44.020970+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "researcher-releases-ios-zero-day-after-no-response-from-apple-50906571"
+}
