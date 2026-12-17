@@ -1,0 +1,53 @@
+{
+  "title": "Google Search Prompts Sign-In After Third Results Page, Reports Indicate",
+  "summary": "Multiple outlets report Google Search now requires users to sign in after viewing three pages of results, a change confirmed in Canada and observed by Search Engine Roundtable.",
+  "paragraphs": [
+    "Google Search has begun limiting unauthenticated users to three pages of results before presenting a sign-in prompt, according to reports from Search Engine Roundtable and MobileSyrup [1][2]. MobileSyrup confirmed the behavior applies in Canada, noting the restriction triggers after the third results page [2]. Search Engine Roundtable first spotted the change, describing it as Google \"forcing login after 30 results\" [1]. Additional coverage from Kotaku and Google News RSS feeds references the same development [3][4]. The change appears to affect desktop and mobile search interfaces, though the exact rollout scope across the US, UK, and Europe remains unclear from available excerpts."
+  ],
+  "original_analysis": "If widely deployed, this shift could reduce casual search access for users unwilling to create or maintain Google accounts, potentially impacting researchers, journalists, and privacy-conscious users. It may also affect third-party tools and scrapers that rely on unauthenticated search access. However, the geographic extent, whether this is a test or permanent change, and Google's stated rationale are not detailed in the provided excerpts.",
+  "verification_questions": [
+    "Has Google officially announced this change or provided a statement on its purpose?",
+    "What is the exact rollout timeline and geographic scope for the US, UK, Canada, and EU?",
+    "Does the limit apply to all query types or only certain categories?",
+    "Are there exceptions for educational, government, or accessibility use cases?",
+    "How does this affect existing search APIs and third-party integrations?",
+    "Can the original MobileSyrup and Search Engine Roundtable articles be accessed to verify the technical details and confirmation methods?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google Search locks some results behind sign in prompt",
+      "url": "https://mobilesyrup.com/2026/12/17/google-search-results-sign-in-prompt/",
+      "excerpt": "Google is now limiting search access so that people can only see a few pages of results unless they sign in. First spotted by Search Engine Roundtable, Google Search now prompts users to sign in after the third page of results. MobileSyrup was able to confirm the same behaviour applies in Canada — after the third results page, […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oUVR5M1B0a2tEcXB0cC1WQVdOb0NDUDdzY2hzdEFfbE85VU5aZllYTjRTT2VUWUZqUHJoWXVIMnlJanAwYm1LbEw1VzIzNllob0Z0Mjk0ZU5QNFpVeU8tVEd3anZqdXRSdmtTOWIxYXFVUXNZbFpNMFh3?oc=5",
+      "excerpt": "",
+      "publisher": "Search Engine Roundtable"
+    },
+    {
+      "title": "Google Breaks Even More Of The Internet By Forcing Users To Sign In For Search Results",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDhGYUZMaTJndE1QOGhiZ2o2Rl9lOGg5VjZtcVRlVzBlLWotY0JLVjFWMUlhZ2dWYmZOZDlqenVGZ01jeW5hVlpCbngwM0otRjBhZlJ2MzY0b2kySnNvdi1NSHd4dzAxUGhNOWJhZDZ3bUtiVnlPa1p0VV85OTQwTDlhTGdfWVZiRHNGcWpEVFVwS2lyMGxkaFNwbms?oc=5",
+      "excerpt": "",
+      "publisher": "Kotaku"
+    }
+  ],
+  "topic": "Google Search now forcing login after 30 results",
+  "viral_score": 79.6,
+  "hn_id": 50928360,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-17T20:38:55.688699+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-search-now-forcing-login-after-30-results-50928360"
+}

@@ -1,0 +1,46 @@
+{
+  "title": "US Commerce Secretary Lutnick Alleges Smuggled Nvidia Chips Routed Through Dell, Supermicro to China",
+  "summary": "Commerce Secretary Howard Lutnick testified that smuggled Nvidia chips reached China via Dell and Supermicro, not directly from Nvidia. He also proposed requiring \"bricking\" technology on export-controlled chips to disable them if diverted.",
+  "paragraphs": [
+    "US Commerce Secretary Howard Lutnick told senators that smuggled Nvidia chips likely traveled from Dell and Supermicro to China, rather than directly from Nvidia to the implicated entity Megaspeed, according to Tom's Hardware [1]. Lutnick also partially attributed export control failures to other members of the Trump administration [1].",
+    "Separately, TechCrunch reports that Lutnick said he will require chip makers to add software to export-controlled chips that would render them unusable — or \"brick\" them — if they wind up in banned locations [2]. The proposed measure aims to create a technical enforcement layer for existing export restrictions.",
+    "Google News carries a syndicated version of the Tom's Hardware report under the same headline, confirming the core claim about the supply chain route [3]."
+  ],
+  "original_analysis": "If implemented, a \"bricking\" mandate would represent a significant shift from purely legal and customs-based enforcement to hardware-level technical controls. This could impose new engineering requirements on chip designers and OEMs like Dell and Supermicro, potentially affecting product architectures and supply chain verification processes. The allegation that major OEMs were the conduit — rather than the chip designer — shifts scrutiny toward downstream distribution controls and end-user verification protocols.",
+  "verification_questions": [
+    "Verify the full Senate testimony transcript for Lutnick's exact wording on the Dell/Supermicro supply chain claim.",
+    "Confirm whether the \"bricking\" requirement is a formal proposed rulemaking or a stated policy intention.",
+    "Check original sources for the specific export control regulations allegedly violated."
+  ],
+  "category": "Hardware",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+      "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+      "excerpt": "He also partially put the blame of export control failures to other members of the Trump administration.",
+      "publisher": "tomshardware.com"
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China — Commerce Secretary tells senators that chips likely did not go directly from Nvidia to Megaspeed",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPQ1l0NWlnbzJ1aVFyTzY4QVB5Ymt4UXdTZUZLYWI0WGZxejV6UUpTREE4bHpXdEY4WHdGdm5rcWxXeTRNNC1RX3dZLUZLNEloQnMxUTZlamN0NXdDOVBWR0RVeHJ4UzI4c2pwaHh5NlUxa3BjeUFXMnRfVksydkxUZ1I4UWhsVkRJTGdrMEpzc0NtcHVEMGFISnZzdnpLaWp5eDlwVF8zOHRNejBGY3A2b3BKVTUycF9RSWw1a0NQZndLVWE3bVhzNWhvOWtCYUlUTnhEN2VjTjhKTHBjMVEwY2VkdEw0WldsRTZMUXNsQk1jcng2RGhQWnJPN0JmS0pFa1haWTBsdWFDTzJOQ19rWHFrX1FjckpCdVJoOEJ4aE1Ka2p0NGZTN0l3TWZvbTN1cmxRMVZxWnBYSURha29yVUZ3?oc=5",
+      "excerpt": "",
+      "publisher": "Tom's Hardware"
+    }
+  ],
+  "topic": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+  "viral_score": 79.9,
+  "hn_id": "rss-0cd16d80c160",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-17T20:38:40.939000+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-rss-0cd16d80c160"
+}
