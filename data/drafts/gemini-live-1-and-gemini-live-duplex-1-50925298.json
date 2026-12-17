@@ -1,0 +1,51 @@
+{
+  "title": "Google Releases Gemini Live 1 and Duplex 1 Models With Real-Time Multimodal Capabilities",
+  "summary": "Google has announced Gemini Live 1 and Gemini Live Duplex 1, new models designed for real-time, multimodal interaction. Gemini Live 1 is rolling out free in the Gemini app, while Duplex 1 remains API-only for developers.",
+  "paragraphs": [
+    "Google has introduced two new models under the Gemini Live branding: Gemini Live 1 and Gemini Live Duplex 1 [1]. According to the company's research blog, these models are engineered to listen, watch, and talk simultaneously, enabling low-latency, real-time multimodal interactions [1]. The announcement highlights the technical architecture allowing concurrent streaming of audio, video, and text inputs and outputs.",
+    "Coverage from The New Stack emphasizes the Duplex 1 model's ability to handle simultaneous input and output streams, positioning it as a significant step for conversational AI agents [2]. TestingCatalog AI News confirms the release of both models, noting their availability channels [3]. A report from OrcaRouter clarifies the distribution strategy: Gemini Live 1 is being made available for free to users within the Gemini application, whereas Gemini Live Duplex 1 is restricted to API access for developers [4]. This tiered approach suggests a separation between consumer-facing features and enterprise-grade tooling."
+  ],
+  "original_analysis": "The split release strategy indicates Google is targeting distinct markets: broad consumer adoption via the free app tier and developer ecosystem lock-in via the Duplex API. The emphasis on \"duplex\" capabilities—simultaneous listen/watch/talk—addresses a key latency bottleneck in current voice assistants, potentially raising the bar for real-time AI interaction standards across the industry. However, without benchmark data or independent testing, the practical performance gap between Live 1 and Duplex 1 remains unclear.",
+  "verification_questions": [
+    "What are the specific latency benchmarks and token pricing for the Gemini Live Duplex 1 API?",
+    "How does the free Gemini Live 1 in the app differ functionally from the API-only Duplex 1 version?",
+    "Can independent verification confirm the simultaneous multimodal streaming claims under real-world network conditions?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1d2JENEQtbzUxaXVIbERnSGxuMDlpTHMzZ19kTnVvMmx6QTRac0hfSXBjSFVDZ24zaHJ3dWVsOVprOFI1emZyQ3htcTBzMnRIVmd5bWdXX0dPLVRI?oc=5",
+      "excerpt": "",
+      "publisher": "The New Stack"
+    },
+    {
+      "title": "Google releases Gemini Live Duplex 1 and Gemini Live 1",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHFsX1RLVFpNWXNINV9fNy1lRm8yRWc3bmt3ZWNFbGFZaFoxZEZXVVI2dkc5czc5dmZMT2FZVmFIYjI1SU1DNE12Mk1TY3dwM0NsM1JuTWRVTm9sbnkwSVR2Y2tGNGdFUnFzbU5aUTE0WlJRMDZFMEI1Ykk5RUtBRURmSVBfM0poREw5N3hUMA?oc=5",
+      "excerpt": "",
+      "publisher": "TestingCatalog AI News"
+    },
+    {
+      "title": "Gemini Live 1 Goes Free in the Gemini App: Duplex 1 Stays API-Only",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Wc0NuQ2J3NUhodnJQLWU3VVMxellNRjFPQ0RSZlByTEZSYl9mQWQxdjhxdzNiN0pIbHF6WWJFR0xsZlpnUlpETzRDVEZQNWJzTHZFMW90QVhBa3QzdEpaZG9NMlJVcHBScUdRd2xRR0dGSjlreDNHR20yMVB6dw?oc=5",
+      "excerpt": "",
+      "publisher": "OrcaRouter"
+    }
+  ],
+  "topic": "Gemini Live 1 and Gemini Live Duplex 1",
+  "viral_score": 90.7,
+  "hn_id": 50925298,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-17T06:06:37.275358+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "gemini-live-1-and-gemini-live-duplex-1-50925298"
+}

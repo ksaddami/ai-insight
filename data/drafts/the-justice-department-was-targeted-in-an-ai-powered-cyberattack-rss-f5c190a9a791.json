@@ -1,0 +1,52 @@
+{
+  "title": "US Justice Department Confirms Breach of Legacy System Amid Reports of AI-Powered Attack",
+  "summary": "The US Department of Justice has acknowledged a data breach involving a legacy system slated for decommission. Reports indicate the incident may be part of a wider AI-powered hacking wave exploiting a critical vulnerability, though official details remain limited.",
+  "paragraphs": [
+    "The US Department of Justice (DOJ) has confirmed it suffered a data breach affecting what it described as a \"legacy system that was being decommissioned,\" according to a statement provided to Engadget [1]. The department did not specify the nature of the data accessed or the exact timeline of the intrusion in that confirmation.",
+    "BleepingComputer reports the compromised system was the DOJ's emergency communications infrastructure and attributes the attack to an AI-powered campaign exploiting the critical \"NemesIIS\" vulnerability [2]. That report frames the incident as part of a broader wave of AI-driven hacking activity. Additional coverage from Forbes and Engadget via Google News syndicates the core narrative that the department was targeted in an AI-powered cyberattack [3, 4], though the Google News excerpts provided contain no additional technical details beyond the headlines.",
+    "The DOJ has not publicly verified the specific vulnerability exploited, the role of artificial intelligence in the intrusion, or the attribution of the attack. An investigation is reportedly underway."
+  ],
+  "original_analysis": "If the NemesIIS vulnerability and AI-driven exploitation methods are confirmed, this incident signals a potential escalation in the sophistication of threats facing government infrastructure, particularly end-of-life systems often deprioritized for patching. The reported targeting of emergency communications raises specific concerns about operational resilience during crises. However, without official confirmation of the attack vector or the \"AI-powered\" classification, the true novelty of this threat remains unverified. The discrepancy between the DOJ's limited \"legacy system\" description and reports specifying emergency communications infrastructure warrants clarification.",
+  "verification_questions": [
+    "Has the DOJ released a formal incident report or technical advisory detailing the specific vulnerability exploited?",
+    "Can the \"NemesIIS\" vulnerability identifier be verified against CVE databases or vendor advisories?",
+    "What specific evidence supports the characterization of this attack as \"AI-powered\" versus traditional automation?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+      "excerpt": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "publisher": "bleepingcomputer.com"
+    },
+    {
+      "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
+      "excerpt": "",
+      "publisher": "Forbes"
+    },
+    {
+      "title": "The Justice Department Was Targeted In An AI-Powered Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHZXeGhfM1V1YnBwTnFaSVlWMGUySkg1RmZmNTFucHVRclMyeHdxY3Jzc2NuYkdRTTZTZEd4TXJUa2pPVHltTU5XMzdMcFBKMDl1LTlGck5SRU9wRXFkVF9NejJmWGtOQVdkaWIwN05TUmJSZ0FUd0VxLXV4YUxwSE9kVVVfWHhEaEZwcw?oc=5",
+      "excerpt": "",
+      "publisher": "Engadget"
+    }
+  ],
+  "topic": "The Justice Department was targeted in an AI-powered cyberattack",
+  "viral_score": 76.5,
+  "hn_id": "rss-f5c190a9a791",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-17T06:07:42.198973+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "the-justice-department-was-targeted-in-an-ai-powered-cyberattack-rss-f5c190a9a791"
+}
