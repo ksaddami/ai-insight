@@ -1,0 +1,51 @@
+{
+  "title": "Meta Opens Muse Speech-to-Speech Model to Developers",
+  "summary": "Meta has released the real-time voice model powering its Muse application for third-party developer integration via API, according to reports from TechCrunch and 9to5Mac.",
+  "paragraphs": [
+    "Meta announced today that developers can now access the same speech-to-speech model that powers voice interactions in Muse, the company's AI application, according to TechCrunch and 9to5Mac [1][2]. The model is being made available through an API, allowing developers to integrate real-time voice capabilities into their own applications [2].",
+    "TechCrunch reports that the model driving Muse's voice interactions is now accessible to the developer community [1]. 9to5Mac confirms the announcement, stating Meta is opening up the voice technology behind Muse for use in other apps [2]. An additional source, OrcaRouter, references a comparison between \"Muse Realtime Voice 1.0\" and a \"Sesame Preview,\" suggesting the existence of a versioned API offering [4]."
+  ],
+  "original_analysis": "If confirmed, this move positions Meta to compete directly with existing real-time voice APIs from providers like OpenAI and Google in the rapidly growing voice AI market. By exposing the underlying model rather than just the consumer-facing app, Meta could attract developers seeking lower-latency, speech-to-speech architectures that avoid traditional text intermediaries. The \"Realtime Voice 1.0\" branding suggests a formal product launch with versioning commitments, though pricing, rate limits, and supported languages remain unreported.",
+  "verification_questions": [
+    "What are the specific pricing tiers, rate limits, and supported languages for the Muse Realtime Voice 1.0 API?",
+    "What are the technical specifications distinguishing the speech-to-speech architecture from cascaded ASR-LLM-TTS systems?",
+    "Can the original TechCrunch and 9to5Mac articles be accessed to verify the announcement details and any quoted statements from Meta?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "excerpt": "The same model powering Muse's voice interactions is now available to developers.",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "title": "Meta opens up the voice behind Muse to other apps",
+      "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
+      "excerpt": "    Meta announced today that developers can now use the same speech-to-speech model in their own apps. \n\n\n\n  more… ",
+      "publisher": "9to5mac.com"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1Mxc2c5bmFQUDM5Qkd3OElYeVJJQVo0dTh2MlBreE1XOE92Z01rUnhZMkZYYlI3TG5sVkMyN056UHllM211S3NOcFZhdnhrQmpfQkpwNnVnU1FreHZDYWItOXY4UkxGS0ctRFhnc3dRR3J2YTg5R3A5QkptSDZsRGFqNFJTZw?oc=5",
+      "excerpt": "",
+      "publisher": "TechCrunch"
+    },
+    {
+      "title": "Muse Realtime Voice 1.0 vs Sesame Preview: API vs App",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JcEpjMmtCMjZXWTk0aDlXd3FaUG9nSng1MFNHRUQ5WTAxWjRHWDd6ZHZLc3R1ZENOdXRaVFBjdWVlWlhWXzZHQWdPSElwLUx2ZVdCeXY2YVQ1S1VmSW5jaVV5cWUtTldrUmpMNDdPNW1WTUVsODlwLWd1Q00?oc=5",
+      "excerpt": "",
+      "publisher": "OrcaRouter"
+    }
+  ],
+  "topic": "Meta’s Muse wants to be the voice of your app",
+  "viral_score": 71.7,
+  "hn_id": "rss-96e93181cf89",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-18T05:37:35.951002+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "meta-s-muse-wants-to-be-the-voice-of-your-app-rss-96e93181cf89"
+}
