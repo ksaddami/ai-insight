@@ -1,0 +1,53 @@
+{
+  "title": "OpenAI Rolls Out GPT-Live-1.2 Voice Model With Real-Time Video and 15 New Voices on Mobile",
+  "summary": "OpenAI has begun deploying a new voice model for ChatGPT on iOS and Android that processes real-time video, audio, and speech simultaneously. The update, identified as GPT-Live-1.2, also introduces 15 new voices across multiple languages, though camera access requires explicit user activation.",
+  "paragraphs": [
+    "OpenAI is releasing a significant upgrade to ChatGPT’s voice capabilities on iOS and Android platforms, according to multiple technology outlets [1][3]. The new model, referred to as GPT-Live-1.2, enables full-duplex multimodal interaction, allowing the assistant to see via the device camera, listen to user audio, and speak responses concurrently [1][3].",
+    "The rollout includes an expansion of the voice library with 15 new voices spanning several languages, broadening the service’s linguistic reach [1][3]. Engadget reports that the video functionality will not activate the camera automatically; users must manually enable camera access for the feature to function [2]. The deployment appears to be a phased rollout across mobile operating systems, with outlets noting availability on both major platforms [3]."
+  ],
+  "original_analysis": "The introduction of simultaneous video, audio, and speech processing represents a technical shift toward ambient, real-time multimodal assistants. If the full-duplex architecture performs as described, it could reduce latency in visual question-answering scenarios compared to previous sequential processing methods. The addition of 15 voices suggests a push for greater localization and accessibility. However, the requirement for manual camera activation indicates OpenAI is maintaining a privacy-first default posture, likely to mitigate regulatory scrutiny in the EU and UK regarding biometric data and passive surveillance.",
+  "verification_questions": [
+    "What is the exact rollout timeline and regional availability for GPT-Live-1.2 across the US, Canada, UK, and EU?",
+    "Are the 15 new voices available in all supported languages at launch, or is there a staggered language release?",
+    "What are the specific data retention and processing policies for real-time video streams under this new model?",
+    "How does the full-duplex architecture handle network interruptions or bandwidth constraints on mobile connections?",
+    "Have the original source articles from Android Authority, Engadget, and TechRadar been reviewed for additional technical specifications or privacy disclosures?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time",
+      "url": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
+      "excerpt": "ChatGPT is also getting 15 new voices across several languages.",
+      "publisher": "androidauthority.com"
+    },
+    {
+      "title": "ChatGPT's voice mode can see now too",
+      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+      "excerpt": "The feature won't automatically turn on your camera.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "ChatGPT just got a new voice model that can see, listen, and speak",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android",
+      "excerpt": "OpenAI's new GPT-Live-1.2 voice model combines real-time video and natural conversation, while introducing 15 new voices to ChatGPT.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "ChatGPT just got a new voice model that can see, listen, and speak — all at the same time — on iOS and Android",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZF9RVlpEQ0doQ1BrR055YWgyOWNveW83TFBmUlNWRTFYNXhMZGdSUDhJczVmUFRXTmZaSUhjdy14NEg2NG92VFItWm9LSWMzeFA2VFY0UlNycHJhckxPeWRoM0RWelBYMnpFZXVHM28xSUkwT2pkRjRFNC1vazFFVWtlRGp6eXJYOHlUYTVUTGRSQS1hYXFtblJYcWpfeU9xOGZRWnNGemdVbXRNQjhRckRORHN6Umd2X204d0p2T2E5bVMzdGVQRkVqak9XQUZBbzB5UnA5bDBKbmYwaDRaT19pM25CMDhxczB5SkxFQmRjZ0Jq?oc=5",
+      "excerpt": "",
+      "publisher": "TechRadar"
+    }
+  ],
+  "topic": "ChatGPT’s new voice model can see, listen, and talk to you at the same time",
+  "viral_score": 79.7,
+  "hn_id": "rss-3804c38a5a41",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-18T20:37:33.392918+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "chatgpt-s-new-voice-model-can-see-listen-and-talk-to-you-at-the-same-time-rss-3804c38a5a41"
+}

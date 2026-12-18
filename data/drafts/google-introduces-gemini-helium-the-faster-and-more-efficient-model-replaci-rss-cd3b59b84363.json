@@ -1,0 +1,52 @@
+{
+  "title": "Google Replaces Gemini Hydrogen with Helium Model",
+  "summary": "Google has launched Gemini Helium, a new lightweight AI model that replaces the month-old Gemini 4 Hydrogen, offering improved performance and lower costs according to multiple tech publications.",
+  "paragraphs": [
+    "Google has introduced Gemini Helium as a replacement for its Gemini 4 Hydrogen model, which was released approximately one month prior. According to Android Authority, the new Helium model offers lower costs and better performance compared to its predecessor [1]. Ars Technica reports that Helium outclasses Hydrogen while using fewer tokens, and notes that Google is dropping AI version numbers with this release [2]. The change was announced today, with Helium available immediately as the new lightweight option in the Gemini lineup. Additional coverage from iClarified confirms the launch of Gemini Helium to replace Hydrogen [4]. Google News syndication also carried the Android Authority report on the model introduction [3]."
+  ],
+  "original_analysis": "The rapid replacement of Hydrogen after just one month suggests either significant performance issues with the initial release or an accelerated product cycle strategy. The shift away from version numbers toward elemental branding (Hydrogen, Helium) may indicate a new naming convention for Gemini's tiered model lineup. Claims of reduced token usage with better performance, if verified, could lower operational costs for developers and enterprise customers using the API.",
+  "verification_questions": [
+    "What specific benchmarks demonstrate Helium's performance advantage over Hydrogen?",
+    "What are the exact pricing differences between the two models?",
+    "How does token usage reduction translate to real-world cost savings for developers?",
+    "Will Google provide migration guidance for applications currently using Hydrogen?",
+    "Can the original Android Authority and Ars Technica articles be accessed to verify technical specifications?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+      "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+      "excerpt": "Gemini Helium offers lower costs and better performance compared to Hydrogen.",
+      "publisher": "androidauthority.com"
+    },
+    {
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "excerpt": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "publisher": "arstechnica.com"
+    },
+    {
+      "title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81TGIwaElmbjItbHEtby1zaHZvdmxic1RFSjdkSThRUE9XM29yOHB5N3Z1VWZ0cmVzc1h5ckxTMGNlNkhJRHpoRFIzZDNFREMtY3RkdGNMY08zV0JCSFl6eDc4ZjZRSkVaOThzaXRwUDhhSmpVdWZoV3NZSUg0QQ?oc=5",
+      "excerpt": "",
+      "publisher": "Android Authority"
+    },
+    {
+      "title": "Google Launches Gemini Helium to Replace Hydrogen",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVTVHb3BUYkhBaTNyMWRWWDNsNl9ZZ2FNWlgzSkJ2MFpOTHdxMGpfdmFTYXBnV2FkRk53U011OXBLWEpKbjdJUGdsQ1NpUVZhOUlpVU5BcE0ydWxOaDJWX2xMamdzdS0yZ2Q4NHNrRG9WV0F3S2V3UXdPQXVlQ2NvMDlMbEVhX3hIazFR?oc=5",
+      "excerpt": "",
+      "publisher": "iClarified"
+    }
+  ],
+  "topic": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+  "viral_score": 79.2,
+  "hn_id": "rss-cd3b59b84363",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-18T20:37:46.889703+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-introduces-gemini-helium-the-faster-and-more-efficient-model-replaci-rss-cd3b59b84363"
+}
