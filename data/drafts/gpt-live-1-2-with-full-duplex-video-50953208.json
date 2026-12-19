@@ -1,0 +1,52 @@
+{
+  "title": "OpenAI Releases GPT-Live-1.2 With Full-Duplex Video Capabilities",
+  "summary": "OpenAI has launched GPT-Live-1.2, introducing full-duplex video functionality and API access for developers, according to multiple technology news outlets citing the company's announcement.",
+  "paragraphs": [
+    "OpenAI has introduced GPT-Live-1.2, a new model iteration featuring full-duplex video capabilities, according to reports from technology news aggregators citing the company's official channels [1][2]. The release was announced on OpenAI's website under the title \"Introducing GPT-Live-1.2 with full-duplex video\" [1]. Coverage from Unite.AI and TestingCatalog AI News confirms the launch, highlighting the addition of API access for developers [2][3].",
+    "The new model appears to represent an advancement in real-time multimodal interaction, with \"full-duplex\" suggesting simultaneous bidirectional video communication capabilities. However, the available source excerpts do not contain technical specifications, performance benchmarks, pricing details, or availability timelines. The official OpenAI announcement page was listed as a source but its excerpt was empty in the provided materials [1]."
+  ],
+  "original_analysis": "If verified, full-duplex video in a GPT model could enable more natural human-AI interactions by allowing simultaneous visual input and output, potentially advancing applications in education, accessibility, and remote collaboration. The API access suggests OpenAI intends this as a developer platform capability rather than solely a consumer feature. However, without technical details on latency, resolution, compute requirements, or safety controls, the practical implications remain speculative.",
+  "verification_questions": [
+    "What are the specific technical specifications of GPT-Live-1.2's video capabilities (resolution, frame rate, latency)?",
+    "What are the API pricing tiers and rate limits for GPT-Live-1.2 access?",
+    "What safety and privacy controls are implemented for real-time video processing?",
+    "Can the original OpenAI announcement at openai.com/index/introducing-gpt-live-1-2/ be accessed to verify details?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+      "excerpt": "",
+      "publisher": "OpenAI"
+    },
+    {
+      "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video and API Access",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ09NYTg0aXI5dVg5TkE4UGNpSEJ1NWpUeERka2NyOW1nVHM3bHZhUEgxYWhJalJPQ08tWENNM3FsUmM3RkdQRUFScy1Vc01vSERsbDJrQWxWR0tyamhoQmdDb0FSS1ZPZ2ZYVDR4WlJZSEhJejJUSkV0eWJ4SzJ1T3RGOHg2WDlLb2dtTGtTSWh0dw?oc=5",
+      "excerpt": "",
+      "publisher": "Unite.AI"
+    },
+    {
+      "title": "OpenAI launches GPT-Live-1.2 with full-duplex video",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeTJQUjJsZUFURFRNejk1aGRIcDVCNXhfbTVvd1dRVXl4Z00yMllpVXI1SDBzRm51ZlB0cVM3QTU0dktOUEx6czlmdmI5ZEM0OGhFLW53NktvcmN1cXl1TTRhNG9MOEtjdk5BQjNMaEt6TVUwSURGWHdVVmVhdUZfVVlaNHJ6RFN4LW1j?oc=5",
+      "excerpt": "",
+      "publisher": "TestingCatalog AI News"
+    }
+  ],
+  "topic": "GPT‑Live‑1.2 with full-duplex video",
+  "viral_score": 90.3,
+  "hn_id": 50953208,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-19T05:27:55.477403+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "gpt-live-1-2-with-full-duplex-video-50953208"
+}
