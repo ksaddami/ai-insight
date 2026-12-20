@@ -1,0 +1,50 @@
+{
+  "title": "The Rise of the \"MIT + No Claude\" License in Open Source",
+  "summary": "A new permissive software license, \"MIT + No Claude,\" has rapidly gained traction on GitHub, amassing 664 stars in six hours. The license was created in response to Anthropic's research blocking practices and aims to ensure AI training data remains human-sourced.",
+  "paragraphs": [
+    "The technology sector has recently witnessed the emergence of a novel open-source license designed to address concerns regarding AI training data. Following Anthropic's implementation of measures to block researchers from accessing their models, developers introduced the \"MIT + No Claude\" license. This license variant quickly gained popularity on GitHub, attracting significant attention within days of its publication. The core mechanism of the license involves restricting the use of the software for training large language models, specifically those developed by Anthropic or related entities. This development reflects a growing trend within the developer community to define usage rights and restrictions directly within software licenses, moving beyond traditional open-source models. The rapid adoption rate, highlighted by the star count on GitHub, suggests a strong demand for mechanisms that protect human-created content from being utilized in automated training pipelines without explicit consent or compensation."
+  ],
+  "original_analysis": "The appearance of the \"MIT + No Claude\" license signals a potential shift in how open-source software licenses are utilized to address AI-related challenges. By embedding specific restrictions related to AI training, developers are attempting to create a legal framework that distinguishes between general software use and the specific application of training AI models. This approach could influence future license development if the community seeks to balance open access with the protection of proprietary data inputs. However, the long-term enforceability and practical impact of such license modifications remain to be seen, as existing legal precedents regarding software licenses and AI training are still evolving. The initiative highlights the tension between the traditional ethos of open-source sharing and the new realities of generative AI development.",
+  "verification_questions": [
+    "How will the \"MIT + No Claude\" license be enforced across different jurisdictions?",
+    "What are the specific legal implications for developers who inadvertently violate the training restriction?",
+    "Can this license model be standardized across other AI-related open-source projects?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0) Explained",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzdYWHRZMkVYMVZpb0FWVS1ZOTVGbVo5S3FmQWVRazNkaTNNdktIcG9xZGtuXzN3NmdCb3hYczU2YmtkWGllSGpIR2JoR3Q3bWgtdTVHai14RjFKMmxSbDBLMzNyRFFNdk9ZeU5HMWtCRTlJYnpQcVQ4eDJ2WjVCRDl2R0hiRy1vQXZKZFY3X3YyVDRuOHdEc1JSMEJQNXpkMmRGa2dHRQ?oc=5",
+      "excerpt": "",
+      "publisher": "explainx.ai"
+    },
+    {
+      "title": "Developers publish 'MIT + No Claude' license after Anthropic research block",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2RiOHgxZVNqMk5ySVkwTm1RdXdKRXhnNkNuRGRVSkZxWmJQblVUQnFRVEt1cTUxRTBNbUdyQ29fVXlFMW84SDBxeHpfY184ZVBHNkRyZzBEWmJxa1hSSXBLWFFMZld0dEwwNklLWlRScVpXcHdxTzFDV3RVM2pFT3JFSzZzaVpTbEtkZXJRNUdEQVVMR1ZJ?oc=5",
+      "excerpt": "",
+      "publisher": "MLQ.ai"
+    },
+    {
+      "title": "‘MIT + No Claude’ License Drew 664 GitHub Stars in 6 Hours",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMHhidlZwQkMxY2dvdE42M0ptOGJtMmdDZlctSjFWQnU5d0pPOFBwVDdGcWd4TUhiWjFpd0xtM0JuYWVfT1F1TDlrS2lFMkR0RDJweWlxRXA1NmZvVUdRdU5XVUlxTDZ1dnZMU2FHNGo2WjBrajRzN0RqUHVYRDlYOEZQVC10aGRDWkE?oc=5",
+      "excerpt": "",
+      "publisher": "FourWeekMBA"
+    }
+  ],
+  "topic": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "viral_score": 90.9,
+  "hn_id": 50966598,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-20T05:17:49.002913+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "mit-no-claude-license-mitnc-1-0-50966598"
+}
