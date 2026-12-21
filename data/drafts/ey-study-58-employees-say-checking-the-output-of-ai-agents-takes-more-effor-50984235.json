@@ -1,0 +1,38 @@
+{
+  "title": "AI Productivity Paradox: Effort Shifts to Human Oversight",
+  "summary": "A recent EY study indicates that over half of employees find verifying AI agent outputs more demanding than the tasks the technology replaces, highlighting a growing productivity challenge in redesigned workflows.",
+  "paragraphs": [
+    "Employees across regions report that integrating AI agents has increased their workload rather than reduced it. The study found that 58% of respondents stated checking AI-generated work requires more effort than performing the original tasks. This trend was observed in technology sectors where automation was intended to streamline processes. Participants noted that while AI handles routine functions, the responsibility for quality control and error correction has shifted to human operators. In some cases, the need to constantly monitor and validate outputs has created new bottlenecks, negating expected efficiency gains. The findings suggest that simply deploying AI tools without redesigning associated workflows leads to increased cognitive load for staff."
+  ],
+  "original_analysis": "The data implies that AI adoption is outpacing organizational adaptation. When systems are implemented without corresponding changes to roles and responsibilities, the burden of oversight falls on existing staff. This dynamic may explain why some productivity metrics fail to improve despite significant technology investment. The shift from task execution to verification represents a fundamental change in job functions that requires new skill sets and management approaches.",
+  "verification_questions": [
+    "What specific tasks were identified as most burdensome to verify?",
+    "How do regional differences in workforce structure affect the applicability of these findings?",
+    "What metrics are being used to measure the net impact on overall productivity?"
+  ],
+  "category": "AI Tools",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "EY Study: 58% Say Checking AI Agents Takes More Work",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUlEUWh1aGRUTVRGSmpUQ3haTF9ONWZ2ZGpIdGVpMm1ZOTVOR2NyRGhpdzVPOHZjdTJpWHJBMS10eTRndXo0YzdWRS1vRG9DQXVjWlNoaXhwa0xPS0JhVHl0NnRIUmxoUUlWaUh0aEZVWVJQODRERDBaaVlIYmVhdEhGWlI5ZFpncTFPMktHYzcwOEZWOTAzVzBFN0VMRl8zdWVsRXlGRGdPaE5rU2F1Z1l3bkRCcFE?oc=5",
+      "excerpt": "",
+      "publisher": "explainx.ai"
+    }
+  ],
+  "topic": "EY study: 58% employees say checking the output of AI agents takes more effort",
+  "viral_score": 68.2,
+  "hn_id": 50984235,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-21T05:54:14.364546+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "ey-study-58-employees-say-checking-the-output-of-ai-agents-takes-more-effor-50984235"
+}
