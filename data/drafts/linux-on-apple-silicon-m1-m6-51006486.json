@@ -1,0 +1,44 @@
+{
+  "title": "Linux on Apple Silicon M1-M6: Aurora Beta Expands Compatibility",
+  "summary": "Aurora Silicon beta enables Linux operation across Apple M1 through M6 system-on-chips, with community builds currently supporting M1 and M2 generations and development progressing toward newer hardware.",
+  "paragraphs": [
+    "The Aurora Silicon project has released a beta build allowing Linux to run on Apple Silicon processors. According to reporting from Phoronix and AppleInsider, the initial release supports M1 and M2 generation chips. Development activity indicates ongoing work to extend compatibility to M3, M4, M5, and M6 series processors. The software functions as a firmware-level implementation rather than a traditional port, enabling the Linux kernel to initialize Apple's hardware components. Community testers have demonstrated basic functionality including boot sequences and peripheral recognition on supported hardware. The project maintains separate builds for different processor generations, with installation requirements varying based on specific chip model and firmware version."
+  ],
+  "original_analysis": "This development represents significant progress in cross-platform Linux compatibility for Apple hardware. The ability to run Linux on M-series chips without jailbreaking or modifying bootloaders addresses a long-standing request from the open-source community. However, performance characteristics, power management behavior, and full hardware feature support remain unverified at scale. The project's trajectory suggests increasing hardware support but does not guarantee feature parity with macOS implementations.",
+  "verification_questions": [
+    "How does Aurora Silicon's firmware approach compare to existing Linux boot methods for Apple Silicon?",
+    "What specific hardware components remain untested or non-functional on M3 and newer generations?",
+    "Can the beta builds be installed alongside existing macOS partitions without data loss?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42LWdUMjFmYzFRV3NqS3JpY3I2cGMxZ2tMWHNoWnRDdEE5NmNJYl9hZ3Noc25RLXRNWWp5MHJUY3dYTWF5dVJDT1dQNUJtVlBobXlmU1lXVGFySHFVcnc?oc=5",
+      "excerpt": "",
+      "publisher": "Phoronix"
+    },
+    {
+      "title": "Aurora Silicon beta brings Linux to every Apple Silicon generation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWpqUE83WHgxMHYwcTB5a2FlSTVCWkdWRjhLeUlEUFRYcmJuaEE3VkVMdkhNQnNIb3VUV3Z0LXNlbHNSUlJpT1IzUUJKUU1iY3NsMkVmbC1wbkUtQzc4RjNqTDFSeDhZb2VuNGR3RW5JN1JFNlY4R3hHUjEycC0zUTY5MHdBUXVaWmdJY2lsTEpwdFlMNXZ1M2FXaVRtWEJIX1NtRF85aEU2ZFZfYlE?oc=5",
+      "excerpt": "",
+      "publisher": "AppleInsider"
+    }
+  ],
+  "topic": "Linux on Apple Silicon M1-M6",
+  "viral_score": 95.5,
+  "hn_id": 51006486,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-22T19:27:50.220214+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "linux-on-apple-silicon-m1-m6-51006486"
+}

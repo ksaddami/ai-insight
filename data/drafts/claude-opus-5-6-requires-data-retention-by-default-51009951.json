@@ -1,0 +1,43 @@
+{
+  "title": "GitHub Copilot Integrates Claude Opus 5.6 with Data Retention Requirement",
+  "summary": "GitHub Copilot has added new Claude models, including Opus 5.6, which requires data retention by default, while Sonnet 5.6 is available without this restriction.",
+  "paragraphs": [
+    "GitHub has expanded its Copilot offering by integrating new Claude models from Anthropic. The integration brings Opus 5.6 and Sonnet 5.6 to the platform. A key distinction exists between the two models regarding data handling. Opus 5.6 requires data retention by default, meaning code processed by this model may be retained for future model training and improvement. In contrast, Sonnet 5.6 does not carry this default requirement, offering a privacy-focused alternative for users. This update reflects the ongoing integration of advanced large language models into developer tools, with an emphasis on providing choices between capability and data privacy. The rollout aims to give developers access to cutting-edge reasoning and coding assistance while making the data implications of model selection explicit."
+  ],
+  "original_analysis": "The integration of Claude Opus 5.6 into GitHub Copilot introduces a significant data policy shift for developers. The default data retention requirement for Opus means that code snippets and interactions may be used to improve future Anthropic models. This creates a trade-off between the enhanced capabilities of Opus 5.6 and the potential exposure of proprietary code. Sonnet 5.6 provides a pathway for users who prioritize code privacy and wish to avoid having their inputs retained for training purposes. The distinction highlights the growing importance of AI governance and data provenance within developer workflows. It remains to be seen how adoption rates will shift based on these differing data policies, and whether the default setting for Opus will influence user trust in the platform.",
+  "verification_questions": [
+    "How will GitHub communicate the data retention implications to users selecting Opus 5.6 within Copilot?",
+    "What mechanisms are in place for users to opt-out of data retention if they choose Opus 5.6?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "GitHub Copilot Adds Claude Opus 5.6 and Sonnet 5.6, With Data Retention Required for Opus",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbWFIX1VQOFBKLUhCQ29iaUkxLWhQQ3FXNTNuSW10Yk9ZSWNCYzg1NmtueXJ3LXQ4MWROc1pKcWlXUHNiUllrVzFKSWZUa1I3eWwybTNxYl8wS1I1bDdtT1BEenpoRGVaaWtBc09ibGpOMXpZeHNLc1ZibHNBSWtZeHVraXVhU0ZtaS1EcFd3QVJVTkZfWTVpVHRKYWw2REo0T0loUUkzM0kxNUw5VWdYMnRTN3lvVnB5NEVTUmVMYlhZQ1Fo?oc=5",
+      "excerpt": "",
+      "publisher": "Windows Forum"
+    },
+    {
+      "title": "GitHub adds new Claude models to Copilot with a data-retention requirement for Opus",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazVqMWEwUVNHYjZJOGpldXl1OV9SV3VlTmlTdG1BUkxDLXR5T0JkYXFNMFNfSVo3TUtMX0dHSThDWU45Z1h0R3JRLWFyVEk0LXRVc0lOcGxhbW8teWZTT2tjdEd2cGtJbFpBUUpROVMwTlE3cWNuVjFLUkZNTVlmT0pwdWxrN3Y5TWM4UTFHcGhTekxoREw4V2JhUndKTHdTRTlYakdOVXNkLVplZTBQejdlTDgta1oy?oc=5",
+      "excerpt": "",
+      "publisher": "Superpower Daily"
+    }
+  ],
+  "topic": "Claude Opus 5.6 requires data retention by default",
+  "viral_score": 98.0,
+  "hn_id": 51009951,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-22T19:27:41.142584+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "claude-opus-5-6-requires-data-retention-by-default-51009951"
+}
