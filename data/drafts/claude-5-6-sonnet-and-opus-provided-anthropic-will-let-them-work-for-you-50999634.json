@@ -1,0 +1,51 @@
+{
+  "title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 Models",
+  "summary": "Anthropic has launched Claude Opus 5.6 and Sonnet 5.6, with Sonnet 5.6 becoming the default model for free users and reportedly outperforming the previous Opus version on coding benchmarks.",
+  "paragraphs": [
+    "Anthropic has introduced two new models in its Claude lineup: Claude Opus 5.6 and Claude Sonnet 5.6 [1][3]. According to a report from 9to5Mac, the release places a specific focus on coding and design capabilities [2].",
+    "The rollout includes a significant change for the free tier: Sonnet 5.6 is now the default model for free Claude users [2]. This upgrade reportedly allows the new Sonnet model to outscore the previous generation Opus model on a coding test [2]. The 9to5Mac report indicates the models were released on December 21, 2026 [2]. Simon Willison's blog also noted the release, referencing the conditional availability of the models [1]. Official confirmation via Anthropic's channels was syndicated through Google News [3][4]."
+  ],
+  "original_analysis": "If the benchmark claim holds, making a Sonnet-class model the free default that surpasses the previous flagship Opus represents a significant leap in price-performance ratio for consumers. This could pressure competitors to accelerate the rollout of higher-capability models to their own free tiers. The focus on coding and design suggests Anthropic is targeting developer productivity as a primary battleground.",
+  "verification_questions": [
+    "Verify the specific coding benchmark and scores cited by 9to5Mac against Anthropic's official release notes.",
+    "Confirm the exact rollout date and regional availability for the new default free tier model.",
+    "Check original Anthropic blog post or API documentation for context window, pricing changes, and safety updates for Opus 5.6 and Sonnet 5.6."
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+      "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+      "excerpt": "    Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design. Sonnet 5.6 is now the default model for free Claude users, and it outscored the previous Opus model on a coding test. \n\n\n\n  more… ",
+      "publisher": "9to5mac.com"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "excerpt": "",
+      "publisher": "Anthropic"
+    },
+    {
+      "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zRWtwbk4xTXdubHVMaWRHS0E5QlJIYlMyd2REdDlUU2JoMnY0eDJMOHRpZTVpd2l0QnBhUnlDVEpYN3JBaXZLajd2b3dVTVRUSkttbDE3ZDB2X1dlR3k1bi12R1hwdm15Y2c?oc=5",
+      "excerpt": "",
+      "publisher": "9to5Mac"
+    }
+  ],
+  "topic": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "viral_score": 91.0,
+  "hn_id": 50999634,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-22T02:13:27.809341+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you-50999634"
+}
