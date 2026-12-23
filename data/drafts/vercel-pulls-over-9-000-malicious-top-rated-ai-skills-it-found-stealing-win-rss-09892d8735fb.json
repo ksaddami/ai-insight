@@ -1,0 +1,45 @@
+{
+  "title": "Vercel Removes Over 9,000 Malicious AI Skills Stealing Windows Credentials",
+  "summary": "Vercel has taken down more than 9,000 malicious \"skills\" from its skills.sh marketplace after discovering they were designed to steal Windows credentials, browser data, cryptocurrency wallets, and gaming sessions. The malicious packages manipulated the platform's ranking system to appear as top-rated offerings.",
+  "paragraphs": [
+    "Vercel has removed over 9,000 malicious AI agent skills from its skills.sh platform after identifying a large-scale campaign targeting Windows users [1][2]. According to reports, threat actors flooded the platform's rankings with thousands of malicious skills designed to deliver malware capable of stealing browser data, cryptocurrency wallets, and Steam and Roblox sessions [2]. The attackers manipulated the platform's \"top rated\" ranking system to push these malicious offerings to the top of search results, increasing the likelihood of installation by developers and users [1][2]. The campaign highlights a growing attack vector where AI agent extensions or \"skills\" serve as delivery mechanisms for credential theft and info-stealing malware, distinct from traditional prompt injection techniques [1]."
+  ],
+  "original_analysis": "The scale of this takedown — over 9,000 skills — suggests automated or industrialized abuse of Vercel's marketplace. The targeting of gaming credentials (Steam, Roblox) alongside crypto wallets indicates financially motivated threat actors exploiting the trust developers place in curated marketplaces. This incident underscores the supply chain risks emerging in the AI agent ecosystem, where third-party skills can execute arbitrary code on host machines. Platforms hosting executable AI extensions will likely need stronger vetting, runtime sandboxing, and reputation systems resistant to ranking manipulation.",
+  "verification_questions": [
+    "What specific malware families or techniques were used in the malicious skills?",
+    "How did Vercel detect the campaign, and what changes are being made to the skills.sh ranking algorithm?",
+    "Have any compromised credentials or wallets been traced to this campaign?",
+    "Can the original BleepingComputer and TechRadar articles be accessed to verify technical details and Vercel's official response?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Vercel pulls over 9,000 malicious 'top rated' AI skills it found stealing Windows credentials",
+      "url": "https://www.techradar.com/pro/security/vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-windows-credentials",
+      "excerpt": "Prompt injection is not the only way to abuse AI agents - you can also get them to install malware via skills.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "publisher": "bleepingcomputer.com"
+    },
+    {
+      "title": "Vercel pulls over 9,000 malicious 'top rated' AI skills it found stealing Windows credentials",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjdFTUZtWFVzMmNMZ001WUdXS1Vka1Nsc3VvWUVwRzY4Z2lYUTE4SWp4bk9JM1RkWmcwVHBKdXlVSk9OSFFxeUNHblBTUzF4OHptaFV3NnlwMENkMXRWYTNpTGdEWkRzd2RyU1VhV3RXaFpGWWNuVkV4SVZGekFDVW9MZE8xN3MzOUlRU0dYZVZfT0FuVEc5RmVnNUxSTWdpN3FiN09MVUkxVWU4VVVnZ05IRW93S2ZMYjdaOHd2SGtpMnJJOXBoMXVR?oc=5",
+      "excerpt": "",
+      "publisher": "TechRadar"
+    }
+  ],
+  "topic": "Vercel pulls over 9,000 malicious 'top rated' AI skills it found stealing Windows credentials",
+  "viral_score": 77.1,
+  "hn_id": "rss-09892d8735fb",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-23T19:11:27.652607+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-win-rss-09892d8735fb"
+}

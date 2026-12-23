@@ -1,0 +1,50 @@
+{
+  "title": "Google deletes blog post acknowledging AI Overviews reduce web traffic",
+  "summary": "Google removed a blog post published on Dec. 15 that admitted AI Overviews cause fewer users to click through to source sites. The post was taken down after TechCrunch reported on it, with a company spokesperson calling the framing an \"editorial lapse\" that did not reflect Search team guidance.",
+  "paragraphs": [
+    "Google published a blog post on Dec. 15 acknowledging that AI Overviews lead to fewer clicks to source websites. The post stated that \"far fewer people click through to see the source\" when using AI Overviews. The content was subsequently removed from public view. TechCrunch reported on Dec. 21 that a Google spokesperson characterized the deleted post as an \"editorial lapse,\" stating it was framed too broadly and did not reflect the Search team's official guidance. MobileSyrup noted the post's removal and the initial admission regarding traffic impacts. The original post's availability is now limited, and its exact wording cannot be independently verified beyond the excerpts provided by third-party tech news outlets."
+  ],
+  "original_analysis": "The deletion of the post, and the company's subsequent characterization of it as an internal misstep, suggests a discrepancy between public-facing communications and internal guidance regarding AI search features. However, the available evidence consists solely of reporter observations and corporate statements; no original post text, traffic data, or user analytics have been provided. The implications for publishers and the broader web ecosystem remain inferred from the admission itself rather than documented outcomes.",
+  "verification_questions": [
+    "What was the specific traffic data cited in the deleted blog post?",
+    "How does Google's Search team guidance differ from the content of the removed post?",
+    "What is the current status of AI Overviews traffic metrics in Google's internal reporting?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google deleted blog post admitting AI kills web traffic",
+      "url": "https://mobilesyrup.com/2026/12/23/google-deleted-blog-post-admitting-ai-kills-web-traffic/",
+      "excerpt": "Google removed a blog post admitting that its AI Overviews are leading many people to not click through to the source. As spotted by Search Engine Roundtable, the search giant had published a now-deleted blog post on Dec. 15 acknowledging that “far fewer people click through to see the source” when using AI Overviews and other […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "title": "Google deleted blog post admitting AI kills web traffic",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVdQZGlFLV9ubUs4WFNEVVhjTlE4NFhnb2g2ZXNTMnJXV0NkamNhdFpaU2tDMElscHBPUWtyUkEtUGtna3NXODFySG1iNmNvdXhscVlHZnE1dTBSNGJMRW5MZE94UG10YmlzTkp2M25zemtiVlU2dHRMZk4zNENaN3VOX1ZZMDA1dFBOdk9HVlVhZm5HOUE?oc=5",
+      "excerpt": "",
+      "publisher": "MobileSyrup"
+    },
+    {
+      "title": "Google Just Admitted It Broke the Internet. Then It Deleted the Blog Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGY4NGhCcVlWYjRNbUZ0cUR3Zm5jbV9RZ2J5blFERmZSVm92S0Vmd3BmSTZhWmF5YTNuZjMtXzU3S0Y5d0hBbkVYT2FlOWs0bmNUVGlDem56NG83NUtVQkdZcTBZeDVtQnlaYTZGSnhheTE2M2dKNXhsbFdaQ0VlQWxBM2QwcEpLMTNKOWt1bzQzMXZ3ZS16eGExV01mMXFkWlJ1T2J6QkFCSkhFV3d4Y3NB?oc=5",
+      "excerpt": "",
+      "publisher": "Inc.com"
+    }
+  ],
+  "topic": "Google deleted blog post admitting AI kills web traffic",
+  "viral_score": 78.0,
+  "hn_id": "rss-2d1b9215a781",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-23T19:08:31.203956+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-deleted-blog-post-admitting-ai-kills-web-traffic-rss-2d1b9215a781"
+}
