@@ -1,0 +1,53 @@
+{
+  "title": "Google Releases Antigravity App on Android and iOS",
+  "summary": "Google has launched a native Antigravity application for Android and iOS devices, following the platform's \"Googlebook\" debut in October. The rollout was reported by 9to5Google and TestingCatalog AI News, though official details from Google remain limited in available excerpts.",
+  "paragraphs": [
+    "Google has released a native Antigravity application for both Android and iPhone platforms, according to reports from 9to5Google and TestingCatalog AI News [1][2]. The mobile launch follows the introduction of \"Googlebook\" in October, which appears to have been a precursor or related desktop/web initiative [1].",
+    "9to5Google reported the mobile availability on December 21, 2026, noting the app is now accessible on both major mobile operating systems [1]. TestingCatalog AI News similarly confirmed the launch of the native application on Android and iOS [2]. An official Google Antigravity blog post exists but provided no excerpt content in the available sources [3].",
+    "The nature and functionality of \"Antigravity\" are not described in the supplied excerpts. The references to \"Googlebook\" in October suggest a staged rollout strategy, but the relationship between the two products is unspecified. No pricing, system requirements, regional availability details, or feature lists were included in the source material."
+  ],
+  "original_analysis": "The simultaneous launch on Android and iOS indicates Google intends broad cross-platform reach for Antigravity. The October \"Googlebook\" launch likely served as a beta or companion service, though this is inference. The absence of functional details in reporting suggests either an embargo on specifics or a product whose purpose is intentionally opaque (possibly an AR/VR, AI, or experimental utility). The December 21 date from 9to5Google provides a firm timestamp for the mobile rollout.",
+  "verification_questions": [
+    "What is the core functionality of the Google Antigravity app?",
+    "How does Antigravity relate to the \"Googlebook\" launched in October?",
+    "Is there an official Google blog post or press release detailing features, privacy policy, and supported regions?",
+    "Can the December 21, 2026 date from 9to5Google be verified against Google's official channels?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google releases Antigravity app on Android and iPhone",
+      "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+      "excerpt": "    Following the  Googlebook launch  in October, Google Antigravity is now available on Android and iOS. \n\n\n\n  more… ",
+      "publisher": "9to5google.com"
+    },
+    {
+      "title": "Google releases Antigravity app on Android and iPhone",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmlEMWRuNXk0YjFINDRlM2RDb3ZSUTZqdkprVVNoZ09SV1BMbUxReHVoWDVZM1pGNEU3WnNZNkhHUE5SQ2ZRc21fOXRRQ0lILXBSeUd3VFctZzlYdlIzTmN4eHdLcUdHQk1RWWVtcWxKMU9OSmtr?oc=5",
+      "excerpt": "",
+      "publisher": "9to5Google"
+    },
+    {
+      "title": "Google launches native Antigravity app on Android and iOS",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaWRpQUk5aHFjWU1CZE10QXpLbXNoU05ZVUwzb255MHkxZlFDOVd4OFNkbEFjYkVvSEJoX2RWY2otNmVRWEttTTRHMnI3Y25hdW1UMS13al9aTWlPNHVJODg0V1lhTVlERnVaMk9qTlRDMDM0T2tUMUtBYmhxQmk3Y25UZGxFVDJINC1VMTNFdEJLMFU?oc=5",
+      "excerpt": "",
+      "publisher": "TestingCatalog AI News"
+    }
+  ],
+  "topic": "Google Antigravity on Android and iOS",
+  "viral_score": 82.6,
+  "hn_id": 50994007,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-23T00:34:33.783859+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-antigravity-on-android-and-ios-50994007"
+}
