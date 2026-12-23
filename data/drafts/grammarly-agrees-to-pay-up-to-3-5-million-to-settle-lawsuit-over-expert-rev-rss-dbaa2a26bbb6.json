@@ -1,0 +1,51 @@
+{
+  "title": "Grammarly Settles Lawsuit Over 'Expert Review' AI Feature",
+  "summary": "Grammarly and its parent company Superhuman agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit alleging unauthorized use of experts' names and likenesses in its AI 'Expert Review' feature.",
+  "paragraphs": [
+    "Grammarly's parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of journalists and experts without permission. The settlement resolves a class-action suit filed by journalist Julia Angwin and others who claimed the feature violated privacy and publicity rights by attributing their work to the AI without consent. [1] The agreement includes Grammarly and Superhuman, with the exact payment amount within the stated range remaining undisclosed. [2] The lawsuit, filed in California federal court, centered on the AI's practice of using names and likenesses of individuals associated with news organizations and other experts to lend credibility to its suggestions. [3] Grammarly has not commented on the settlement terms beyond confirming the payment range. [4]"
+  ],
+  "original_analysis": "The settlement highlights ongoing legal challenges around AI's use of copyrighted or personal content without explicit authorization. While Grammarly did not admit wrongdoing, the case underscores the need for clearer frameworks governing AI training data and attribution. The lack of public detail on the settlement's specific terms limits assessment of its broader implications for the industry.",
+  "verification_questions": [
+    "What is the exact settlement amount paid by Grammarly and Superhuman?",
+    "What specific legal grounds were cited in the original complaint regarding privacy and publicity rights?",
+    "Which experts or journalists were named in the lawsuit as having their likenesses used without permission?",
+    "Has Grammarly provided any public statement regarding the settlement's impact on its AI development practices?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+      "excerpt": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rig",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Grammarly Agrees To Pay Up To $3.5 Million To Settle Lawsuit Over 'Expert Review' AI Tool",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNckdrNDFvNUlrdDZ6bkJnSmlkSDhUVlJaYms2Uk5CRmptOUE4SEJkcUxrU1pLMVhrVi1ZNXp1YXRiQkpMVF94QVNOaEdwZWtXbC1WYngtVE9HSGdaTlpwQlZ3THpoQ1J5VlotakRzQ3NWTUhOamtObi1feU51TjU4azdQeXZaZDA?oc=5",
+      "excerpt": "",
+      "publisher": "Engadget"
+    },
+    {
+      "title": "Grammarly’s Parent Agrees to Pay Up to $3.5 Million in ‘Expert Review’ Lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS05VMVBnOEVVSWs2MTZfX0VvMVFHRlQyLWRlOVB1T0pTckthMXhkc21BR3BCOTZDdndQbUNyNk9tVGVYQ2ozMlMyU1VsS3FxcjFUSVhNa3ZibGhNcHpULUlhSU1JVmN3LW1wRl80N0FVQ0tLam5CcWcxWG1SWnBNR1hnTktVNkpmSlNPZVFERjZuNDV6MkR5WFR2WnJfdw?oc=5",
+      "excerpt": "",
+      "publisher": "dukagjini.com"
+    }
+  ],
+  "topic": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+  "viral_score": 76.5,
+  "hn_id": "rss-dbaa2a26bbb6",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-23T11:38:40.900233+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-rev-rss-dbaa2a26bbb6"
+}

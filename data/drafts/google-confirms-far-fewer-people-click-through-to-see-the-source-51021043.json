@@ -1,0 +1,53 @@
+{
+  "title": "Google Acknowledges AI Search Reduces Source Clicks in Deleted Blog Post",
+  "summary": "Google confirmed that AI Overviews lead to \"far fewer people click[ing] through to see the source,\" according to a Cloud blog post the company quickly removed. The admission highlights tension between AI-generated answers and publisher traffic.",
+  "paragraphs": [
+    "Google published a blog post on its Cloud platform acknowledging that the integration of AI Overviews into Search results has resulted in significantly reduced click-through rates to original source websites [1][2]. The post explicitly stated that \"far fewer people click through to see the source\" when AI-generated summaries are presented [1][2].",
+    "The blog post was deleted shortly after publication, according to reports from Engadget and Search Engine Roundtable [2][3]. A cached version or RSS feed captured the content before removal, revealing the internal assessment of user behavior changes driven by the new search interface [3][4]. PPC Land also reported on the removal of the Cloud post containing the admission [4].",
+    "The acknowledgment arrives as publishers and content creators across the US, UK, Canada, and Europe raise concerns that AI summaries satisfy user queries directly on the results page, eliminating the need to visit source sites. This dynamic threatens referral traffic models that sustain digital media businesses."
+  ],
+  "original_analysis": "The swift deletion suggests the statement may have been released prematurely or contradicted Google's public messaging regarding AI Overviews driving \"higher quality\" traffic. If the internal data confirms a net loss of source clicks, it validates publisher fears regarding revenue displacement. However, without access to the full deleted post or official metrics, the scale of the decline and its variance across query types remain unverified.",
+  "verification_questions": [
+    "Can the full text of the deleted Google Cloud blog post be retrieved via the Internet Archive or Google's own cache?",
+    "What specific metrics or timeframes did the deleted post cite for the \"far fewer\" click-through claim?",
+    "Has Google issued any official statement clarifying or contextualizing the deleted admission?",
+    "How does this admission align with Google's previous claims that AI Overviews increase click diversity or quality?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google Confirms: Far Fewer People Click Through to See the Source",
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+      "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+      "excerpt": "The company said this in a blog post that it quickly deleted.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "Google Writes: Far Fewer People Click Through To See The Source",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjVISWpPWk5acmY1ZWR3cnZpeVVwMWN6aWJLZ3QxSDB2NUo0ZnI4UExMdE9GTUpYS09fcWV2TFFtZmE0RWViWnN4RXBDemx3YVZLUlhIVHhEVmJVbVBQZmloQWktMlkxSWxHTVhreFhpNmVDdXJPQVl2Zl9wZjVvSE03T0ZEbzd6WFVDb0V2a2Rfa0Q5QWpJOWRZRQ?oc=5",
+      "excerpt": "",
+      "publisher": "Search Engine Roundtable"
+    },
+    {
+      "title": "Google pulls Cloud post saying far fewer people click through to sources",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG1LODhVOExUaGtkMXBnbHBPZUx5ZlRmYTFVQkN6OEVVXzY2d2E5NDF6NW11Uk5aRWNTc3JxSW1ydU5KR3pEQ0FWWHZmcnNmci1qYzBwbTNKSG5jeVF5LXp6R0FDaEI0djRncnFyZzhVZEUxcEJYYmQxb3NsellSNW5UZVNHRk9OT0ZfblU0U3IxOUZG?oc=5",
+      "excerpt": "",
+      "publisher": "PPC Land"
+    }
+  ],
+  "topic": "Google Confirms: Far Fewer People Click Through to See the Source",
+  "viral_score": 86.0,
+  "hn_id": 51021043,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-23T11:38:33.801111+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-confirms-far-fewer-people-click-through-to-see-the-source-51021043"
+}

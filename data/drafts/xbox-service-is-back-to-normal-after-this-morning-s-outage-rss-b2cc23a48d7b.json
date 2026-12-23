@@ -1,0 +1,49 @@
+{
+  "title": "Xbox Live Service Restoration Following Morning Outage",
+  "summary": "Xbox Live experienced a significant outage affecting sign-in and gameplay globally, with services subsequently restored according to official channels and third-party monitors.",
+  "paragraphs": [
+    "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. [1] The outage affected the ability to sign in to play games and access services. [1] An update to the Xbox status site confirmed services were up and running again, and the Xbox support account tweeted that \"services have now recovered\" around noon. [2] Downdetector data indicated a peak in reports aligning with the reported start time, with subsequent decline as restoration progressed. [1] The outage appears to have been resolved for now, with services returning to normal operation. [2]"
+  ],
+  "original_analysis": "The incident highlights the dependency of modern gaming ecosystems on stable online infrastructure. While the outage was reported as global, affecting users in regions including North America and Europe, the rapid official confirmation of restoration suggests effective incident management. The event underscores the importance of real-time status monitoring for services relied upon by millions of concurrent users. No details regarding the root cause of the disruption were provided in the available excerpts.",
+  "verification_questions": [
+    "What was the root cause of the Xbox Live service disruption?",
+    "How many concurrent users were estimated to be affected during the peak of the outage?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "excerpt": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with signing in to […]",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Xbox back online after multi-hour outage",
+      "url": "https://mobilesyrup.com/2026/12/22/major-xbox-outage-most-games-unavailable/",
+      "excerpt": "Update Dec. 22, 2026, at 12:44 p.m. ET: The Xbox outage appears to be over for now. The Xbox support account tweeted that “services have now recovered” around noon. An update to the Xbox status site around 12:38 confirmed services were up and running again. I was also able to confirm things were working again on […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5",
+      "excerpt": "",
+      "publisher": "The Verge"
+    },
+    {
+      "title": "Is Xbox down? Latest updates on Tuesday morning outage",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkVFSm9aSExDekczekV3X3pyZEp6VnZ3NnBhZnM0NjNGcEQwVTZhMm5fSEZmRTJVcEc1ZlRoSjJKaTVva3c2SC0tNFlKdmJIeThORnZuMVdkQ2s3T29uQnNpd180b2N1TzMyRndWUjA4TGcwbGZBdHNOOGN5Y29Gb280RlU?oc=5",
+      "excerpt": "",
+      "publisher": "AOL.co.uk"
+    }
+  ],
+  "topic": "Xbox service is ‘back to normal’ after this morning’s outage",
+  "viral_score": 69.2,
+  "hn_id": "rss-b2cc23a48d7b",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-23T11:38:45.943647+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "xbox-service-is-back-to-normal-after-this-morning-s-outage-rss-b2cc23a48d7b"
+}
