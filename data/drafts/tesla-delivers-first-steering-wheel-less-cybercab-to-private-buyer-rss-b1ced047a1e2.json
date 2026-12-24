@@ -1,0 +1,51 @@
+{
+  "title": "Tesla Delivers First Steering-Wheel-Less Cybercab to Private Buyer in Austin",
+  "summary": "Tesla has delivered its first two-seater Cybercab, which lacks a steering wheel and pedals, to a private customer in Austin, Texas. The vehicle reportedly drove itself from the Gigafactory to the buyer's home. Reports indicate a federal safety investigation is ongoing, and one source notes Tesla performed a similar autonomous delivery stunt with a Model Y in June 2025.",
+  "paragraphs": [
+    "Tesla delivered its first Cybercab to a private buyer in Austin, Texas [1][2]. The vehicle is described as a two-seater robotaxi that lacks a steering wheel or pedals [2]. According to reports, the Cybercab drove itself from the Gigafactory to the home of real estate agent Matt Holm [1]. This marks what Tesla calls the first delivery of a fully driverless vehicle to a private buyer [1]. TechCrunch reports that this delivery occurred despite an ongoing federal investigation into whether the vehicle meets safety standards [2]. Electrek notes that Tesla previously performed a similar autonomous delivery with a Model Y in June 2025 [3]."
+  ],
+  "original_analysis": "The delivery of a steering-wheel-less vehicle to a private consumer raises significant regulatory questions, particularly given the reported ongoing federal safety investigation. If the vehicle is indeed operating without manual controls on public roads, it may challenge existing U.S. and Canadian motor vehicle safety standards. The repetition of a similar delivery stunt from 2025 suggests a pattern of using high-profile customer deliveries to demonstrate autonomous capabilities while regulatory reviews remain unresolved. European and UK readers should note that such a vehicle would likely face stricter type-approval requirements before being permitted on public roads in those jurisdictions.",
+  "verification_questions": [
+    "Verify the original source articles to confirm whether the federal investigation is still active.",
+    "Confirm the exact date of the Cybercab delivery and the Model Y autonomous delivery in June 2025.",
+    "Check if Matt Holm is a real estate agent and verify his identity as the buyer.",
+    "Determine if any regulatory bodies in the UK, EU, or Canada have commented on this delivery."
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "excerpt": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "excerpt": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+      "excerpt": "    Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. \n\n\n\n If that sounds familiar, it’s because Tesla did the same thing with a Model Y in June 2025. It called that one the “world’s first autonomous delivery of a car,” and we haven’t seen it deliv",
+      "publisher": "electrek.co"
+    },
+    {
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGIwakhVQUVjNHJwLWNic21SZWUyNHJDTlAyV0V6cUY5VExkS2pMTHh1ekJVQzBlQ2FtZGFlMFJDdTNuRVpvNUVTUVJIbVlKN1I5dkpaUGVXcWRDeUk1OG5vbUJFT0lLWldIRHRBa3NRRUtJN2lBZzNaWFlqZXhaMXk5R1EzaDRLM1k3OHVnV19lQ1oxaERnRzgtX1RWdVVaZzFUTlZtR2hUQzdRUVlvRGhxNA?oc=5",
+      "excerpt": "",
+      "publisher": "The Verge"
+    }
+  ],
+  "topic": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+  "viral_score": 77.3,
+  "hn_id": "rss-b1ced047a1e2",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-24T00:31:23.876142+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "tesla-delivers-first-steering-wheel-less-cybercab-to-private-buyer-rss-b1ced047a1e2"
+}
