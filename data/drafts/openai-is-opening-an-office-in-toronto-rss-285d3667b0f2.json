@@ -1,0 +1,53 @@
+{
+  "title": "OpenAI to Open Toronto Office, Citing Local Talent and Hiring Plans",
+  "summary": "OpenAI has announced a Toronto office and local hiring, according to the company and a technology news report. A Bloomberg headline also points to a search for more than 8,000 square feet of space, though no excerpt was available.",
+  "paragraphs": [
+    "OpenAI has announced that it will open a new office in Toronto, according to a report from MobileSyrup [1]. The company said the city's \"exceptional talent and vibrant technology community make it a natural place for OpenAI to grow,\" the report states [1]. MobileSyrup also reports that the company will give new jobs to Canadians who want to contribute to its growth [1].",
+    "In its own announcement, OpenAI said it is opening an office in Toronto and hiring locally, and it pointed to Canadian companies using AI to manage inventory and review financial documents [2]. The company's post did not, in the available excerpt, specify a location, opening date, or number of roles [2].",
+    "A Bloomberg headline carried via Google News says OpenAI is seeking Toronto office space of more than 8,000 square feet [3]. No excerpt was available for that item, so the figure rests on the headline alone and has not been corroborated in the supplied material [3]. A Globe and Mail headline similarly describes the move as an office setup with a planned hiring push, but no excerpt was available [4].",
+    "The supplied material does not include details on lease terms, timelines, job counts, or which teams would be based in Toronto."
+  ],
+  "original_analysis": "The two company-linked sources agree on the core fact of a Toronto office and local hiring, which makes the announcement itself well supported [1][2]. The square-footage figure is the weakest element: it appears only in a headline with no accompanying text, so it should be treated as unconfirmed until the underlying report is checked [3]. For readers in Canada, the more consequential unanswered question is scale, since neither the company post nor the news report quantifies the hiring [1][2].",
+  "verification_questions": [
+    "Does the full Bloomberg article confirm the more than 8,000 square feet figure, and what is its sourcing?",
+    "Can OpenAI's original announcement be checked directly for any stated timeline, role count, or office location?",
+    "Do the Globe and Mail and MobileSyrup reports add details beyond the company's own statement?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "OpenAI is opening an office in Toronto",
+      "url": "https://mobilesyrup.com/2026/12/22/openai-is-opening-an-office-in-toronto/",
+      "excerpt": "OpenAI has announced that it will be opening a new office in Toronto. The company says that the city’s “exceptional talent and vibrant technology community make it a natural place for OpenAI to grow.” Additionally, the company will give new jobs to Canadians who want to contribute to its growth. The office opening also builds […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "excerpt": " OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents. ",
+      "publisher": "openai.com"
+    },
+    {
+      "title": "OpenAI Seeks Toronto Office Space of More Than 8,000 Square Feet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlh5S0t6alVnaHhmMmhGSUFGbkgyaEp5UHRucE9rNmtrb0lyVE9nbHpNQzY4MTJnYmUxZXdmdmZUSk1BQTcwNVNybHhzZF9IaUtuaEFLdWk3SzZNbFZhZ0F6TXdub0dtOWYtUVc4bXNuSUFsazRyWkxCVDNyOEhTenBDbndIdVhtcHktLXBEUVAzLUMteWRsR2VpRDVQb3B1clNIanlObWlsb19KbnFTcy1fRVdkQQ?oc=5",
+      "excerpt": "",
+      "publisher": "Bloomberg.com"
+    },
+    {
+      "title": "OpenAI setting up office in Toronto, planning hiring push",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHZpY0pqNEg5eC01UF92U2s0MlBseTR1S0t0LUxGaURubWJMakhSQVNDMGhGa2RJYkJIajFJWTliUWYzbTlrT2Z2c2JpVVNFbEI3eHozUEJ3N1JmZnJaTTZxRERZeXNOc2R6WFVoTGhHa1g5YTlRaEtKNzRyaEN3NEtZTlRlTnV3STdLTDZBWUg4VVpXYy1LakU4NG8tUGRBUTF0dDNJcEVuTzg?oc=5",
+      "excerpt": "",
+      "publisher": "The Globe and Mail"
+    }
+  ],
+  "topic": "OpenAI is opening an office in Toronto",
+  "viral_score": 58.9,
+  "hn_id": "rss-285d3667b0f2",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-24T11:42:21.059539+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "openai-is-opening-an-office-in-toronto-rss-285d3667b0f2"
+}

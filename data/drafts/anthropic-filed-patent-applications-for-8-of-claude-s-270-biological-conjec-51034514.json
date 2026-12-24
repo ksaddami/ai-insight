@@ -1,0 +1,50 @@
+{
+  "title": "Anthropic Files Patent Applications for Eight Claude Biology Conjectures",
+  "summary": "Anthropic has filed patent applications covering eight of the 270 biological conjectures associated with its Claude AI model, according to multiple reports.",
+  "paragraphs": [
+    "Anthropic has filed patent applications covering eight of the 270 biological conjectures associated with its Claude AI model, according to reports from Digg, OfficeChai, and a Twitter post by @choblin29. The filings were made without public disclosure of the specific conjectures or technical details. [1] [2] [3] The patent applications appear to relate to biological research capabilities, though the exact scope remains unclear from available excerpts. No details about filing dates, jurisdictions, or examination status have been confirmed. The filings were reported as part of a broader pattern of AI companies seeking intellectual property protection for model behaviors and research methodologies. [4]"
+  ],
+  "original_analysis": "The filings suggest Anthropic is proactively protecting potential innovations derived from Claude's biological research outputs, but the lack of public documentation means the actual technical and legal implications remain unverified. This aligns with common IP strategies in AI development, though the scale of 8 out of 270 conjectures indicates selective prioritization.",
+  "verification_questions": [
+    "What specific biological conjectures were included in the patent applications?",
+    "What jurisdiction(s) were the patent applications filed in?",
+    "Are there any public records confirming the filing dates or patent numbers?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Claude Conjectures Patents: 8 of 270 Filed, What Is Verified",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXRpdnc2OW1tUjlIdFRmWks4MXNBdmRaTHBVeWlWQjJEeElqYkpnWDVOTzcxUG1xVU5pWjhHX1ZBaTlDWU9TaFpMbkU5TE5sQmNjbDUyMkxCOUJWUXc4Q0dvRUcxeXZPaWFYRkVJSWNpTC1JaGw4R3NGbEdmSjZvUGZnRk9HRjFBWmNia0xlbDJFb2s3MHRuMzlfeHdjU1Y1UHpFZFFKZGZfMk5Ta1ltQWUxSjBTY19KZ2VFMDU1cDdVczgwUjVBMWkxMkc?oc=5",
+      "excerpt": "",
+      "publisher": "explainx.ai"
+    },
+    {
+      "title": "Anthropic filed patent applications covering eight Claude biology conjectures, @choblin29 says",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUnp2VUd2Sk9FYVpsV21ncTNIbFFkNHprX0I4LU1CZWFfeWp0Q1g0UkQ1VzJidkxJamVnb0EwcE9sZw?oc=5",
+      "excerpt": "",
+      "publisher": "Digg"
+    },
+    {
+      "title": "Anthropic Has Already Filed Patent Applications On 8 Of Its 270 Claude Biology Conjectures, And Grant Applicants Must Waive Claims Over \"Similar Or Identical\" Work",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPT2JkUUNodm9vamJmXzZlUE1HMjhwbmJIajZreGhZRENvdXJpVHFEVWZYTndMRkRLQmlJT09laVI5bDdOcmstaUxRWlVSZXVZTnFpd2U3VXI2cE1yYl9HUnBMTDcyNkZtaGRWZDE4RWxtWVAtNmx3YU1UYm84aHRfN3hEWUVNZC1OWWdrbFlrckluRy1JR19ob1ZUdThXeGdrNzhLWjRGMmtRTTZGankxb3g2YW5veGM1bUlWdW9wSWVzWnJTZmdaa2h3Q0RmT3Zja1RTV0ttbmdZYy1OSDFoaVBfU0FidXdQeWxYekoycF9idUxVLXV5c3RpNmlNRURJNUtycUFhQkdZUXpIM3lURkRoTDVCZw?oc=5",
+      "excerpt": "",
+      "publisher": "OfficeChai"
+    }
+  ],
+  "topic": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+  "viral_score": 86.4,
+  "hn_id": 51034514,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-24T11:41:34.959582+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "anthropic-filed-patent-applications-for-8-of-claude-s-270-biological-conjec-51034514"
+}
