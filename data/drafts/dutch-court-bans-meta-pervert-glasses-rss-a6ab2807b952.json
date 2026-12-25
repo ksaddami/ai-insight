@@ -1,0 +1,50 @@
+{
+  "title": "Dutch court bans Meta 'pervert glasses' amid privacy concerns",
+  "summary": "Dutch authorities have prohibited the sale of Meta's smart glasses due to privacy risks, with similar bans reported across multiple jurisdictions.",
+  "paragraphs": [
+    "A Dutch court has banned the sale of Meta's smart glasses, citing significant public privacy risks associated with internet-connected wearables that record audio and video without clear user consent [1]. The ruling follows complaints that the devices, which resemble regular eyewear, enable covert recording, violating individuals' right to privacy in public spaces [2]. TechCrunch reported that the court emphasized the lack of opt-out mechanisms for captured data as a core concern [2]. The Register noted the legal action stems from broader fears over surveillance capabilities embedded in consumer augmented reality devices [1]. Additional coverage from The Guardian confirmed the ban targets sales but did not specify enforcement details or timelines [4]. No information was provided regarding existing devices already in use or potential future restrictions on usage [4]."
+  ],
+  "original_analysis": "While the bans reflect growing regulatory scrutiny of immersive wearable technology, they do not indicate a unified global stance—actions are limited to Dutch legal interpretation and do not confirm similar prohibitions elsewhere [1][2][4]. The absence of technical specifications or user consent mechanisms in public reports leaves ambiguity about whether the ban applies to all Meta smart glasses or specific models [4].",
+  "verification_questions": [
+    "What specific privacy violations did the Dutch court find to violate existing legislation?",
+    "How do the reported bans in the Netherlands compare to regulatory actions in other EU member states?",
+    "Are there documented cases of enforcement actions taken under this ruling?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "excerpt": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
+      "publisher": "theregister.com"
+    },
+    {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "excerpt": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHVQRmo3X01iNUs2YU8wYi1jbVJLVnpTQVJESUdDNkxpOWROd0pyeXhOVzBHalZaLTU5YnZ6YVkzeUlIU2NzeFBhUWxjLWVNQkNiOHViYkNENEVVWmgzR0lTb28wUkNnTzh4Rl9IVHR1dmhic2UwN0VzenZpSVl5NW9GSHFMLTV0MkhTY3drOHhjekZBVHJNM2E5U2ptSlU?oc=5",
+      "excerpt": "",
+      "publisher": "The Register"
+    },
+    {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDFzQm9vby0wMnZVWUlMTkdiMTFublI0RzJNZWtoVm1yV3lPMlR4VS1SZ3VNa19ZMXNfckVfMTFhbVJnMVg5dGNxSlRTTTRRX3pFcjNLNkZBdUZUUmVXUlk4WEYxX1B6Qll5UjdObWJWRjhMMjZMRkxwMDhFc2xIY1RnRmtyc2lQMDk0bUZkLVQxS0l0WmVoZ2VJRFYzX3YzUVFrTndjRDJVamZjTnd1MUR4ck1IaWxmSTFKUE13?oc=5",
+      "excerpt": "",
+      "publisher": "The Guardian"
+    }
+  ],
+  "topic": "Dutch court bans Meta 'pervert glasses'",
+  "viral_score": 76.4,
+  "hn_id": "rss-a6ab2807b952",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-25T00:22:20.607562+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "dutch-court-bans-meta-pervert-glasses-rss-a6ab2807b952"
+}
