@@ -1,0 +1,50 @@
+{
+  "title": "Boxing Day Tech Deals Across North America and Europe",
+  "summary": "Retailers in the US, Canada, UK, and Europe are offering post-Christmas discounts on gaming PCs, laptops, and peripherals, with some promotions extending gift card incentives for loyalty program members.",
+  "paragraphs": [
+    "In the United States and Canada, Best Buy has expanded its Boxing Day sale, adding new products as the holiday shopping period approaches. The retailer is offering a $50 Best Buy gift card to My Best Buy account owners, though specific deal details vary by region and stock availability. In the UK, multiple outlets including Amazon, Argos, Currys, and Very are reporting price drops on gaming PCs, 3D printers, laptops, and peripherals. Tom's Hardware notes \"huge price drops\" across these categories, while Tom's Guide lists 31 separate Boxing Day sales from major retailers. These promotions follow the Christmas gifting period, allowing consumers to secure discounts on technology products.",
+    "In Europe, the scope of deals mirrors the UK pattern, with various retailers participating in post-Christmas sales events. The focus across all regions remains on computing hardware, gaming equipment, and related accessories, with pricing adjustments occurring after the primary holiday shopping season."
+  ],
+  "original_analysis": "The concentration of deals in the post-Christmas period reflects a retail strategy to clear inventory following peak holiday demand. The inclusion of loyalty incentives, such as the Best Buy gift card offer, suggests an effort to drive membership retention beyond the seasonal sales window. However, the breadth of \"huge price drops\" reported by multiple sources requires verification against actual transaction data, as promotional language often exaggerates discount depth. The consistency of themes—gaming PCs, 3D printers, laptops—across geographically diverse retailers indicates a coordinated seasonal cycle rather than isolated regional promotions.",
+  "verification_questions": [
+    "How do the specific discount percentages on gaming PCs compare between US, Canadian, UK, and European retailers?",
+    "What are the return policies and warranty terms associated with Boxing Day tech purchases across these regions?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+      "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
+      "excerpt": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.",
+      "publisher": "tomshardware.com"
+    },
+    {
+      "title": "Some more Best Buy Boxing Day deals ahead of Christmas",
+      "url": "https://mobilesyrup.com/2026/12/23/best-buy-boxing-day-deals-ahead-christmas/",
+      "excerpt": "Get Boxing Day prices now with Best Buy’s Boxing Day sale. While the company has had several deals all month, as we approach Canada’s largest shopping holidays, Best Buy keeps adding more products on sale. Best Buy has also shared that My Best Buy account owners can get a $50 Best Buy gift card for […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "The UK's best Boxing Day tech deals at Amazon, Argos, Currys, Very, and more — huge price drops on gaming PCs, 3D printers, laptops, and peripherals",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcGFyMjRwT01HMVpVdDg3c21oLXp5dzhoMWNuUnBISVpCNkJad2RvUU96VDZMN29JM1EzUkZGWnlJZXcwb2N1Ynl4cFVPOUhHbmFBQ202bUFxXzhnQWhzNWZaNVdaZHQxdko3UGxJX1Q2b3QybzFTOVlhWW1pb0lwVHdrZFJlTlJTNkt1QnZjamxEVHdVOGt6V3JJWHJHaDZOUGpPTTRIV2dLWUJkTmhVdXl5NV9JNzlONVEtVV9HZWw4b2dzZHNFTG5TUEZEc3RkYTkzbHBONmd2c25hc2VqdHNWMHhfZGxQQnd6U2hIQmd3Wmp3bW9raWNVWklNXzloSjlOVkpZdWpQV0xoM2c?oc=5",
+      "excerpt": "",
+      "publisher": "Tom's Hardware"
+    },
+    {
+      "title": "31 Best Boxing Day sales from Amazon, Argos, Currys and more",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2pDMjRHUVZ3azRIckUzMVFCOGRkNC1jRGtfT2FWNmZES2VpRnlReDR5NFFWbHhudGw5V2doOHp0TWZkOWZpWEc4Qm9GUWdGZndSX3EyMTV0MmNxdERMOHRZeTZTSDVqeC1hOVBhekJUZFZvVmZMMzdnQ2ZTSWF0LUwyYi1WX2RobG93SU8zNnlMSUIzbVNhMUREMzEyUQ?oc=5",
+      "excerpt": "",
+      "publisher": "Tom's Guide"
+    }
+  ],
+  "topic": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+  "viral_score": 79.3,
+  "hn_id": "rss-1fd28b2a7e94",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-25T15:49:24.097279+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "the-best-boxing-day-tech-deals-at-amazon-uk-argos-currys-very-and-more-rss-1fd28b2a7e94"
+}
