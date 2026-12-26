@@ -1,0 +1,53 @@
+{
+  "title": "Steam Winter Sale Opens for Boxing Week, With PC Gaming Deals Running Into January",
+  "summary": "Steam's annual Winter Sale is live with discounts on thousands of PC titles, including major 2026 releases and Canadian-made games, running until January 4, according to MobileSyrup [2]. PC Gamer frames Boxing Day as the next stop in the year-end discount cycle [1].",
+  "paragraphs": [
+    "Steam has launched its annual Boxing Week promotion, officially called the Steam Winter Sale, offering heavy discounts on thousands of PC titles, including some of the year's big releases, MobileSyrup reports [2]. The sale runs until January 4, giving shoppers a window beyond Boxing Day itself to browse the discounts [2].",
+    "PC Gamer, meanwhile, has published its own roundup of Boxing Day PC gaming deals, describing the sales period as \"the next event on the merry-go-round of endless capitalism\" [1]. The outlet's coverage focuses on end-of-year discounts on gaming gear [1].",
+    "The available material is limited to headlines and short excerpts. No specific prices, discount percentages, or individual product listings were provided in the source excerpts, and no sales figures or retailer statements are included. A separate Tom's Guide item on Amazon Australia Boxing Day deals appeared in the source list but carried no excerpt, so it could not be used for reporting [4]."
+  ],
+  "original_analysis": "The timing is notable: a sale running to January 4 extends the discount window past Boxing Day into the new year, which may shift some purchasing decisions away from the traditional single-day rush. The mention of Canadian-made games in the Steam promotion suggests regional developers are getting visibility in a major global storefront event, though the excerpts do not quantify this. For UK and European readers, the key question is whether the same discounts apply across regional storefronts, which the sources do not address.",
+  "verification_questions": [
+    "Does the Steam Winter Sale apply identical discounts across US, Canadian, UK and European storefronts?",
+    "What specific 2026 releases and Canadian-made games are discounted, and at what prices?",
+    "Can the original PC Gamer and MobileSyrup articles be checked directly to confirm details beyond the excerpts?",
+    "Is the Tom's Guide Amazon Australia item relevant to non-Australian readers, or should it be dropped?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Boxing Day PC gaming deals 2026",
+      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+      "excerpt": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
+      "publisher": "pcgamer.com"
+    },
+    {
+      "title": "Steam Boxing Day deals: big savings on 2026 releases and Canadian-made games",
+      "url": "https://mobilesyrup.com/2026/12/26/steam-boxing-day-winter-sale-2026-deals/",
+      "excerpt": "Steam has gone live with its annual Boxing Week promotion, with heavy discounts on thousands of PC titles, including some big releases of 2026. The promotion is officially dubbed the Steam Winter Sale, and it runs until January 4, so even though the clock is ticking, you still have some time to browse the deals […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Boxing Day PC gaming deals 2026 - the best end of year discounts on the gaming gear we love",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjZyTG1ORkFzT09OTUlBeWdWeEV5WERoXzk5cXRReHQtUTN2azhVNHFYUDFKQ1UtVHRvZGlTTTcxR25pdE1rQzRHakV4SE1jZy1DdGdTZ1UxUGo2eVhZYmU1VGw4UkN3OG1tQ1BXWnNJeVUxRWliSDdyOFJmOHdpMnlsdzVQSGJiRm5rdURkR0FtTzYxQmZqWkZKVkJOSF8tUjF0WnJnTlRPUUpmLTlZaDgtLVRFMkg0eGVNcXczMDM?oc=5",
+      "excerpt": "",
+      "publisher": "PC Gamer"
+    },
+    {
+      "title": "Best Amazon AU Boxing Day 2026 deals — top early offers are already live",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VWVdjMVdPdGdabkxfTks1MFY3UXdsM09qa1JpMEhHMWpJVF9xMERBRmpmUXYyTm1VVHV3RUc0M3JOWXBDcXZSRTgzczRVMFBzWUNXQlNXTkdzcUEzbDMyYlJDdVdPWE03VWp5ZzZxeFlHZw?oc=5",
+      "excerpt": "",
+      "publisher": "Tom's Guide"
+    }
+  ],
+  "topic": "Boxing Day PC gaming deals 2026",
+  "viral_score": 65.3,
+  "hn_id": "rss-3029356618f0",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-26T20:12:39.479409+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "boxing-day-pc-gaming-deals-2026-rss-3029356618f0"
+}
