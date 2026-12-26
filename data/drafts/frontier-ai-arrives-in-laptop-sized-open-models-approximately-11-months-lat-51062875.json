@@ -1,0 +1,43 @@
+{
+  "title": "Epoch AI Data Insight Suggests Frontier AI Reaches Laptop-Sized Open Models About 11 Months Later",
+  "summary": "An Epoch AI data insight, as described in a secondary report, indicates that frontier AI capabilities arrive in laptop-sized open models roughly 11 months after their initial appearance. Only headlines are available, so the underlying methodology and figures could not be checked.",
+  "paragraphs": [
+    "A data insight published by Epoch AI is titled \"Frontier AI arrives in laptop-sized open models approximately 11 months later,\" according to the headline supplied [1]. A secondary report by Pasquale Pillitteri, carried via a Google News link, describes the same finding as frontier AI arriving on a MacBook 11 months later [2].",
+    "Taken together, the two headlines point to a roughly 11-month lag between frontier AI and open models small enough to run on laptop-class hardware [1][2]. The Epoch AI item is framed as a data insight, which suggests it rests on the organization's own measurements, but no excerpt was provided, so the metric used, the models compared, and the time period covered are all unknown [1].",
+    "The secondary report frames the finding around the MacBook specifically [2], while the Epoch AI headline uses the broader term \"laptop-sized\" [1]. Whether these refer to the same hardware category cannot be determined from the available material.",
+    "No dates, model names, benchmark results, or numerical details beyond the 11-month figure appear in the supplied headlines. The evidence is therefore limited to the headline claims, and this draft should be reviewed before publication."
+  ],
+  "original_analysis": "If the headline figure holds up, an 11-month gap would be a useful rough benchmark for how quickly frontier capabilities diffuse into locally runnable open models. That matters for organizations weighing on-device deployment against cloud access, and for policymakers tracking the spread of capable AI systems beyond centralized providers. The figure should be treated as a headline claim only until the methodology is examined.",
+  "verification_questions": [
+    "Does the Epoch AI data insight page contain a methodology section, and what metric defines \"frontier AI\" and \"laptop-sized\"?",
+    "Can the original Epoch AI page be retrieved directly to confirm the 11-month figure and its publication date?",
+    "Which specific models and hardware configurations were compared, and over what time period?",
+    "Does the secondary report add any details not present in the Epoch AI headline, or does it only restate it?",
+    "Is the 11-month gap presented as a stable trend or as a single observation?"
+  ],
+  "category": "Gadgets",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Frontier AI arrives on a MacBook 11 months later, Epoch AI finds",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWdIQ29iRWhPLWw1LWpnMWE3dDRyTVlNV2JRZmVIVW9hOG5aN1ZKUXFlUGNiV2lxbDY3ZXo4MzdwUm5DR0huVWdLRmgyZWxndWFIVUViS3JZVjhwRHFRUHdKMTRMNllxSjEzZFpTbV9IalJsUU9pdjRlTlo4WTQ5R0xRZnowNFB3TDVkQ1BTRm5QcEt2WkE?oc=5",
+      "excerpt": "",
+      "publisher": "Pasquale Pillitteri"
+    }
+  ],
+  "topic": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "viral_score": 69.4,
+  "hn_id": 51062875,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-26T23:45:33.854546+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-lat-51062875"
+}
