@@ -1,0 +1,51 @@
+{
+  "title": "OpenAI announces proof of full Birch and Swinnerton-Dyer conjecture",
+  "summary": "OpenAI claims to have proven the full Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem with a $1 million reward.",
+  "paragraphs": [
+    "OpenAI has announced a proof of the full Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems identified by the Clay Mathematics Institute [1]. The claim was made through a series of social media posts and a Google News RSS feed entry, though no detailed mathematical proof was provided in the available excerpts [2][3][4]. The conjecture concerns elliptic curves and their L-functions, positing a connection between the algebraic and analytic behavior of these mathematical objects [1]. OpenAI's announcement follows similar claims of solving major mathematical problems, though verification of the proof remains pending [2]. The mathematical community has not yet confirmed the validity of the proof, and no peer-reviewed publication or preprint repository link was included in the source materials [3][4]. The originality and completeness of the proof as presented cannot be assessed from the provided excerpts alone."
+  ],
+  "original_analysis": "The announcement implies a potential breakthrough in number theory and cryptography, given the conjecture's significance in modern mathematics [1]. However, without access to the full proof or independent verification, the factual basis for the claim remains unverified [2][3][4]. The lack of methodological transparency raises questions about the credibility of the announcement.",
+  "verification_questions": [
+    "What is the full text of OpenAI's announcement regarding the proof?",
+    "Where is the detailed proof published or made publicly available?",
+    "Has any independent mathematician or institution verified the claimed proof?",
+    "What specific version of the Birch and Swinnerton-Dyer conjecture is being claimed as proven?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "OpenAI announces proof of full BSD conjecture",
+      "url": "https://twitter.com/danintheory/status/2137083755848438014",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "OpenAI claims proof of full BSD conjecture",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YT2FZN3hodkRBekc2U09lWWtKaHgyZE8zMk85cVZEUFVxMGdzZzh6X3N0bG1ydFd2dTR2UjJZVWZoZG0wMUNkVktTaDdEWExwTi1yY3JHRUFUSEh5Sm1ZZ25BdlB6UTFvZUd6NkVMQUVmdw?oc=5",
+      "excerpt": "",
+      "publisher": "CASRAI"
+    },
+    {
+      "title": "OpenAI announces the full Birch and Swinnerton-Dyer formula",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXktZUgxVUg2aFBBMWV5SkdNdWM4VzZoQ3RiNzBBcVo1cXZIMmF5MlNkR01ya3A3NE9IYmtocVptcjdGR2xuaG00ZG9lR2JXMUdiRHhfbHVOYjQ3c0E0RzUzN201Mndud1hjbFFJcGtMY1dFMzNoMWR4S3RfYUFjUEZrMXVGdkMtcVdHa3l5Vk9BVmktWGNmdklNSQ?oc=5",
+      "excerpt": "",
+      "publisher": "Pasquale Pillitteri"
+    },
+    {
+      "title": "OpenAI Now Claims a Full Proof of a $1M Math Conjecture",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04VTZHR1hxV1FValU5RlN3b0N1azBQTnJxM3hla2xOTldiMU05bHhETXZWTWRNdm5lYWVGTHhxSEVxR1dIbG1xcU5tVjdWbFN5RjdOX0VDT05SU0llSE9OcHI3TG9SMUlUR2FaQjlPT29NT1MyWXhjQWJ3?oc=5",
+      "excerpt": "",
+      "publisher": "FourWeekMBA"
+    }
+  ],
+  "topic": "OpenAI announces proof of full BSD conjecture",
+  "viral_score": 84.4,
+  "hn_id": 51072974,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-27T15:28:12.200215+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "openai-announces-proof-of-full-bsd-conjecture-51072974"
+}
