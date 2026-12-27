@@ -1,0 +1,43 @@
+{
+  "title": "Nvidia's AI Chip Demand Drives EUV Capacity Surge",
+  "summary": "Nvidia's AI chips now consume 6–9% of global extreme ultraviolet lithography capacity, a significant increase from 1% in 2023, according to data insights from epoch.ai. This shift reflects the company's dominant position in the AI hardware market and the broader semiconductor industry's transition toward advanced manufacturing nodes.",
+  "paragraphs": [
+    "The semiconductor industry is witnessing a dramatic reallocation of extreme ultraviolet (EUV) lithography resources. Data from epoch.ai indicates that Nvidia's AI chips account for 6–9% of the world's total EUV capacity, up from approximately 1% in 2023. This increase underscores the intense demand for high-performance computing hardware driven by the artificial intelligence boom. The concentration of EUV capacity usage by a single company highlights the strategic importance of advanced lithography in maintaining competitive advantages in AI accelerator production. While the exact implications for other chipmakers and foundries remain subject to market dynamics, the data points to a fundamental shift in how EUV resources are prioritized and allocated globally."
+  ],
+  "original_analysis": "The reported shift in EUV capacity allocation from 1% to 6–9% for Nvidia's AI chips suggests a reordering of industrial priorities. If verified, this concentration could impact the availability of advanced lithography for other sectors, including automotive electronics and legacy node production. The trend may also accelerate investment in alternative lithography technologies or capacity expansion by foundries seeking to mitigate potential bottlenecks. However, the analysis presented here is derived solely from the provided data markers and does not constitute a comprehensive market assessment.",
+  "verification_questions": [
+    "What is the total global EUV capacity figure used as the denominator in the 6–9% calculation?",
+    "How do other major AI chip designers, such as AMD and Intel, compare in their EUV capacity utilization relative to Nvidia?"
+  ],
+  "category": "Hardware",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Nvidia EUV Capacity Share: 6-9% in 2026, Up From 1%",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0ZzX2JMYXpZRkNsbUVQeDBwcWdDUDBvbU9JTlpsMzFxaXVURVNOSGtWWXJmdDRTYXFUUUNmSE10Xzd4NWlBWWkwX0FLODRCR1RJTklMRzRibmQ5dHVmQloxejVlYUkwZlo4aldZcThmSkZnUl9VVjJCaUFnYk80RDZ1WUEzMUVPT1V2Q05MT3hBMFRkOTVlNU9R?oc=5",
+      "excerpt": "",
+      "publisher": "explainx.ai"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVdpenI0MVdrb2NlY1FYX0o3Z2t4WVRYOUU4RGpNSldsUVZJUmlBei1SY1p4dG94dC04RmExUUU3S19SQ1BFaGI1UTZhQlU5SGpLYzlLVXpnb3VRbC1HU2FJajNQWThUa25ieVNMaURnck9QSEh3enVYc2N1YUo4NnRGQnBtN0lhOG04ZjQyU3ZXTVRtQjBlRF9n?oc=5",
+      "excerpt": "",
+      "publisher": "news.lavx.hu"
+    }
+  ],
+  "topic": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "viral_score": 93.4,
+  "hn_id": 51073598,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-27T20:46:22.351291+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in-2023-51073598"
+}

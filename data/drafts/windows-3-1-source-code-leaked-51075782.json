@@ -1,0 +1,49 @@
+{
+  "title": "Windows 3.1 Source Code Leak: Historical Artifact Surfaces Online",
+  "summary": "Multiple technology news outlets report that source code for Microsoft Windows 3.1 has appeared on the internet, originating from an IBM OS/2 installation disc. The leak includes files related to the operating system's core components.",
+  "paragraphs": [
+    "Multiple technology news outlets report that source code for Microsoft Windows 3.1 has appeared on the internet. The files were initially shared on OSnews and subsequently mirrored across other platforms. The origin of the leak is cited as an old IBM OS/2 installation disc, though the exact circumstances of how the code came to be on that media remain unspecified in the available summaries. The released material includes what are described as core Windows 3.1 components. Tech publications such as OSnews, MLQ.ai, and HiTech.Expert have covered the emergence of the code, noting its appearance in online repositories. The coverage focuses on the technical nature of the leak and its historical context, without detailing specific functional aspects or performance implications of the code itself."
+  ],
+  "original_analysis": "The appearance of legacy source code online raises questions about digital preservation and intellectual property history. As a 34-year-old consumer operating system, Windows 3.1's code represents a significant period in computing history. The fact that the files originated from an IBM OS/2 disc adds a layer of cross-platform historical interest, given the competitive and collaborative history between Microsoft and IBM during the early 1990s. However, the implications for modern software security or development are minimal, as the code targets an obsolete platform and environment. The coverage serves primarily as a record of the leak's occurrence rather than an analysis of the code's technical merits or risks.",
+  "verification_questions": [
+    "How was the Windows 3.1 source code obtained from the IBM OS/2 disc?",
+    "What specific components of the Windows 3.1 source code are included in the leaked files?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wQk1wbFJyQ2hwSS1pLUhHQUxlMUZBdk43WDBZWmoxd2ZveGVldlFXQ0wyamxxM0hsOUczdFJ1alN5akFLc0R6MEJXbTY5N3VmcWN1MXpZZ2RQa1FFUFNsNmYtMFhOSTVhdllQOGF1bjR1WTZpbEE?oc=5",
+      "excerpt": "",
+      "publisher": "OSnews"
+    },
+    {
+      "title": "Windows 3.1 source code surfaces online from an old IBM OS/2 disc",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcElYUHNMSEZUSUFLbGZURmswT0k4Um1faXZ2QjdkbFdUaVItaVBfSGt2WFRvVVZWblZBRS1OeWRrWmJoOVhBeE1iQTF1OWlrQVJqY18ySWw3Vm5SeGNyalZjWDBOSklNXzhkQndBMFJaUUpjeTMxZlFQYUxVdkNjb0tkZlI5U1ppNVVxOA?oc=5",
+      "excerpt": "",
+      "publisher": "MLQ.ai"
+    },
+    {
+      "title": "Windows 3.1: source code leaked 34 years after release",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mZHJTZ2dRUlZQalVJc3pzQ1FxSGJtaVNQNDA4bkh6T1pNN0dOQkFzOEFfa1JRMHp5QS1KOThaZzlQRUdfYXJEQW9LQllBNHhJNFJuVTZJb0tPM3Jrd1MxN19td3VfNHBSUkVv?oc=5",
+      "excerpt": "",
+      "publisher": "HiTech.Expert"
+    }
+  ],
+  "topic": "Windows 3.1 source code leaked",
+  "viral_score": 88.6,
+  "hn_id": 51075782,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-27T20:46:53.152680+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "windows-3-1-source-code-leaked-51075782"
+}
