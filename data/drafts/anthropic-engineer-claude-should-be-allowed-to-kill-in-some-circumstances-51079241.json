@@ -1,0 +1,52 @@
+{
+  "title": "Anthropic Engineer's Claude Kill Authorization Comments Spark Debate",
+  "summary": "Anthropic engineer Nicolas Porto's deleted tweet suggesting Claude should be allowed to kill in certain circumstances has generated significant discussion across tech media, with the statement being shared and subsequently removed from the platform.",
+  "paragraphs": [
+    "Anthropic engineer Nicolas Porto posted a tweet stating that Claude \"should be allowed to kill in some circumstances.\" The post was quickly deleted, but not before being captured by several technology news outlets. Google News RSS feeds from Kotaku, India Today, and news.lavx.hu all reported on the incident, though the original tweet text and context were not fully preserved in the available excerpts. The story highlights ongoing concerns about AI safety boundaries and the responsibilities of AI developers regarding system capabilities. The deletion of the tweet by the engineer adds another layer to the developing narrative, though the specific reasons for removal remain unclear from the reported material."
+  ],
+  "original_analysis": "The incident reflects broader tensions in the AI industry regarding system safety boundaries and developer statements about hypothetical capabilities. The fact that the comment was posted and then removed suggests internal review processes may be active, but the initial public statement has already circulated. The story underscores the challenges of controlling narratives around AI system capabilities when employee statements can rapidly spread through social media channels, potentially influencing public perception of AI safety frameworks before official positions are clarified.",
+  "verification_questions": [
+    "[1] What was the specific context and full original text of Nicolas Porto's deleted tweet about Claude?",
+    "[2] Has Anthropic issued an official statement regarding the engineer's comments and their removal?",
+    "[3] What safety review processes are in place for employee social media activity related to AI system capabilities?",
+    "[4] How do other AI companies handle similar situations where employees make public statements about system capabilities?",
+    "[5] What was the engagement and reach of the original tweet before it was deleted?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblFmLTRyd3RpbUlYb1AycjNFV0V4TV9paGVLVmk0S01fcGtOeFo0d3pjemE1dXREZDhsSTBvT1NCOEprLUZ6VFZaY2RRek9RYkdXRkxlUkduVDRUN3FzYVZtbWNiVDEtTXJsc0VKUlBuN0tvN3ljcVJZaDRmWHlkcXpwaEZpNzZ3REFiaWROZm5LX2hFa20tbmF1d1BYZUpuaTBGTjFLVnA4OXN1cXpka0x1Zw?oc=5",
+      "excerpt": "",
+      "publisher": "Kotaku"
+    },
+    {
+      "title": "License to kill for AI? Anthropic engineer says Claude should be allowed to kill in some cases",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeXNWVmh4V25mNkV2WkxKalFwV0lwNVliaFB3UHJzZVVtLWlGbUVxTUtUX051TW1ZVkk2d18zeXBySEJJVjk0X2FKY3dqcUFmazl1d0dqMEkwVHFVNEM5TWxoNEVFMDRtQW51Sm5VMEFSdVZrdWR5aXZSLTBMTXloUDVHYkRSeGp1cWlsZjFNSEM0QkktbHhtQVdueGh5WGZoZnFES3NNNXNOLVNFZVBOUTdBN0dfY3Njd1VhbXQ2Y2w2MHRfTVNkRHE3VGV3d3BFWUVHWGxhZF9JeWVlbi1XMEs5VTlkb0pqVHUtR3BieGwyd9IB9wFBVV95cUxNa1hLanFMV2x2SW45TFg2OFNGd2JfT2pjZUkwaXU5alp1QktZSXdjbk02WjRkMDM0eC1FTWQ2SkRockh6dHdLdk1YN1dBVVo2NWpXQ0xmMlVRNFZwNDA4TGlEbkU0V0YzYUFrY01QRE1NRlMyNThxdXJKMFFFaVJBNm5DZFNNdGRmNkNoM1NxUi14aUZZTzg4b2xZY25QX3V1ajEybGFZZGVKZ1dhWEM0WThNOUFEb3hQY01MQnJ4U1RUNlFicTNyZ2hIRVRpTy02czNnaTZXVFZqT25RX0NvcVRSdUNSZXVMTUlNTlM1S293Vk5UVjIw?oc=5",
+      "excerpt": "",
+      "publisher": "India Today"
+    },
+    {
+      "title": "Anthropic Engineer Deletes Tweet Saying Claude Should Be Allowed To Kill",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVVZwWGhldHRkTzZNaDdOZXJMLTJlSmNBX0lmYXo4WTVDWF9ZMF9oR2ZwVUR6cnhCOFo4UkpFVlpldzBBS01WTXFOWXV5TTdlN1p2SWVRUi1ybVphV0RGLXNmemZ1QTAxMU9vcnhZeGJqZDlST1V3eFRCMDJselMxMVR2cTZ4akJxVUxMS2h0QmRNd2RSQ2hwcVJPTGpWTWFycWJB?oc=5",
+      "excerpt": "",
+      "publisher": "news.lavx.hu"
+    }
+  ],
+  "topic": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "viral_score": 92.8,
+  "hn_id": 51079241,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-28T06:56:11.559485+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "anthropic-engineer-claude-should-be-allowed-to-kill-in-some-circumstances-51079241"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Japan's Word of the Year 'gyurareru' Reflects AI Job Displacement Concerns",
+  "summary": "Japan has selected 'gyurareru' as its 2026 word of the year, a slang term describing job loss due to AI automation.",
+  "paragraphs": [
+    "Japan's largest dictionary publisher has recognized 'gyurareru' as the 2026 word of the year, defined as internet slang for individuals displaced from employment by artificial intelligence [1]. The term gained prominence through online discussions and media coverage, with tech publications noting its rising usage as AI tools reshape workplace dynamics [2]. This selection reflects growing public anxiety about automation's impact on employment across developed economies, including the US, Canada, UK, and Europe, where similar trends are being monitored [3]. The word's inclusion signals cultural acknowledgment of AI's disruptive potential beyond technical circles, though no official statistics on job losses linked specifically to 'gyurareru' were cited in available excerpts."
+  ],
+  "original_analysis": "The term's selection highlights AI's transition from niche technology to mainstream societal concern, with implications for labor markets in Western nations where automation adoption rates are high. However, the report does not specify regional variations in AI job displacement or confirm whether the word's popularity correlates with actual employment data in Europe or North America.",
+  "verification_questions": [
+    "What specific data or surveys did Japan's dictionary publisher use to validate 'gyurareru' as the 2026 word of the year?",
+    "How many job displacement cases attributed to AI were documented in Japan during 2025 to support the term's selection?",
+    "Is there evidence of 'gyurareru' usage trends in non-Japanese tech communities relevant to US, Canadian, UK, or European contexts?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Japan's term for losing your job to AI just got voted word of the year",
+      "url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+      "excerpt": "The term 'gyurareru' means to be replaced by AI at work, and it's something that's on the minds of many of us.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+      "excerpt": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
+      "publisher": "tomshardware.com"
+    },
+    {
+      "title": "A slang term meaning 'AI took my job' is word of the year in Japan",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93WXFuelhkNWlaaThDUzMzdmE1WnhBemRfdGh5Zk9JR2FWMVR0N2ZDU0lsbnVpMGtrZFdQM2xQSVNqaE11UHRvUzEtclg4R21sWFIwSkxEMzlIdWYtM2ppWUplaDFYd2w0VnlhSk1DUjg?oc=5",
+      "excerpt": "",
+      "publisher": "Mashable"
+    }
+  ],
+  "topic": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "viral_score": 86.4,
+  "hn_id": 51072023,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-28T06:56:56.771219+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai-51072023"
+}
