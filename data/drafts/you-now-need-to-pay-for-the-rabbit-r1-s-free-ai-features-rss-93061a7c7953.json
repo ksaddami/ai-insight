@@ -1,0 +1,52 @@
+{
+  "title": "Rabbit R1 Ends Free AI Features, Requires Subscription or API Key",
+  "summary": "Rabbit has announced the R1 Rebirth software update moving the device to OS3, but the update ends the company's promise of free service with no monthly subscription. Owners must now pay for AI features or supply their own API key, according to available excerpts.",
+  "paragraphs": [
+    "Rabbit announced the R1 Rebirth, described as a major software update that brings the device to its OS3 platform [1]. The update includes improvements such as AI-generated native apps, scheduled tasks, and other capabilities [1]. However, Rebirth walks back Rabbit's earlier promise to keep its service free with no monthly subscription [1]. According to Android Authority, owners now need a $20 monthly plan or their own API key to access AI features [2]. The excerpt also states that even skipping the software update will not save users from this change [2]. The Rebirth update was announced on Christmas Eve [1]. Specific details about which features remain free, exact launch timing, or regional availability are not present in the supplied excerpts."
+  ],
+  "original_analysis": "This shift represents a material change to the product's value proposition for early adopters who purchased the R1 under the expectation of no recurring fees. Requiring a monthly subscription or self-managed API key could increase long-term ownership costs and may affect user trust, particularly if the hardware was marketed with free AI services as a selling point. The option to bring your own API key suggests some technical flexibility, but it may shift cost and setup burden to consumers. Without full terms, it is unclear whether existing devices lose functionality immediately or only after updating.",
+  "verification_questions": [
+    "What is the exact effective date for the $20 monthly plan requirement?",
+    "Which Rabbit R1 AI features, if any, remain free after the Rebirth update?",
+    "Does the subscription requirement apply retroactively to devices purchased before the announcement?",
+    "Can users decline the OS3 update and retain prior functionality indefinitely?",
+    "Check the original MobileSyrup and Android Authority articles to verify the $20 figure, API key terms, and announcement date."
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "You now need to pay for the Rabbit R1’s free AI features",
+      "url": "https://mobilesyrup.com/2026/12/28/you-now-need-to-pay-for-the-rabbit-r1s-free-ai-features/",
+      "excerpt": "Rabbit has announced the R1 Rebirth, a major software update that will bring the device to its OS3 platform. But it walks back the company’s promise to keep its service free, with no monthly subscription. Rebirth, which was announced on Christmas Eve a, brings several improvements like AI-generated native apps, scheduled tasks, and the ability […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key",
+      "url": "https://www.androidauthority.com/rabbit-r1-free-ai-features-subscription-3750135/",
+      "excerpt": "Even skipping the software update won't save you.",
+      "publisher": "androidauthority.com"
+    },
+    {
+      "title": "You now need to pay for the Rabbit R1’s free AI features",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdFBBeEFJWldUT1lqTG53b3BOeDVfenNwcW15S2VuM2xwYmJXenNJc19HWkhkZXlKdFFEWWtOd3UyYkNjTFBCNS0xcjhzamc0SnhQWTc1TU8xTUhOZG5NckJKY2x1ZnBuY3VlOFE2Z3NzQXN5U1REYnNMY195V0F6TzV2UnB3RG5UV2taa0dqUVBMRFZHTWc?oc=5",
+      "excerpt": "",
+      "publisher": "MobileSyrup"
+    },
+    {
+      "title": "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYk9LQlhWZkFBcHhHZ29Ud2hUUDZrLUJPSHg5a0RJZzQwMG15WjFKbGhVUFJ6dVdJd3h1QVdoUTJpUjRuckcwaWZRVzltX25PaXk1TG9QbWNXZFk3NkVpLU5TUUZhMkZtV1BIWmNrOUlPUnhUOVowSHRTbndQbjdzeUZTWFlrSGh6?oc=5",
+      "excerpt": "",
+      "publisher": "Android Authority"
+    }
+  ],
+  "topic": "You now need to pay for the Rabbit R1’s free AI features",
+  "viral_score": 75.8,
+  "hn_id": "rss-93061a7c7953",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-29T03:03:44.043871+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "you-now-need-to-pay-for-the-rabbit-r1-s-free-ai-features-rss-93061a7c7953"
+}
