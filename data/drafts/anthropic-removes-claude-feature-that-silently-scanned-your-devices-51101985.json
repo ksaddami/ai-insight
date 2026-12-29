@@ -1,0 +1,54 @@
+{
+  "title": "Anthropic Removes Undisclosed Claude Desktop Module After Backlash",
+  "summary": "Anthropic has removed a module from its Claude Desktop app that silently gathered information about some users' devices, following criticism that labeled the feature \"spyware\" [1].",
+  "paragraphs": [
+    "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, according to The Verge [1]. The removal followed backlash that described the inspection feature as \"spyware\" [1].",
+    "The undisclosed module, named \"Umber Finch,\" was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries, The Verge reported [1]. The excerpt available does not specify what information those queries collected, how long the module had been present, or which versions of the app were affected [1].",
+    "Coverage of the removal appeared across multiple outlets. CyberScoop's headline describes the feature as an encrypted \"fingerprinting\" mechanism for user devices [3], while MacRumors characterized it as \"spyware\" that scanned user devices [4]. Only The Verge excerpt contains substantive detail; the CyberScoop and MacRumors items are available as headlines only, so their specific claims cannot be independently detailed here [3][4].",
+    "Anthropic has not issued a statement in the available material, and no timeline for the removal or any user notification has been confirmed [1]."
+  ],
+  "original_analysis": "The episode highlights a recurring tension in AI desktop software: features that collect device data for security, licensing, or anti-abuse purposes can read as surveillance when they are undisclosed. For enterprise and regulated buyers in the US, UK, Canada, and the EU, silent telemetry in a productivity tool is a procurement and compliance concern, not just a privacy talking point. The fact that an outside developer surfaced the module also raises questions about how thoroughly vendors document client-side behavior. Whether Anthropic's removal is accompanied by transparency changes is not established by the available evidence.",
+  "verification_questions": [
+    "What exactly did the 153 native system queries collect, and was any of that data transmitted off-device?",
+    "Did Anthropic disclose the Umber Finch module in its privacy policy or release notes before removal?",
+    "Which Claude Desktop versions and platforms included the module, and were users notified of its removal?",
+    "Can the original Verge, CyberScoop, and MacRumors articles be retrieved in full to verify the headline-only claims?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queri",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5",
+      "excerpt": "",
+      "publisher": "The Verge"
+    },
+    {
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXdPTUxFdG5sRHNnX0czNm9xRjBXendYWlJrc0YySjJNNkstMnRoWWRCZ0ZnUkdMWFZiWTJ3eDYxOS1jWUVQWW43YzJRaVNuODBfM3R6MWp1NktzVkVQVW1NS0g4bE80MDFKODc4bHM3V0tscVk5ZXAtS1NobnMtdDJEVlR1MkVOWkFrV05ob2ZPRWc?oc=5",
+      "excerpt": "",
+      "publisher": "CyberScoop"
+    },
+    {
+      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wd1hySVFkNTN3dGRHX0NFOG5uX1RCSWlsWEJjU0dtRDV6M1BPNnh2LWt0RWJzdEZCRVprRVBxVlZHNXh5aDlnd1BJLThQV0tLODdHMHI3WVp4cjBKSnRheXRVU2NURHVZNDdtNi1wZ1A1TnNWc0dGYWt3?oc=5",
+      "excerpt": "",
+      "publisher": "MacRumors"
+    }
+  ],
+  "topic": "Anthropic removes Claude feature that silently scanned your devices",
+  "viral_score": 92.1,
+  "hn_id": 51101985,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-29T22:16:51.114510+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "anthropic-removes-claude-feature-that-silently-scanned-your-devices-51101985"
+}

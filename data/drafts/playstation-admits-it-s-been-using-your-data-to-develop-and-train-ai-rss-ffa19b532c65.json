@@ -1,0 +1,47 @@
+{
+  "title": "PlayStation Privacy Policy Update Adds AI Training Language, Reports Say",
+  "summary": "Sony has updated its PlayStation privacy policy to allow personal data to be used for AI development, according to reports. Users were notified only recently, though the practice may have been underway for months.",
+  "paragraphs": [
+    "PlayStation users have been receiving emails over the past week notifying them of updates to the company's Privacy Policy, according to MobileSyrup [1]. The report states that part of what has been added is a \"better\" explanation of how data is used, and that PlayStation has been using users' personal data to develop and train its AI technology for months without prior notice [1].",
+    "The Verge reports that Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite informing users of the change only last week [2]. According to a notification sent to PlayStation owners as of December 26th, Sony's updated privacy policy allows the company to use that data for AI training [2]. The Verge cites a notification received by its editor Tom Warren [2].",
+    "MobileSyrup attributes the initial report to Notebook Check [1]. A third outlet, Polygon, is listed among the sources with a headline describing the change as a quiet privacy policy update, but no excerpt text was available for that item, so its specific claims could not be assessed."
+  ],
+  "original_analysis": "The central issue here is timing rather than the policy change itself: if data was used for AI training before users were notified, the question becomes whether existing consent covered that use. The reports rest on user emails and a single notification date, so the scope of data involved and any opt-out mechanism remain unclear. Readers in the US, Canada, UK and Europe should note that privacy rules differ by jurisdiction, and none of the supplied material addresses regional compliance.",
+  "verification_questions": [
+    "Did Sony confirm the practice began before the December 26th notification, and if so, on what date did it start?",
+    "What categories of personal data are covered by the updated policy language?",
+    "Is there an opt-out mechanism, and was it described in the notification email?",
+    "Can the original Notebook Check report and Sony's own privacy policy text be checked directly to verify these claims?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "PlayStation admits it’s been using your data to develop and train AI",
+      "url": "https://mobilesyrup.com/2026/12/29/playstation-user-data-ai-training/",
+      "excerpt": "PlayStation has been using users’ personal data to develop and train its AI technology for months without prior notice. As first reported by Notebook Check, PlayStation users have been receiving emails over the past week notifying them of updates to its Privacy Policy. Part of what’s been added, the email notes, is a “better” explanation […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0RDNG0xSF83NnBFci1ZZ3pOTjhhWG96SGZ2WE1seEJaTFdpazVzS0NhaDZNVlNXcEJnOE1OVldQb2pTUnh3Ymp0UzI1ZVd1NWJON25YR1Z2ajE1aEpZMUs2eXhhaXhWZVJ0dURFYlY2dnh3bTJBRFMwc0dTTHU2ZQ?oc=5",
+      "excerpt": "",
+      "publisher": "Polygon.com"
+    }
+  ],
+  "topic": "PlayStation admits it’s been using your data to develop and train AI",
+  "viral_score": 76.2,
+  "hn_id": "rss-ffa19b532c65",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-29T22:17:17.459024+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "playstation-admits-it-s-been-using-your-data-to-develop-and-train-ai-rss-ffa19b532c65"
+}
