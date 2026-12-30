@@ -1,0 +1,52 @@
+{
+  "title": "SpaceX Allegedly Used Anthropic AI to Train Grok, Prompting Access Cutoff",
+  "summary": "Multiple outlets report that SpaceX engineers secretly used Anthropic's Claude models to train xAI's Grok, leading Anthropic to cut off access for SpaceX and temporarily for Tesla.",
+  "paragraphs": [
+    "A New York Times report outlines what it describes as a nearly year-long \"cat-and-mouse game\" between Elon Musk's companies and Anthropic, according to coverage by Engadget, MobileSyrup, and Electrek [1][2][3]. SpaceX engineers allegedly used Anthropic's AI models, including Claude, to improve xAI's Grok chatbot [2][3]. Anthropic has not publicly commented on the allegations [2].",
+    "The fallout extended beyond SpaceX. Electrek reports that Tesla engineers lost access to Claude for several days last month as a result of SpaceX's actions, though the report does not accuse Tesla's engineers of wrongdoing [4]. MobileSyrup states that Anthropic ultimately disabled access for both SpaceX and Tesla entirely [3]. The New York Times piece serves as the primary source for these claims across the secondary reports [1][3][4]."
+  ],
+  "original_analysis": "If substantiated, this episode highlights the competitive tensions in the AI sector where foundation model providers police usage terms against rivals. The collateral impact on Tesla illustrates how intertwined Musk's corporate ecosystem has become, creating systemic risk when one entity violates a vendor's terms. The \"cat-and-mouse\" framing suggests deliberate circumvention of technical controls, which could expose SpaceX and xAI to legal liability for breach of contract or terms of service. Anthropic's silence may indicate ongoing legal assessment or settlement talks.",
+  "verification_questions": [
+    "Verify the New York Times original report details and publication date.",
+    "Confirm Anthropic's specific terms of service regarding model distillation and competitive use.",
+    "Determine whether xAI or SpaceX have issued any formal response.",
+    "Check if Tesla's access has been fully restored and under what conditions."
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "excerpt": "Anthropic has yet to publicly comment on the allegations.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "Elon Musk’s SpaceX reportedly caught using Anthropic AI to train Grok",
+      "url": "https://mobilesyrup.com/2026/12/30/elon-musk-spacex-caught-training-grok-anthropic-ai/",
+      "excerpt": "Elon Musk’s companies reportedly used Anthropic’s Claude and other AI tools to improve their own AI offerings, ultimately leading Anthropic to cut the companies off entirely. A New York Times report outlined the nearly year-long saga — described as a “long-running, cat-and-mouse game” — which culminated in Anthropic disabling access for SpaceX and ",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
+      "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+      "excerpt": "    Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. \n\n\n\n The report doesn’t accuse Tesla’s engineers of doing anything wrong. They lost a tool they rely on because of what ",
+      "publisher": "electrek.co"
+    }
+  ],
+  "topic": "SpaceX used Anthropic AI to train Grok",
+  "viral_score": 96.2,
+  "hn_id": 51121955,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-30T22:13:13.549417+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "spacex-used-anthropic-ai-to-train-grok-51121955"
+}

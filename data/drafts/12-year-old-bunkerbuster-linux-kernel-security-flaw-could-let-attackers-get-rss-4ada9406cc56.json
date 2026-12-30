@@ -1,0 +1,52 @@
+{
+  "title": "12-Year-Old 'BunkerBuster' Linux Kernel Flaw Allows Firewall Bypass",
+  "summary": "A long-standing Linux kernel vulnerability tracked as BunkerBuster enables remote attackers to circumvent host-based IPv6 firewall rules and access restricted services such as SSH, according to reports from TechRadar and BleepingComputer.",
+  "paragraphs": [
+    "Security researchers have disclosed a 12-year-old Linux kernel vulnerability dubbed \"BunkerBuster\" that allows remote attackers to bypass host-based IPv6 firewall rules [1][2]. The flaw enables threat actors to reach internal or restricted network services — such as SSH — even when firewall configurations explicitly block external access [2].",
+    "TechRadar reports that the vulnerability permits attackers to \"get past firewalls\" and access otherwise restricted services [1]. BleepingComputer adds that the flaw has persisted in the kernel for over a decade and that five separate kernel fixes have been issued to address it [2]. Neither excerpt specifies the CVE identifier, affected kernel versions, or whether active exploitation has been observed in the wild."
+  ],
+  "original_analysis": "If confirmed, a 12-year-old kernel flaw affecting IPv6 firewall enforcement represents a significant systemic risk for Linux servers and embedded devices exposed to IPv6 networks. The existence of five distinct fixes suggests the root cause may be complex or that prior patches were incomplete. Organizations running Linux hosts with IPv6 enabled should prioritize verifying patch status and auditing firewall rule effectiveness, particularly for management services like SSH.",
+  "verification_questions": [
+    "What is the CVE identifier assigned to BunkerBuster?",
+    "Which specific Linux kernel versions are affected and which releases contain the five fixes?",
+    "Has any active exploitation or proof-of-concept code been published?",
+    "Can the original security advisory or researcher disclosure be located to verify technical details?"
+  ],
+  "category": "Gaming",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "12-year-old 'BunkerBuster' Linux kernel security flaw could let attackers get past firewalls",
+      "url": "https://www.techradar.com/pro/security/12-year-old-bunkerbuster-linux-kernel-security-flaw-could-let-attackers-get-past-firewalls",
+      "excerpt": "BunkerBuster allows remote attackers to bypass host-based IPv6 firewall rules and access otherwise restricted services, such as SSH.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "publisher": "bleepingcomputer.com"
+    },
+    {
+      "title": "12-year-old 'BunkerBuster' Linux kernel security flaw could let attackers get past firewalls",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdXkxRkZwVVduZXZJSGVRb1JBX1pqQTEyeG1pUkh1WmF2M3R4bmlROGhjb3BNWHM4bVZMQnJYdTRHOU1wMmJ3YXJwZlctRTZ1LVdTSGozdUpjeVRMUWpZS0xXSU1HREsxVFVEcnd5UHFtZ2wyQ0ViMUZfUE5ETXh4WXNHc0hmWnFCelRGd1QwZGZoVDl6bFJRa3U5UHdKaFJ4Nk9lS3ZDUm16Wm90R0JKb0haeXZnVDNYdXN6NjJSbnM1WnUyQzRxTA?oc=5",
+      "excerpt": "",
+      "publisher": "TechRadar"
+    },
+    {
+      "title": "BunkerBuster Linux Flaw: 12 Years Old, 5 Kernel Fixes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmkwX3JldmNJdFd2YnZrd2N6Q21mZ1hmZUFQblR0aExiZ29zYmEybjBkYWJOaS04Y3ZLM3MzMUdETTJ2WGR6andhWDYxTG0tQk5QV2lHUXJBTVJScUxoU256dFBxekNtN2ptWXZwcjN4bEpoOUFJaWd1dGV1amFxTUFvWXRJd3NkVHp0NThaUC0wWm93endUZVRSd0Z1MHlPdElXSTM1Rno2SVU?oc=5",
+      "excerpt": "",
+      "publisher": "shattered.io"
+    }
+  ],
+  "topic": "12-year-old 'BunkerBuster' Linux kernel security flaw could let attackers get past firewalls",
+  "viral_score": 74.8,
+  "hn_id": "rss-4ada9406cc56",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-30T22:13:17.068551+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "12-year-old-bunkerbuster-linux-kernel-security-flaw-could-let-attackers-get-rss-4ada9406cc56"
+}
