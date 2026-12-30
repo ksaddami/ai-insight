@@ -1,0 +1,53 @@
+{
+  "title": "Fake Google Maps reviews reportedly lured tourists to a Manchester puddle",
+  "summary": "UK outlets report that pranksters used Google Maps listings and reviews to draw visitors to a supposed waterfall in Manchester that turned out to be a puddle. Only headlines and one short excerpt were available for this draft.",
+  "paragraphs": [
+    "Pranksters reportedly used Google Maps to send tourists to a Manchester location billed as a waterfall, only for visitors to find a puddle, according to headlines from The Guardian and TechRadar [1][2]. The Guardian's headline describes the episode as a trick played on tourists in Manchester [1], while TechRadar frames it as fake five-star Google Maps reviews steering UK tourists toward the spot [2].",
+    "TechRadar's excerpt states that visitors to a waterfall in the northwest of the UK were disappointed by the reality of the \"attraction\" [2]. A separate headline from The Independent describes the same apparent episode as a Manchester \"swamp\" [4]. The available material does not specify the exact location, the number of people affected, when the reviews were posted, or whether Google took any action.",
+    "The reports point to a familiar weakness in crowd-sourced mapping: listings and ratings can be shaped by users, and a convincing set of reviews may be enough to influence travel decisions. The sources available here are headlines and a single excerpt, so the underlying details of the prank remain unverified."
+  ],
+  "original_analysis": "If the reports hold up, the episode is a small but telling example of how much trust consumers place in platform ratings, and how cheaply that trust can be exploited. It also raises questions about how quickly review platforms detect coordinated or joke listings. This analysis is based only on the supplied headlines and excerpt, not on the full articles.",
+  "verification_questions": [
+    "Can the original Guardian, TechRadar and Independent articles be checked to confirm the location, timing and number of visitors affected?",
+    "Did Google or the listing platform comment on the incident or remove the reviews?",
+    "Were the reviews removed, and if so, when and by whom?",
+    "Is there any evidence beyond media reports, such as screenshots or platform statements, that the prank occurred as described?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google pranksters trick tourists into visiting 'puddle' in Manchester",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Fake Google Maps reviews trick UK tourists into visiting a 'puddle'",
+      "url": "https://www.techradar.com/computing/websites-apps/my-jaw-physically-dropped-fake-5-star-google-maps-reviews-have-been-tricking-uk-tourists-into-visiting-a-manchester-puddle",
+      "excerpt": "Visitors to a waterfall in the northwest of the UK have been disappointed by the reality of the 'attraction'.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdm90SkxTUlJZQ0dRY2lhV1Vzck1zUDJRb0dDcHVQOXZiRlFNU3BGbm5zTjFNTzBYb2VYMzM3cG96SzluMDNqWW9uTUwzdmNvOHhYbC1YbXdwcXJ0MWlpd2lSbmlRYVhHYXA4VXpad0JKQ0U5SlhCdzlXZWdrTHZUdXhfM1R0amRRZWJFazZlYlVsWHJPUmZXb2VVUk1leDEwTkM2TU9EVlJUdF95eWF2ZkVrSTQ1dU83aEFmNQ?oc=5",
+      "excerpt": "",
+      "publisher": "The Guardian"
+    },
+    {
+      "title": "Google pranksters trick tourists into visiting Manchester ‘swamp’",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3g3RnVzbm5Da1cwSlljUzluREx5V0RNUkpSTmdzZUk1dTlYTUNRM2ZlVGFxcW5YR255NUxiVVJfbEFZWjRnUkUyZU8tQWI2dHktakNFNkFkTWZRZmJOUmdyREN6eGF1V1otLUtpQUw0WEdnQTQ5Q3hSWktvb3JtaS1LanhxMTcyREtsVzNLWkNsdXo2SnRvZTJhSWRkM3lMejFaeTVMZ1Y?oc=5",
+      "excerpt": "",
+      "publisher": "The Independent"
+    }
+  ],
+  "topic": "Google pranksters trick tourists into visiting 'puddle' in Manchester",
+  "viral_score": 78.3,
+  "hn_id": 51107022,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-30T17:13:55.546910+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-pranksters-trick-tourists-into-visiting-puddle-in-manchester-51107022"
+}

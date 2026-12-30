@@ -1,0 +1,54 @@
+{
+  "title": "Google Confirms Gemini AI Model Code Stolen in Cloud Breach; FBI Reportedly Investigating",
+  "summary": "Google has disclosed that a threat actor stole code from two Gemini AI models after breaching a standalone cloud testing environment, and the FBI is reportedly investigating the incident.",
+  "paragraphs": [
+    "Google has confirmed a cybersecurity incident in which a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models [2]. According to a company blog post cited in coverage, the breach occurred on Dec. 24 and 25 and involved \"a standalone cloud testing environment hosting Gemini models,\" with the attacker exploiting a vulnerability in an employee [3]. The company has described the affected environment as standalone, though the extent of what was taken from the models has not been fully detailed in the available excerpts [1].",
+    "The FBI is reportedly investigating the cyberattack, according to the Financial Times, which cited \"a person familiar with the matter\" [1]. That reporting says Google is working with the agency to resolve the incident [1]. The Verge's headline and excerpt frame the matter as an FBI investigation into the breach [1].",
+    "Coverage varies in how it characterizes the stolen material: one outlet describes code from \"two recently released Gemini AI models\" [1], while another refers to code related to Google's Gemini AI assistant [3]. The available excerpts do not specify the models by name beyond references to Gemini, nor do they quantify the scope of the theft [1][2][3]."
+  ],
+  "original_analysis": "The disclosure puts a spotlight on the security of cloud testing environments used to develop frontier AI systems, where model code can be among a company's most sensitive assets. The reported involvement of the FBI, if confirmed, would signal that US authorities are treating the incident as significant rather than routine. For enterprise customers and regulators in the US, Canada, UK and Europe, the key question is whether the breach touched production systems or customer data; the excerpts describe only a standalone testing environment, which would limit but not eliminate concern. The gap between \"recently released\" models and \"Gemini AI assistant\" code in different reports also suggests the public picture is still forming.",
+  "verification_questions": [
+    "Does Google's original blog post name the two affected Gemini models and state whether any customer data or production systems were involved?",
+    "Can the Financial Times reporting on the FBI investigation be verified independently of the Verge summary?",
+    "What vulnerability in the employee access path was exploited, and has it been remediated?",
+    "Has the FBI publicly confirmed its investigation?",
+    "Are the conflicting descriptions of the stolen code (\"recently released models\" vs. \"Gemini AI assistant\") reconciled in the primary sources?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "excerpt": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "publisher": "bleepingcomputer.com"
+    },
+    {
+      "title": "Google says hacker stole Gemini code in data breach",
+      "url": "https://mobilesyrup.com/2026/12/29/google-hacker-stole-gemini-code-data-breach/",
+      "excerpt": "Google has revealed that hackers have stolen code related to its Gemini AI assistant. In a blog post, the company confirmed that the breach took place on Dec. 24 and 25 and involved “a standalone cloud testing environment hosting Gemini models.” Per the company, the attacker was able to exploit a vulnerability in an employee […]",
+      "publisher": "mobilesyrup.com"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
+      "excerpt": "",
+      "publisher": "The Verge"
+    }
+  ],
+  "topic": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "viral_score": 77.8,
+  "hn_id": "rss-8fc32d896660",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-30T17:14:17.206577+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi-rss-8fc32d896660"
+}
