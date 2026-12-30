@@ -1,0 +1,51 @@
+{
+  "title": "AirPods Pro 3 Firmware Bug Reportedly Consuming iPhone Storage via Repeated Downloads",
+  "summary": "Multiple outlets report a firmware bug in AirPods Pro 3 causing repeated, un-installable update downloads that fill iPhone storage, with no official fix currently available.",
+  "paragraphs": [
+    "A firmware bug affecting some AirPods Pro 3 units appears to be repeatedly downloading the same update to paired iPhones without installing it, gradually consuming device storage [1][2]. According to 9to5Mac, the update \"can't be installed,\" leading to accumulated data that users may not immediately notice [1]. TechRadar confirms the earbuds \"repeatedly download the same firmware\" and notes there is \"currently no fix for it\" [2]. AppleInsider is also cited as covering the issue, though specific details from that report were not provided in the available excerpts [3]. The bug does not appear to affect all users, with reports describing it impacting \"a few users online\" and \"some AirPods Pro 3\" units [1][2]."
+  ],
+  "original_analysis": "If widespread, this issue could undermine confidence in Apple's seamless ecosystem integration, particularly for users with lower-capacity iPhones where storage pressure is acute. The inability to manually halt or clear these failed downloads suggests a gap in user control over background firmware processes. However, the current evidence base is limited to early reports from tech outlets citing user forums; the true prevalence, root cause, and whether a server-side mitigation is possible remain unverified.",
+  "verification_questions": [
+    "Has Apple acknowledged the issue or released a support document addressing the repeated firmware downloads?",
+    "What specific firmware version is triggering the loop, and can users manually delete the cached update files?",
+    "Are there reliable steps to reproduce the bug, or is it dependent on specific iOS/iPadOS versions?",
+    "Can the original 9to5Mac, TechRadar, and AppleInsider articles be accessed to verify the technical details and user reports cited?"
+  ],
+  "category": "Gadgets",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+      "excerpt": "    A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. \n\n\n\n  more… ",
+      "publisher": "9to5mac.com"
+    },
+    {
+      "title": "An AirPods Pro 3 bug is gobbling up iPhone storage for a few users online",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug",
+      "excerpt": "An AirPods Pro 3 bug causes the earbuds to repeatedly download the same firmware, and there's currently no fix for it.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xYnd2bnNyRlY3enplUDlMd1BhSTZjRnNVWUJqS3I5Z042amFIc2VEZDFXRnhEQWNVMFVlbTVEdWZ0R2VQckdJeThGUjltVWlPby0yRXlwT1hCdTd3Z0NDU1VTVkdEektKSUp4RGpOblY0Zw?oc=5",
+      "excerpt": "",
+      "publisher": "9to5Mac"
+    },
+    {
+      "title": "AirPods Pro 3 firmware issue could be filling up your iPhone's storage",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXNmQWZZZWZrb0dKbmdYVm1fbmlyZm1CVTh2NTEwNTBqNmphT2Y0OEEwQ0FRSGt2c2lMakVxbDZvRmpaY2ZLcWxuWFd6YVpaQmE4NW5wa2pRcTJQVGt6NXBYd1hnYUIxZ1pMcUd3RWo0aVdrRkhMQXdwY0xPa0JhMFJLVlVOMXIzYWo2enU1Zkd0bjdMb2xaZWF5YkExQjBvamtwd2pNclZsUQ?oc=5",
+      "excerpt": "",
+      "publisher": "AppleInsider"
+    }
+  ],
+  "topic": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+  "viral_score": 74.3,
+  "hn_id": "rss-e059383364c3",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-30T06:49:14.483701+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "bizarre-airpods-pro-3-bug-may-be-stealing-your-iphone-storage-rss-e059383364c3"
+}
