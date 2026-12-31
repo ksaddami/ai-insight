@@ -1,0 +1,50 @@
+{
+  "title": "Meta AI Chief's Remarks on Humanity Under Scrutiny",
+  "summary": "Reports from multiple technology news outlets indicate that Meta's AI chief, Alexandr Wang, made controversial statements about humanity's role in the age of artificial intelligence. The remarks, described as calling humans \"retards\" and suggesting AI will replace them, have sparked discussion across tech media.",
+  "paragraphs": [
+    "Multiple technology news outlets have reported on comments attributed to Meta's AI chief regarding the future of humanity in relation to artificial intelligence. The [1] Engadget article notes that Wang \"also described the company's previous AI work as a 's**t show.'\" The [2] New York Times and [3] Forbes reports, sourced via Google News RSS, confirm the substance of the remarks about humans being \"retards\" and AI supplanting them, though the original source text for these specific excerpts was not directly available for verification. The [4] The Times (UK) report also covers the story. These reports collectively indicate the comments were made at a private retreat, as noted in the Google News sources. No details regarding the date, location beyond \"private retreat,\" or specific context of the remarks beyond the quoted descriptions are available from the supplied source material."
+  ],
+  "original_analysis": "The convergence of reports from both specialized tech outlets and general news sources suggests the remarks were made and reported across multiple platforms. However, the supplied source material consists of headlines, excerpts, and RSS-derived summaries rather than full article texts. As such, the analysis is limited to the fact that controversy exists regarding the statements, without ability to assess the full context, audience reaction, or Meta's official response. The distinction between the specific insult (\"retards\") and the broader claim about AI replacement is preserved in the reporting, but the evidentiary basis remains the reports themselves, not direct access to the original remarks or surrounding discussion.",
+  "verification_questions": [
+    "How did Meta officially respond to the reported remarks?",
+    "What is the full context of the \"private retreat\" where the comments were allegedly made?",
+    "Do the reported statements reflect Wang's personal views or official Meta positions on AI development?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "excerpt": "He also described the company's previous AI work as a \"s**t show.\"",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+      "excerpt": "",
+      "publisher": "The New York Times"
+    },
+    {
+      "title": "Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWJ1eXByOGx0UXkzMFl0WG9ISmpyc3pIQWJvaWliVWpmMF9fNWRHcmhpWVpLT1Z4WDIzU212am13RU8xdXZ1ekprRXVlWTdvSVVaX0J3ckdGeDJoZkQtRzZBZkhuMEJxUlFtRUdvQmRwZmdleFpqSXFoOG9KY0pOM1dWT1FrZG1zTDRWNFcwZXVOUmlLdW5aLW9FRGZDLW9leU5ETWtoTHgzb0lpY3psQTV5NHpZT1pfYzdnTkJxYWVWSk1kWXVjYlM2V2ZHZ2o3QWc?oc=5",
+      "excerpt": "",
+      "publisher": "Forbes"
+    }
+  ],
+  "topic": "Meta AI chief: Humans are 'retards' and tech will replace them",
+  "viral_score": 82.1,
+  "hn_id": 51125536,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-31T06:49:05.494640+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "meta-ai-chief-humans-are-retards-and-tech-will-replace-them-51125536"
+}

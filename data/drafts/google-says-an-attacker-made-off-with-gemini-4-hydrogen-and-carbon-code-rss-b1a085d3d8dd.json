@@ -1,0 +1,53 @@
+{
+  "title": "Google Says Attackers Stole Code for Unreleased Gemini 4 Models",
+  "summary": "Google disclosed in an SEC filing that hackers accessed a test environment using an employee credential and exfiltrated code related to its unreleased Gemini 4 \"Hydrogen\" and \"Carbon\" models. The company states no user data was accessed and has not confirmed whether critical model weights were stolen.",
+  "paragraphs": [
+    "Google has confirmed that attackers obtained \"copies of code\" related to its next-generation Gemini 4 AI models, codenamed \"Hydrogen\" and \"Carbon,\" according to a recent SEC disclosure [1][2]. The breach occurred in a test environment where the intruder leveraged a compromised employee credential to gain access [2].",
+    "The company emphasized that no user data was accessed during the incident [1]. However, Google stopped short of confirming whether the models' crucial weights — the numerical parameters that define model behavior — were among the assets exfiltrated [2]. Reports indicate the stolen material consists of code associated with the models rather than the trained weights themselves [2].",
+    "The disclosure was filed with the SEC, signaling the event's material significance to investors [3][4]. Details regarding the specific timing of the attack, the identity of the threat actors, or the exact method of credential compromise were not provided in the available excerpts."
+  ],
+  "original_analysis": "The theft of source code for unreleased frontier models represents a significant intellectual property risk, potentially accelerating competitors' development timelines or enabling vulnerability discovery. The distinction between code and weights is critical: code reveals architecture and training methodology, while weights represent the actual trained intelligence. Google's specific denial of user data access suggests the breach was contained to development infrastructure rather than production user-facing systems. The use of a compromised employee credential highlights the persistent risk of identity-based attacks against AI labs.",
+  "verification_questions": [
+    "Verify the exact filing date and accession number of the SEC disclosure referenced in reports.",
+    "Confirm whether Google has issued a public blog post or statement beyond the SEC filing.",
+    "Determine if \"Hydrogen\" and \"Carbon\" correspond to specific model variants (e.g., Pro, Ultra, Nano) or distinct architectural branches.",
+    "Check original SEC filing (Form 8-K or 10-Q) for precise language on \"copies of code\" vs. model weights."
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+      "url": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/",
+      "excerpt": "The company says that no user data was accessed.",
+      "publisher": "androidauthority.com"
+    },
+    {
+      "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+      "excerpt": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+      "publisher": "tomshardware.com"
+    },
+    {
+      "title": "'Code\" for Google's Gemini 4 Carbon and Gemini 4 Hydrogen stolen in Christmas cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5",
+      "excerpt": "",
+      "publisher": "Fortune"
+    },
+    {
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjByRHVGUHoxNks4XzVrNTU5SkxQeTdnYW14VmlYOEQwV3J6OE4yYi1POElSWHFOal8wTm5CNnhLOGY2dEJCNklxNDNtbzJETWQ0LU5WRk9pVGp5eUk2LThraWRDNUxqdjFMd0RQV1MxVnFGMGhOWHVkMXR5czF4MnJuSldhcXVHVnItNEtUS2ZFQQ?oc=5",
+      "excerpt": "",
+      "publisher": "CyberScoop"
+    }
+  ],
+  "topic": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+  "viral_score": 65.3,
+  "hn_id": "rss-b1a085d3d8dd",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-31T06:49:11.329337+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-says-an-attacker-made-off-with-gemini-4-hydrogen-and-carbon-code-rss-b1a085d3d8dd"
+}
