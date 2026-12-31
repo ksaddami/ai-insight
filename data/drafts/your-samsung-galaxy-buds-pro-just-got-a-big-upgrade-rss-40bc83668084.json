@@ -1,0 +1,37 @@
+{
+  "title": "Samsung Galaxy Buds Pro models gain FDA-cleared hearing aid functionality",
+  "summary": "Samsung’s Galaxy Buds 4 Pro and Galaxy Buds 3 Pro can now function as FDA-cleared hearing aids through the new Hearing Care app, offering hearing tests and amplification features for users in the US, Canada, UK, and Europe.",
+  "paragraphs": [
+    "Samsung Galaxy Buds Pro models have received a significant software update enabling them to function as hearing assistance devices. According to reporting from TechRadar and Android Authority, the Hearing Care app, now available for compatible Buds Pro models, allows users to perform hearing tests and adjust amplification settings. The feature has been cleared by the FDA in the United States, positioning the earbuds as over-the-counter hearing aids. In Canada, the UK, and Europe, the functionality is being rolled out under local regulatory frameworks, though specific clearance status varies by region. The app utilizes the earbuds’ microphones to capture ambient sound, process it, and deliver amplified audio to the user. This development marks a notable expansion of consumer audio devices into the medical assistance space, potentially offering a more accessible entry point for individuals experiencing mild to moderate hearing loss."
+  ],
+  "original_analysis": "The integration of hearing aid functionality into mass-market earbuds represents a convergence of consumer technology and healthcare. By leveraging existing hardware and delivering software via app stores, Samsung lowers the barrier to entry for hearing assistance compared to traditional prescription devices. However, the distinction between over-the-counter amplification and medical-grade treatment remains important for users with significant hearing impairment. The success of this feature will depend on user adoption, app usability, and long-term reliability of the amplification algorithms. It also raises questions about data privacy regarding audiometric information collected through the app.",
+  "verification_questions": [
+    "How does the FDA clearance for the Hearing Care app compare to over-the-counter hearing aid regulations in Canada and the UK?",
+    "What are the specific hardware limitations of the Galaxy Buds Pro microphones that may affect audio quality in amplification modes?"
+  ],
+  "category": "Gadgets",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Your Samsung Galaxy Buds Pro just got a big upgrade",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/a-long-awaited-new-feature-has-come-to-certain-samsung-galaxy-buds-and-it-may-pay-off-massively-if-you-use-your-earbuds-frequently",
+      "excerpt": "If you live in the US, your Galaxy Buds 4 Pro or Galaxy Buds 3 Pro can now act as a hearing aid, and offer a hearing test too.",
+      "publisher": "techradar.com"
+    },
+    {
+      "title": "Your Samsung Galaxy Buds 3 Pro and 4 Pro can now double as FDA-cleared hearing aids",
+      "url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/",
+      "excerpt": "Samsung’s new Hearing Care app brings hearing aid support to Galaxy Buds Pro models.",
+      "publisher": "androidauthority.com"
+    }
+  ],
+  "topic": "Your Samsung Galaxy Buds Pro just got a big upgrade",
+  "viral_score": 51.0,
+  "hn_id": "rss-40bc83668084",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2026-12-31T16:31:40.985704+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "your-samsung-galaxy-buds-pro-just-got-a-big-upgrade-rss-40bc83668084"
+}
