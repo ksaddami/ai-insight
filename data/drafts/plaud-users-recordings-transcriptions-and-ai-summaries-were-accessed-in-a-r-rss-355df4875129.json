@@ -1,0 +1,42 @@
+{
+  "title": "Plaud Discloses Breach Affecting Users' Recordings, Transcriptions and AI Summaries",
+  "summary": "AI note-taking company Plaud has alerted users to a cybersecurity incident in which recordings, transcriptions and AI summaries were accessed, according to two technology outlets.",
+  "paragraphs": [
+    "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces, according to 9to5Mac [2]. The outlet reports that recordings, transcriptions and AI summaries were accessed in the incident [2].",
+    "Engadget reports that Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach, and that the breach was discovered on December 15 [1].",
+    "The two accounts agree on the core facts: the affected data categories and the company's disclosure to users. Neither excerpt specifies how many users or workspaces were affected, how the access occurred, or whether the data has been misused. No statement from Plaud itself is included in the available material, and no regulatory filings or notifications to authorities are referenced."
+  ],
+  "original_analysis": "The sensitivity here is inherent to the product category. Note-taking tools of this kind hold meeting audio, verbatim transcripts and machine-generated summaries, which together can capture confidential business discussions and personal information. A breach touching all three categories is therefore more consequential than one limited to account metadata. The disclosure also raises a practical question for affected users about whether recordings they assumed were private should now be treated as exposed. Because the available excerpts are brief, this analysis rests on the reported data categories alone and should not be read as establishing scope or cause.",
+  "verification_questions": [
+    "What is the full text of Plaud's user notification, and does it state the number of affected users or workspaces?",
+    "Has Plaud published a statement or support page confirming the December 15 discovery date?",
+    "Were affected users notified individually, and if so, when?",
+    "Did Plaud report the incident to any data protection authority in the US, Canada, UK or EU?",
+    "Can the original Engadget and 9to5Mac articles be checked directly to confirm the reported details and any updates?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "excerpt": "The breach was discovered on December 15.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+      "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+      "excerpt": "    AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces. Here are the details. \n\n\n\n  more… ",
+      "publisher": "9to5mac.com"
+    }
+  ],
+  "topic": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+  "viral_score": 50.8,
+  "hn_id": "rss-355df4875129",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2027-01-01T22:21:06.353253+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-a-r-rss-355df4875129"
+}
