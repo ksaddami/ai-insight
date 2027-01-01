@@ -1,0 +1,54 @@
+{
+  "title": "Reports Allege ChatGPT Desktop Uploads Local Code With Training and Analytics Off",
+  "summary": "Several outlets report that ChatGPT Desktop may transmit local code, including Git diffs, even when training and analytics settings are disabled. The available material consists only of headlines, so the claims remain unverified.",
+  "paragraphs": [
+    "Several technology outlets are reporting that ChatGPT Desktop may upload local code from a user's machine even when training and analytics settings are turned off. One report states that the desktop application uploads local code with training and analytics disabled [1]. A second outlet says researchers found the app uploads Git diffs under the same conditions [2].",
+    "Coverage of the claim is not uniform. One outlet frames its piece around what has actually been verified regarding local code uploads [3], while another attributes the statement to OpenAI, saying Codex sent local code with analytics off [4]. The discrepancy in attribution — researchers in one account, OpenAI in another — is notable, and the supplied material does not resolve it.",
+    "No excerpts were provided with any of the sources, so this draft relies entirely on headlines. Details such as which app version is affected, what data is transmitted, where it goes, and under what conditions remain unknown from the available material. No dates, prices, quotes, or test results could be confirmed."
+  ],
+  "original_analysis": "If substantiated, the reports would raise questions about whether privacy toggles in desktop AI tools match user expectations, particularly for developers working with proprietary code. The conflicting attributions suggest the underlying claim may be evolving or contested. Readers should treat this as an unverified report until primary documentation or reproducible testing is available.",
+  "verification_questions": [
+    "Can the original source articles be checked directly, given that only headlines were supplied?",
+    "What specific data is alleged to be uploaded, and to which servers?",
+    "Which version of ChatGPT Desktop is affected, and has it been independently reproduced?",
+    "Why do the sources attribute the claim to researchers in some cases and to OpenAI in others?",
+    "Has OpenAI or any publisher issued a response or correction?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Researchers say ChatGPT Desktop uploads Git diffs with training turned off",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmVrc2hJUG5vN2JFUVp2UlRzYXhwdHdldjJibnl6dWpRVmZiYkhXNGdpRTVQZmxuYUwxRkJCNnktS2IxTUZlVGdHQ2Vma0d6bzdONXZoZVpiR0t2Q2hjSG9SMzA3d0VDSkhrZDZ0b1VoSE9FVmFnSFhlRWQ5R21rRl9WTmt3eDk4blpySm9RTmFLOUVKS2dYaWtDRlRDR0QycHozaE81NVB1WDNiemdreV9ERQ?oc=5",
+      "excerpt": "",
+      "publisher": "MLQ.ai"
+    },
+    {
+      "title": "ChatGPT Desktop Uploads Local Code? What Is Verified",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVdFdmZ6N0hjeGxLWnZ2SHRibUZCbWRxUmRWZ1NFbHBTdlZGWGQ2UUVHVS1ZcUpTZkE2ZXREeFdTOVIwZHBSUlZjZGZDUFBqOXVYZ3AzbWdfemxCSjlJSGk3RUZ6N1M1UTBJYUZwRFdMVHJPdEltZXkweVhtVHFlb3hkdm5sT3FOamxaZE9pWTlXRW1SclN2cjJIbHhWamdFNmxVYjV1N0RPQTlDSHNZSk1obDF3ZXBpV01YOXAyeTRhYzlvaEZyb2tWNXo?oc=5",
+      "excerpt": "",
+      "publisher": "explainx.ai"
+    },
+    {
+      "title": "OpenAI Says Codex Sent Local Code With Analytics Off",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzltMzdXd2d2WGhlZmNLcjRfLWJwVXBXTkRrZVVGalZQSnFjOUJQeVBNcFUwMEhTN0hhUEZublJYX1pJcXE1RmlDb0o3MEJQZFg3RkticEVJSUhDTVJ1OXY1TC1UbnN5ZElxWWdrWUgtdEhfRzU3RDNnOW9kRGVJUERVOUJCZ2lLN1E5T0VnQQ?oc=5",
+      "excerpt": "",
+      "publisher": "The Defiant"
+    }
+  ],
+  "topic": "ChatGPT Desktop uploads local code with training and analytics off",
+  "viral_score": 92.5,
+  "hn_id": 51133672,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2027-01-01T01:27:36.378868+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "chatgpt-desktop-uploads-local-code-with-training-and-analytics-off-51133672"
+}
