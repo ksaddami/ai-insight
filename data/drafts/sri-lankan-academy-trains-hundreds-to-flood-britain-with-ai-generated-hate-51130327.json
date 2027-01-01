@@ -1,0 +1,38 @@
+{
+  "title": "Sri Lankan AI Training Academy Allegedly Targets British Audiences",
+  "summary": "Reports indicate a Sri Lankan entity is training individuals to produce AI-generated content aimed at British audiences, raising concerns about cross-border misinformation campaigns.",
+  "paragraphs": [
+    "Multiple sources have highlighted the activities of a Sri Lankan organization offering training in AI content generation. The focus of these efforts appears to be the dissemination of material targeting the United Kingdom. While specific details regarding the volume of content produced remain unclear, the operation is described as training hundreds of individuals. The geographic origin of the training and the intended target audience in Britain are central to the reports. The nature of the generated content is characterized as potentially harmful, with references to racist themes, though the full extent of the material's reach and impact is not specified in the available excerpts. The involvement of AI technology in creating this content is a consistent element across the reports."
+  ],
+  "original_analysis": "The reported activity suggests a potential shift in the geography of AI-facilitated content moderation challenges. If verified, the cross-border nature of the training—originating in Sri Lanka and targeting audiences in the UK—underscores the difficulty in regulating AI-generated content that transcends national boundaries. The reports raise questions about the platforms and methods used to distribute such material. However, the analysis is limited by the lack of detailed information regarding the specific technologies employed, the exact identities of the trainers and trainees, and the measurable impact of the output. The distinction between training activities and the actual deployment of content remains a critical area requiring further verification.",
+  "verification_questions": [
+    "How are the trainees utilizing the AI training to distribute content to British audiences?",
+    "What specific mechanisms are alleged to be used for cross-border content distribution?",
+    "Can the original source material verify the claimed volume of \"hundreds\" of trainees and the nature of the \"racist\" content generated?"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Sri Lankan ‘academy’ trains hundreds to flood Britain with AI hate",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEVGdksyZGNrbVRCbFowRmZCVXVjZkpLMl93NHZPQU4xQU1ldTZQTGsxUExmUU5ReUV2RVljU2R2N1ZERURiRTAxUmFseU5iWTJLUk5nakRTUXVLQTRsbjY2ZXdyOE1GVXcwSHVnRlRkazBIdVVybktSd1dXNHd0TzluQnhSbk00dVZMckVhS29aZUp3bkNyNEFkSC1FOXpwTERQRlJ5dC1zQkI5d1QteWNEV2pvZTFQbmFOYnlVem9RYXc?oc=5",
+      "excerpt": "",
+      "publisher": "Tamil Guardian"
+    }
+  ],
+  "topic": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "viral_score": 58.9,
+  "hn_id": 51130327,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2027-01-01T12:57:08.579697+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "sri-lankan-academy-trains-hundreds-to-flood-britain-with-ai-generated-hate-51130327"
+}

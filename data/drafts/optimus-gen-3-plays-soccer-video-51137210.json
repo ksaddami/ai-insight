@@ -1,0 +1,50 @@
+{
+  "title": "Tesla Unveils Optimus Gen 3 Soccer Capabilities",
+  "summary": "Tesla's Optimus Gen 3 robot demonstrated autonomous soccer-playing abilities in recently shared footage, marking a notable step in humanoid robotics.",
+  "paragraphs": [
+    "Tesla has released video footage showing its Optimus Gen 3 humanoid robot playing soccer without remote control. The robot demonstrated ball control and coordinated movement across the field. Multiple technology news outlets, including Not a Tesla App and Korean publication 매일경제, reported on the demonstration. The footage appears to show the robot navigating the pitch and interacting with a soccer ball using its own locomotion and perception systems. This follows Tesla's broader push into general-purpose robotics, with the company positioning Optimus for future manufacturing and labor applications. The demonstrations suggest progress in the robot's ability to process visual information and execute complex motor tasks independently."
+  ],
+  "original_analysis": "The public availability of autonomous soccer demonstrations for a humanoid platform of this profile represents a significant milestone in robotics perception and control. However, the footage alone does not quantify the robot's overall capabilities, such as speed, endurance, or task versatility beyond the specific soccer scenario. Claims regarding commercial readiness or deployment timelines remain unsupported by the visual material provided. The demonstrations serve as a public showcase of technical progress rather than a comprehensive evaluation of the system's functional range.",
+  "verification_questions": [
+    "How does the robot's autonomous navigation compare to its performance in structured industrial tasks?",
+    "What specific computer vision and motor control systems enabled the soccer demonstration without teleoperation?",
+    "Does the demonstrated ball-handling capability generalize to other object manipulation scenarios?"
+  ],
+  "category": "Future Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Tesla Unveils Optimus Gen 3, a Robot That Plays Soccer Without Teleoperation",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFc0UEJ2STZ0c0RGNHllQklxSDZjZnFscDFHTEVzaUJuS281WFVRQkdLcEJJNjRfQ25HNUpNS2ROYVdhR2sta0E2X25iTGxTLUw2RnotY1FYcjVYMVIwelBIWTlGcXdRVXl2bG5Fb0xRRGs0aU1aNWVWWm9PY29XeFRFUzZtNjU3OWZPZmRkMmo2d091SEs3WDN6Tk9iNlh0T084?oc=5",
+      "excerpt": "",
+      "publisher": "Pasquale Pillitteri"
+    },
+    {
+      "title": "Robot Plays Soccer Without Remote Control; Tesla Unveils Optimus Gen 3",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfVTNzNUVhMG9HZWhiZGl0QkoxTUJzZ2d3NTgxVXVlUGhqcGVDX01YTkw3REZFUnU3eWxFT2pUQ3otOHQ3TGVZSVZXYUFiQzhaaFpn?oc=5",
+      "excerpt": "",
+      "publisher": "매일경제"
+    },
+    {
+      "title": "Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO]",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3ZnN1AxYThxZFpLbkZHSGRVRmVGcDl4bVR3bkZ2NnB2MTJiVVZQbTRRcElCQlI2ZDZibF82WDhHa2VULUt3eUFJVlpWZm8zd01pUUhpZWViUkdNcTU1MjVod2tiZVhROVljT0M5YlN0dGRaQTdNT3BpSlFSalhPMTVQZmYyemE4MUd5b0FNS29BZlZ3MXB0REdn?oc=5",
+      "excerpt": "",
+      "publisher": "Not a Tesla App"
+    }
+  ],
+  "topic": "Optimus Gen 3 plays soccer [video]",
+  "viral_score": 86.3,
+  "hn_id": 51137210,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2027-01-01T12:56:55.798527+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "optimus-gen-3-plays-soccer-video-51137210"
+}
