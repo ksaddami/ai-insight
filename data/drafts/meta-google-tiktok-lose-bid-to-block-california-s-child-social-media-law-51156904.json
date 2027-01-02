@@ -1,0 +1,53 @@
+{
+  "title": "Judge Rejects Meta, Google and TikTok Bid to Block California Child Social-Media Law",
+  "summary": "A US judge has denied a request by Meta, Google and TikTok to block a California law aimed at protecting children from compulsive social-media use, according to headlines from the Wall Street Journal, Engadget and The Guardian [1][2][4].",
+  "paragraphs": [
+    "A judge has denied a bid by Meta, Google and TikTok to block a California law intended to protect children on social media, according to headlines from the Wall Street Journal, Engadget and The Guardian [1][2][4]. Engadget reports that the law prohibits the companies from offering children features that could lead to compulsive use [2].",
+    "The headlines indicate the court declined the companies' request to pause the law, but the available material does not include the judge's reasoning, the specific legal claims raised, or the terms of the ruling [1][2][4]. No details on timing, next steps or whether the companies plan to appeal appear in the supplied excerpts.",
+    "The case is being watched beyond California. The companies involved operate globally, and the outcome could inform how other jurisdictions approach regulation of features designed to hold young users' attention. However, the supplied material contains no information on how regulators in Canada, the UK or Europe are responding to the ruling."
+  ],
+  "original_analysis": "The decision, as described in the headlines, suggests courts may be reluctant to pause child-safety laws while legal challenges proceed, which could raise the bar for platforms seeking injunctions against similar rules elsewhere. Because the excerpts are thin, this is an inference rather than a confirmed trend. The absence of the ruling's text also means the scope of the law's obligations remains unclear from the available evidence.",
+  "verification_questions": [
+    "What was the judge's stated reasoning for denying the request to block the law?",
+    "Which specific provisions of the California law were challenged, and on what legal grounds?",
+    "Have Meta, Google or TikTok indicated whether they will appeal?",
+    "Can the original court filing or ruling be located to verify the headlines' characterization of the decision?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Meta, Google, TikTok Lose Bid to Block California's Child Social-Media Law",
+      "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+      "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+      "excerpt": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
+      "publisher": "engadget.com"
+    },
+    {
+      "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2NkVnFrV0tnSG9jaTYyd04wWlFKWnpab2hacmRjNTlVUnJ0ZXJTOVZXS2N0WEczMUdBd3ItY09mM2xsa0xrSEwyd0RfRHAycHI2cC16YW52aFByWFRJQTFmYTM3VV9zQ1JDNXZBbWZ0aUNqeVhTdWl1ZUVmMG03a3NscGFrUnNpYlQ1dnZGSF9saHJnT3g1dFJKYm1QWE40WmcxNTBFM0M?oc=5",
+      "excerpt": "",
+      "publisher": "WSJ"
+    },
+    {
+      "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1J2bUc5ZTA5QllZd1E3cTdjTk5sYjJiRnFuNVJJRm1rVVRZdzd3aFg1RE9xMFpseVlUWXJBaVdzak9XU2FZNkZJbzFhSWRTOHJEdTA4MXJIcUlxYW40OVRPcWp1TjVzTENKMU91WjhXSmtFQlhidThndjkydDdpZWRzSG5keTFUR1I3QlZ3SDYzNkNmaldZeEllMk4xUQ?oc=5",
+      "excerpt": "",
+      "publisher": "The Guardian"
+    }
+  ],
+  "topic": "Meta, Google, TikTok Lose Bid to Block California's Child Social-Media Law",
+  "viral_score": 82.6,
+  "hn_id": 51156904,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2027-01-02T06:45:55.668901+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "meta-google-tiktok-lose-bid-to-block-california-s-child-social-media-law-51156904"
+}

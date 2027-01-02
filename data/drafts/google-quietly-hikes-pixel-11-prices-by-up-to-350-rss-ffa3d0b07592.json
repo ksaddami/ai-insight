@@ -1,0 +1,52 @@
+{
+  "title": "Google raises Pixel 11 prices by up to $350 in US, sources report",
+  "summary": "Multiple outlets report Google has increased prices across its Pixel 11 smartphone lineup in the United States, with the largest hikes affecting Pro models and higher storage tiers. Only two models reportedly avoided increases.",
+  "paragraphs": [
+    "Google has raised prices for its Pixel 11 series in the United States, according to reports from The Verge and Android Authority citing earlier spotting by Tom's Guide and Droid Life [1][2]. The Verge reports the 512GB model increased from $1,019 to $1,099, while the base Pixel 11 Pro with 256GB storage jumped from $1,099 [1]. Android Authority states only two models in the lineup escaped the increase [2]. Neowin also covered the price adjustments [3]. The reports describe the hike as \"quiet,\" suggesting limited official communication. No pricing changes for Canada, the UK, or European markets were detailed in the available excerpts."
+  ],
+  "original_analysis": "If confirmed, the increases signal a continued upward pricing trajectory for Google's flagship hardware, potentially narrowing the value gap with Apple and Samsung. The focus on Pro models and higher storage tiers may steer buyers toward base configurations or older Pixel generations. The lack of announced reasoning — such as component costs or tariff impacts — leaves the strategic intent unclear. Regional pricing parity remains an open question for international buyers.",
+  "verification_questions": [
+    "Has Google issued an official statement confirming the price changes and explaining the rationale?",
+    "Do the new US prices reflect changes to MSRP, promotional pricing, or carrier-specific deals?",
+    "What are the updated prices for all Pixel 11 SKUs, including the two models reported as unchanged?",
+    "Have equivalent price adjustments been applied in Canada, the UK, and EU markets?",
+    "Can the original Tom's Guide and Droid Life reports be accessed to verify the before-and-after pricing data?"
+  ],
+  "category": "Gadgets",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "Google quietly hikes Pixel 11 prices by up to $350!",
+      "url": "https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/",
+      "excerpt": "Only two models in the lineup have escaped the increase in the US.",
+      "publisher": "androidauthority.com"
+    },
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "publisher": "theverge.com"
+    },
+    {
+      "title": "Google quietly hikes Pixel 11 prices by up to $350!",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmROeGhqUVA5UFZHQjNjaGxKdVc3UTV6SUUtXzhEd1RKTXpYeWZETHBCaXJiZGZ4Q2FnRVFRczVpdlpBdDJfTkhXZmFObEY1NGM3QVYwc2p0c1E4cGxlREMxc2dCbTdnaUVFd29aUkI5S09Ja29vaEE0T0wtdXBmNmlLRnVnXzVq?oc=5",
+      "excerpt": "",
+      "publisher": "Android Authority"
+    },
+    {
+      "title": "Google quietly hikes Pixel 11 series prices by up to $350",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWDY5eFVRWVhoU0JOX0VBemliNkhOa2U5VEZvUWgyQTBxbDE4bkpQZUcyM29GY0tUbGFUYkM1U01QV3NSSklYcEFKclNyZW1BaG5XdnJXUXR5NGNkWHNXalByNkFxS09mVUJxdm1obDk0VFJwcUFmVDZKVVJUSWk4akFTaEdqN2NybGdpX3l3?oc=5",
+      "excerpt": "",
+      "publisher": "Neowin"
+    }
+  ],
+  "topic": "Google quietly hikes Pixel 11 prices by up to $350!",
+  "viral_score": 76.9,
+  "hn_id": "rss-ffa3d0b07592",
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2027-01-02T06:46:02.291756+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "google-quietly-hikes-pixel-11-prices-by-up-to-350-rss-ffa3d0b07592"
+}

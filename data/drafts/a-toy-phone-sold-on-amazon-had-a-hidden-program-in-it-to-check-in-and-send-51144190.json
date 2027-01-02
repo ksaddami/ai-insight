@@ -1,0 +1,45 @@
+{
+  "title": "KOKODI Toy Phone Sold on Amazon Found to Contain Hidden Text-Sending Software",
+  "summary": "A security researcher discovered a concealed program inside a KOKODI children's toy phone sold on Amazon that is capable of checking in with external servers and sending text messages on command.",
+  "paragraphs": [
+    "A blog post by a security researcher operating under the handle \"aaddrick\" details the discovery of a hidden program embedded within a KOKODI Kids' Toy Phone purchased via Amazon [1]. According to the researcher, the device contained software designed to \"check in\" and send texts without the user's knowledge or consent [1]. Coverage by Startup Fortune and Notebookcheck corroborates the finding that the toy phone hid a program built to send texts on command [2][3]. The specific mechanism of the hidden program, the destination of the data, and whether the functionality was intentional or the result of a supply chain compromise have not been detailed in the available excerpts. Amazon and KOKODI have not been cited as responding to the findings in the provided source material."
+  ],
+  "original_analysis": "If verified, this incident represents a significant supply chain and privacy risk, particularly given the target demographic of children. The presence of covert communication capabilities in a toy suggests either malicious intent during manufacturing or a severe lapse in firmware vetting. For regulators in the US, UK, EU, and Canada, this case may prompt scrutiny of connected toy certification standards and marketplace liability for third-party hardware vendors.",
+  "verification_questions": [
+    "Has the researcher published a full technical report or proof-of-concept code for independent verification?",
+    "Have Amazon or KOKODI issued official statements regarding the findings or initiated a recall?",
+    "Which specific network endpoints or phone numbers was the hidden program attempting to contact?",
+    "Were other KOKODI models or devices from the same manufacturer tested for similar functionality?"
+  ],
+  "category": "Big Tech",
+  "status": "draft",
+  "sources": [
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "excerpt": "",
+      "publisher": ""
+    },
+    {
+      "title": "KOKODI Kids' Toy Phone Sold on Amazon Hid a Program Built to Send Texts",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONlYzYzR6UGI2YmZLQUd6S0tIX052eU02a0xaSjc5bGc1dk1SRWZmTlRPZ3hWOUF3NGtUUHc5ZWZGVkhYbU5LTndWX3RyUGtIUVdZYURTeThkTl9VMGVmSjRSdG9PcVZnZTFrNEQ2aHNTQTBaOUhxZkQyNmZ4R1JzZkcyOUlpNmVMYnJXemY1Tnh2cjMycVZCS2pTc0tMcVU?oc=5",
+      "excerpt": "",
+      "publisher": "Startup Fortune"
+    },
+    {
+      "title": "Kids' toy phone sold on Amazon contains hidden program built to send texts on command",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVFDdTItLVRLcnZNU0dnRTdqZEtZZzRUQVRrQW8tNndhMmxjZU9hU1JsTEt5MDJPZF9yb2lnZERtSFJHQVdKN2NjQUNDT1NObVBCXy11eC1XYlJFYUFMNHBZS0QwbmZqMUpTblV5eVZrcG9vTGNpaG0yQnJCMFBfMkJ4ZWNoUGhXaXlPcUF2R2k4QVRpQi16bUdUU3piN2MtUk5MTHVvRkJRS1Zmbm1EbVc3TUtwZXROWFNzakFkeWRXc0Z5b2RwMQ?oc=5",
+      "excerpt": "",
+      "publisher": "Notebookcheck"
+    }
+  ],
+  "topic": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+  "viral_score": 84.5,
+  "hn_id": 51144190,
+  "score_basis": "coverage_recency_engagement_proxy",
+  "trend_regions": [],
+  "created": "2027-01-02T06:45:44.859149+00:00",
+  "editor": "",
+  "reviewed": false,
+  "slug": "a-toy-phone-sold-on-amazon-had-a-hidden-program-in-it-to-check-in-and-send-51144190"
+}
